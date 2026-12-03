@@ -1,0 +1,142 @@
+[
+ {
+  "id": "L27-01",
+  "lekcja": 27,
+  "kryterium": "INF.04.8.2.3",
+  "pytanie": "Użytkownik naciska klawisz F1 w oknie „Dane faktury” i widzi opis właśnie tego okna. Jest to",
+  "odpowiedzi": [
+   "dokumentacja kodu.",
+   "pomoc kontekstowa.",
+   "raport z testów.",
+   "dokumentacja wdrożenia."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Pomoc kontekstowa wyświetla informacje związane z miejscem, w którym użytkownik akurat jest. Dokumentacja kodu jest dla programistów, raport z testów podsumowuje testowanie, a dokumentacja wdrożenia opisuje instalację i konfigurację."
+ },
+ {
+  "id": "L27-02",
+  "lekcja": 27,
+  "kryterium": "INF.04.8.2.4",
+  "pytanie": "Który element NIE powinien znaleźć się w instrukcji użytkownika aplikacji?",
+  "odpowiedzi": [
+   "Opis logowania i zakładania konta użytkownika.",
+   "Opis funkcji aplikacji krok po kroku.",
+   "Kod źródłowy z opisem klas i metod.",
+   "Rozwiązywanie typowych problemów i komunikatów."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Instrukcja użytkownika opisuje, jak korzystać z aplikacji, a nie jak jest zbudowana. Kod i opis klas należą do dokumentacji kodu przeznaczonej dla programistów. Logowanie, opis funkcji i rozwiązywanie problemów to typowe części instrukcji."
+ },
+ {
+  "id": "L27-03",
+  "lekcja": 27,
+  "kryterium": "INF.04.8.2.5",
+  "pytanie": "Który zapis kroku w instrukcji użytkownika jest najlepszy?",
+  "odpowiedzi": [
+   "„Kliknij **Zapisz**. Pojawi się komunikat *Zapisano*.”",
+   "„Należy dokonać zapisu danych w odpowiedni sposób.”",
+   "„Wywołaj metodę `Zapisz()` klasy `Formularz`.”",
+   "„Zapisz jakoś zmiany, zanim zamkniesz okno.”"
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Dobry krok mówi, co dokładnie zrobić (nazwa przycisku dokładnie jak w programie) i jaki będzie wynik. Drugi zapis jest ogólnikowy, trzeci jest językiem programisty, a czwarty – niejednoznaczny."
+ },
+ {
+  "id": "L27-04",
+  "lekcja": 27,
+  "kryterium": "INF.04.8.2.3",
+  "pytanie": "Jak zwykle wyświetla się pomoc w programie uruchamianym z wiersza poleceń?",
+  "odpowiedzi": [
+   "Przez otwarcie pliku kodu źródłowego.",
+   "Przez uruchomienie debuggera.",
+   "Przez wysłanie e-maila do autora.",
+   "Przez parametr `--help` (lub `-h`, `/?`)."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Programy konsolowe zwyczajowo wypisują składnię, opcje i przykłady po uruchomieniu z parametrem --help, -h lub (w Windows) /?. Kod źródłowy i debugger są dla programistów, a e-mail do autora nie jest formą pomocy programu."
+ },
+ {
+  "id": "L27-05",
+  "lekcja": 27,
+  "kryterium": "INF.04.8.2.4",
+  "pytanie": "Instrukcję użytkownika dla nauczycieli korzystających z e-dziennika należy napisać",
+  "odpowiedzi": [
+   "językiem technicznym, z nazwami tabel bazy danych.",
+   "prostym językiem, z nazwami przycisków jak w aplikacji.",
+   "po angielsku, bo tak wygląda bardziej profesjonalnie.",
+   "bez zrzutów ekranu, aby dokument był krótszy."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Instrukcja musi pasować do odbiorcy: prosty język i nazwy elementów zgodne z interfejsem pozwalają szybko znaleźć właściwy przycisk. Nazwy tabel to wiedza programisty, język obcy utrudnia zrozumienie, a zrzuty ekranu bardzo pomagają w orientacji."
+ },
+ {
+  "id": "L27-06",
+  "lekcja": 27,
+  "kryterium": "INF.04.8.2.3",
+  "pytanie": "Krótki opis, który pojawia się po najechaniu kursorem na przycisk, to",
+  "odpowiedzi": [
+   "podpowiedź (tooltip).",
+   "asercja (assertion).",
+   "pułapka (breakpoint).",
+   "log testów (test log)."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Tooltip to forma pomocy wbudowanej w interfejs – wyjaśnia działanie elementu bez otwierania osobnego okna. Asercja to sprawdzenie w teście, pułapka to punkt zatrzymania w debuggerze, a log testów zapisuje przebieg testów."
+ },
+ {
+  "id": "L27-07",
+  "lekcja": 27,
+  "kryterium": "INF.04.8.2.5",
+  "pytanie": "Gdzie w instrukcji użytkownika należy umieścić ostrzeżenie o operacji, której nie da się cofnąć (np. trwałe usunięcie danych)?",
+  "odpowiedzi": [
+   "Na końcu instrukcji, w dodatku.",
+   "Po opisie kroku, który usuwa dane.",
+   "Przed krokiem, który wykonuje nieodwracalną operację.",
+   "Nigdzie – ostrzeżenia straszą użytkowników."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Ostrzeżenie musi być przeczytane, zanim użytkownik wykona krok – po fakcie jest już za późno, a w dodatku nikt go nie zauważy. Pominięcie ostrzeżenia naraża użytkownika na utratę danych."
+ },
+ {
+  "id": "L27-08",
+  "lekcja": 27,
+  "kryterium": "INF.04.8.2.4",
+  "pytanie": "Dlaczego na stronie tytułowej instrukcji użytkownika podaje się numer wersji programu?",
+  "odpowiedzi": [
+   "Bo bez numeru wersji kompilator zgłasza błąd.",
+   "Bo numer wersji zastępuje spis treści instrukcji.",
+   "Bo numer wersji jest potrzebny do testów jednostkowych.",
+   "Bo opis i zrzuty ekranu dotyczą konkretnej wersji."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Opis i zrzuty ekranu są aktualne tylko dla konkretnej wersji – w innej mogą wyglądać inaczej. Numer wersji nie ma związku z kompilatorem ani testami jednostkowymi i nie zastępuje spisu treści."
+ },
+ {
+  "id": "L27-09",
+  "lekcja": 27,
+  "kryterium": "INF.04.8.2.5",
+  "pytanie": "Instrukcja użytkownika programu desktopowego, w przeciwieństwie do instrukcji aplikacji internetowej, częściej zawiera rozdział o",
+  "odpowiedzi": [
+   "instalacji i wymaganiach sprzętowych.",
+   "wyborze i konfiguracji przeglądarki.",
+   "obsłudze ekranu dotykowego telefonu.",
+   "zakładaniu konta w serwisie internetowym."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Program desktopowy trzeba zainstalować, a jego działanie zależy od systemu i sprzętu, dlatego instrukcja opisuje instalację i wymagania. Wybór przeglądarki i zakładanie konta dotyczą zwykle aplikacji internetowych, a obsługa ekranu dotykowego – aplikacji mobilnych."
+ },
+ {
+  "id": "L27-10",
+  "lekcja": 27,
+  "kryterium": "INF.04.8.2.3",
+  "pytanie": "Która z wymienionych form NIE jest pomocą wbudowaną w program?",
+  "odpowiedzi": [
+   "Samouczek wyświetlany przy pierwszym uruchomieniu.",
+   "Tekst pomocniczy przy polu „Kod pocztowy: format 00-000”.",
+   "Dokumentacja API wygenerowana przez DocFX.",
+   "Ekran FAQ dostępny z menu „Pomoc”."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Dokumentacja API opisuje klasy i metody dla programistów, a nie pomaga użytkownikowi w obsłudze programu. Samouczek, teksty przy polach i FAQ w menu to typowe formy pomocy programu."
+ }
+]

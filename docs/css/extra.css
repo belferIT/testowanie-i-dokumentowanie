@@ -1,0 +1,186 @@
+/* ===== Kolory quizu (kontrast WCAG AA w obu motywach) ===== */
+:root {
+  --quiz-ok-tlo: #e6f4ea;
+  --quiz-ok-tekst: #1b5e20;
+  --quiz-ok-ramka: #2e7d32;
+  --quiz-zle-tlo: #fdecea;
+  --quiz-zle-tekst: #8e1b1b;
+  --quiz-zle-ramka: #c62828;
+  --quiz-wybor: #3f51b5;
+  --quiz-karta: var(--md-default-bg-color);
+  --quiz-ramka: rgba(0, 0, 0, 0.18);
+}
+
+[data-md-color-scheme="slate"] {
+  --quiz-ok-tlo: #12321a;
+  --quiz-ok-tekst: #a5d6a7;
+  --quiz-ok-ramka: #66bb6a;
+  --quiz-zle-tlo: #3b1414;
+  --quiz-zle-tekst: #ffb4ab;
+  --quiz-zle-ramka: #ef5350;
+  --quiz-wybor: #8c9eff;
+  --quiz-ramka: rgba(255, 255, 255, 0.22);
+}
+
+/* ===== Nagłówek lekcji ===== */
+.efekt-pp {
+  border-left: 4px solid var(--md-primary-fg-color);
+  padding: 0.4rem 0.9rem;
+  margin: 1rem 0;
+  background: var(--md-code-bg-color);
+  border-radius: 0 0.3rem 0.3rem 0;
+}
+.efekt-pp p { margin: 0.3rem 0; }
+.efekt-pp .kod-kryterium {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* Tabele czytelne na telefonie – przewijanie w poziomie */
+.md-typeset table:not([class]) { font-size: 0.72rem; }
+.md-typeset__table { max-width: 100%; }
+
+/* Znaczniki pokrycia */
+.ok { color: var(--quiz-ok-tekst); font-weight: 700; }
+.brak { color: var(--quiz-zle-tekst); font-weight: 700; }
+
+/* ===== Quiz ===== */
+.quiz { margin: 1.2rem 0 2rem; }
+
+.quiz__pasek {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.75rem;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid var(--quiz-ramka);
+  border-radius: 0.4rem;
+  margin-bottom: 1rem;
+  background: var(--md-default-bg-color);
+}
+.quiz__pasek--sticky {
+  position: sticky;
+  top: 3.2rem;
+  z-index: 2;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+.quiz__zegar { font-weight: 700; font-variant-numeric: tabular-nums; font-size: 0.9rem; }
+.quiz__zegar.is-malo { color: var(--quiz-zle-tekst); }
+.quiz__poprzedni { opacity: 0.85; }
+
+.quiz__pytanie {
+  border: 1px solid var(--quiz-ramka);
+  border-radius: 0.5rem;
+  padding: 0.8rem 0.9rem 0.6rem;
+  margin: 0 0 1rem;
+  background: var(--quiz-karta);
+}
+.quiz__pytanie.is-dobrze { border-color: var(--quiz-ok-ramka); }
+.quiz__pytanie.is-zle,
+.quiz__pytanie.is-brak { border-color: var(--quiz-zle-ramka); }
+
+.md-typeset .quiz__tresc { margin: 0 0 0.6rem; font-weight: 600; }
+.quiz__nr { color: var(--md-primary-fg-color); margin-right: 0.15rem; }
+[data-md-color-scheme="slate"] .quiz__nr { color: var(--md-accent-fg-color); }
+.md-typeset .quiz__meta { font-size: 0.65rem; margin: -0.3rem 0 0.5rem; opacity: 0.8; }
+
+.quiz__odpowiedzi { display: grid; gap: 0.45rem; }
+
+.quiz__odp {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  width: 100%;
+  min-height: 2.75rem;            /* duży cel dotykowy na telefonie */
+  text-align: left;
+  font: inherit;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  color: var(--md-typeset-color);
+  background: transparent;
+  border: 1px solid var(--quiz-ramka);
+  border-radius: 0.4rem;
+  padding: 0.55rem 0.7rem;
+  cursor: pointer;
+  transition: border-color 0.15s, background-color 0.15s;
+}
+.quiz__odp:hover:not(:disabled) { border-color: var(--quiz-wybor); }
+.quiz__odp:focus-visible { outline: 3px solid var(--quiz-wybor); outline-offset: 2px; }
+.quiz__odp.is-wybrana { border-color: var(--quiz-wybor); border-width: 2px; }
+.quiz__odp:disabled { cursor: default; }
+.quiz__odp.is-poprawna {
+  background: var(--quiz-ok-tlo);
+  border-color: var(--quiz-ok-ramka);
+  color: var(--quiz-ok-tekst);
+}
+.quiz__odp.is-bledna {
+  background: var(--quiz-zle-tlo);
+  border-color: var(--quiz-zle-ramka);
+  color: var(--quiz-zle-tekst);
+}
+.quiz__litera {
+  flex: 0 0 1.6rem;
+  height: 1.6rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid currentColor;
+  font-weight: 700;
+  font-size: 0.75rem;
+}
+.quiz__tekst code, .quiz__tresc code { font-size: 0.85em; }
+.md-typeset .quiz__kod { margin: 0.4rem 0; font-size: 0.75rem; }
+.md-typeset .quiz__kod code { display: block; padding: 0.6rem; overflow-x: auto; }
+
+.quiz__info:empty { display: none; }
+.quiz__info { margin-top: 0.6rem; font-size: 0.78rem; }
+.md-typeset .quiz__werdykt { font-weight: 700; margin: 0 0 0.25rem; }
+.is-dobrze .quiz__werdykt { color: var(--quiz-ok-tekst); }
+.is-zle .quiz__werdykt, .is-brak .quiz__werdykt { color: var(--quiz-zle-tekst); }
+.md-typeset .quiz__wyjasnienie { margin: 0; }
+
+.quiz__wynik:empty { display: none; }
+.quiz__wynik {
+  border: 2px solid var(--md-primary-fg-color);
+  border-radius: 0.5rem;
+  padding: 0.6rem 0.9rem;
+  margin: 1rem 0;
+}
+.quiz__wynik.is-zdany { border-color: var(--quiz-ok-ramka); background: var(--quiz-ok-tlo); }
+.quiz__wynik.is-niezdany { border-color: var(--quiz-zle-ramka); background: var(--quiz-zle-tlo); }
+.md-typeset .quiz__wynik-tekst { font-size: 1rem; font-weight: 700; margin: 0.2rem 0; }
+
+.quiz__start {
+  border: 1px solid var(--quiz-ramka);
+  border-radius: 0.5rem;
+  padding: 0.8rem 1rem;
+}
+.md-typeset .quiz__start-tytul { font-weight: 700; font-size: 0.95rem; margin-top: 0; }
+.quiz__uwaga { font-style: italic; }
+
+.quiz__filtr { margin-bottom: 1rem; font-size: 0.8rem; }
+.quiz__select {
+  font: inherit;
+  max-width: 100%;
+  padding: 0.35rem 0.5rem;
+  border-radius: 0.3rem;
+  border: 1px solid var(--quiz-ramka);
+  background: var(--md-default-bg-color);
+  color: var(--md-typeset-color);
+}
+
+.md-typeset .md-button { margin: 0.4rem 0.4rem 0.4rem 0; }
+
+/* Diagramy Mermaid – nie wychodzą poza ekran telefonu */
+.md-typeset .mermaid { overflow-x: auto; }
+
+/* Kafelki na stronie głównej */
+.md-typeset .grid.cards > ul > li { padding: 0.8rem; }
+
+@media screen and (max-width: 44.9375em) {
+  .md-typeset { font-size: 0.78rem; }
+  .quiz__pasek--sticky { top: 2.8rem; }
+}

@@ -1,0 +1,142 @@
+[
+ {
+  "id": "L06-01",
+  "lekcja": 6,
+  "kryterium": "INF.04.8.3.11",
+  "pytanie": "Pole „liczba biletów” przyjmuje liczby całkowite od 1 do 10. Które wartości należy przetestować dwupunktową metodą wartości brzegowych?",
+  "odpowiedzi": [
+   "1, 10",
+   "0, 1, 10, 11",
+   "0, 5, 10, 11",
+   "1, 2, 9, 10"
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "W wariancie dwupunktowym testuje się każdą granicę i najbliższą wartość po drugiej stronie: 0 i 1 dla dolnej granicy oraz 10 i 11 dla górnej. Same 1 i 10 oraz zestaw 1, 2, 9, 10 pomijają wartości spoza zakresu, a 5 to środek klasy, a nie wartość brzegowa."
+ },
+ {
+  "id": "L06-02",
+  "lekcja": 6,
+  "kryterium": "INF.04.8.3.10",
+  "pytanie": "Ile klas równoważności liczb całkowitych należy wyróżnić dla wymagania „ocena musi być z zakresu od 1 do 6”?",
+  "odpowiedzi": [
+   "1",
+   "2",
+   "3",
+   "6"
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Są trzy klasy: poniżej 1 (niepoprawna), od 1 do 6 (poprawna) i powyżej 6 (niepoprawna). Wszystkie wartości od 1 do 6 program traktuje tak samo (jako poprawne), więc nie tworzy się dla nich sześciu osobnych klas."
+ },
+ {
+  "id": "L06-03",
+  "lekcja": 6,
+  "kryterium": "INF.04.8.3.10",
+  "pytanie": "Na czym polega podział na klasy równoważności?",
+  "odpowiedzi": [
+   "Na podziale danych na grupy traktowane tak samo i wyborze wartości z każdej.",
+   "Na przetestowaniu wszystkich możliwych wartości wejściowych po kolei.",
+   "Na wykonaniu każdej instrukcji kodu co najmniej jeden raz.",
+   "Na losowym wyborze danych wejściowych przez generator liczb."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Klasa równoważności to zbiór wartości, które powinny dać takie samo zachowanie programu, dlatego wystarczy jeden reprezentant. Testowanie wszystkich wartości jest niemożliwe, wykonanie każdej instrukcji to pokrycie instrukcji (biała skrzynka), a losowanie nie daje gwarancji pokrycia klas."
+ },
+ {
+  "id": "L06-04",
+  "lekcja": 6,
+  "kryterium": "INF.04.8.3.11",
+  "pytanie": "Metoda `MaZnizke(int wiek)` ma zwracać `true` dla wieku od 18 do 65. Programista napisał warunek `wiek > 18 && wiek <= 65`. Który przypadek testowy wykryje ten defekt?",
+  "odpowiedzi": [
+   "wiek = 40",
+   "wiek = 66",
+   "wiek = 17",
+   "wiek = 18"
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Dla 18 poprawny warunek daje true, a błędny (wiek > 18) false – test nie przejdzie. Dla 40, 17 i 66 oba warunki dają ten sam wynik, więc te testy defektu nie ujawnią. Dlatego testuje się wartości na granicach."
+ },
+ {
+  "id": "L06-05",
+  "lekcja": 6,
+  "kryterium": "INF.04.8.3.10",
+  "pytanie": "Wynik zależy od trzech warunków typu tak/nie. Ile co najwyżej reguł (kolumn) będzie miała pełna tablica decyzyjna?",
+  "odpowiedzi": [
+   "3",
+   "6",
+   "8",
+   "9"
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Każdy warunek ma 2 wartości, więc liczba kombinacji to 2 × 2 × 2 = 2³ = 8. Liczba 3 to liczba warunków, 6 to 3 × 2, a 9 to 3² – żadna z nich nie opisuje liczby kombinacji."
+ },
+ {
+  "id": "L06-06",
+  "lekcja": 6,
+  "kryterium": "INF.04.8.3.10",
+  "pytanie": "Którą technikę należy wybrać do zaprojektowania testów funkcji „konto blokuje się po trzech kolejnych błędnych próbach logowania, a odblokowuje je administrator”?",
+  "odpowiedzi": [
+   "Testowanie przejść między stanami.",
+   "Pokrycie instrukcji i gałęzi.",
+   "Analizę statyczną kodu.",
+   "Test obciążeniowy logowania."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Zachowanie konta zależy od jego stanu (aktywne, zablokowane) i historii zdarzeń (kolejne błędne próby), więc najlepiej pasuje testowanie przejść między stanami. Pokrycie instrukcji to biała skrzynka, analiza statyczna nie uruchamia programu, a test obciążeniowy bada wydajność."
+ },
+ {
+  "id": "L06-07",
+  "lekcja": 6,
+  "kryterium": "INF.04.8.3.11",
+  "pytanie": "Pole „kwota przelewu” przyjmuje wartości od 0,01 zł do 10 000,00 zł z dokładnością do grosza. Która wartość jest poprawną wartością brzegową po stronie niepoprawnej przy dolnej granicy?",
+  "odpowiedzi": [
+   "0,01 zł",
+   "0,00 zł",
+   "1,00 zł",
+   "−10 000,00 zł"
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Najbliższą wartością poza zakresem przy granicy 0,01 zł (przy kroku 1 grosza) jest 0,00 zł. 0,01 zł to sama granica (wartość poprawna), 1,00 zł leży wewnątrz klasy, a −10 000 zł należy do klasy niepoprawnej, ale nie jest wartością brzegową."
+ },
+ {
+  "id": "L06-08",
+  "lekcja": 6,
+  "kryterium": "INF.04.8.3.10",
+  "pytanie": "Dlaczego wartości z różnych klas niepoprawnych testuje się w osobnych przypadkach testowych?",
+  "odpowiedzi": [
+   "Bo program może przyjąć tylko jedną wartość w jednym teście.",
+   "Bo kompilator nie pozwala podać dwóch złych wartości naraz.",
+   "Bo jedna zła wartość może zamaskować obsługę drugiej.",
+   "Bo klasy niepoprawne nie wymagają oczekiwanego rezultatu."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Program często przerywa walidację na pierwszej złej wartości, więc pozostałe w ogóle nie są sprawdzane (maskowanie defektów). Osobne testy pokazują, czy każda zła wartość jest prawidłowo obsłużona. Kompilator nie ma tu nic do rzeczy, a każdy test – także dla klasy niepoprawnej – musi mieć oczekiwany rezultat."
+ },
+ {
+  "id": "L06-09",
+  "lekcja": 6,
+  "kryterium": "INF.04.8.3.11",
+  "pytanie": "Klient ma rabat, jeśli ma kartę stałego klienta LUB zamówienie wynosi co najmniej 200 zł. Który przypadek testowy oczekuje braku rabatu?",
+  "odpowiedzi": [
+   "karta: tak, zamówienie: 150 zł",
+   "karta: nie, zamówienie: 250 zł",
+   "karta: tak, zamówienie: 300 zł",
+   "karta: nie, zamówienie: 199 zł"
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Przy spójniku LUB rabat przysługuje, gdy spełniony jest choć jeden warunek. Tylko w przypadku bez karty i z kwotą 199 zł (poniżej 200 zł) oba warunki są fałszywe. W pozostałych przypadkach spełniony jest co najmniej jeden warunek."
+ },
+ {
+  "id": "L06-10",
+  "lekcja": 6,
+  "kryterium": "INF.04.8.3.10",
+  "pytanie": "Do jakiej grupy technik należą podział na klasy równoważności i analiza wartości brzegowych?",
+  "odpowiedzi": [
+   "Technik białej skrzynki.",
+   "Technik czarnej skrzynki.",
+   "Testowania statycznego.",
+   "Technik opartych na doświadczeniu."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Obie techniki opierają się na specyfikacji (zakresy danych z wymagań), bez znajomości kodu, więc należą do technik czarnej skrzynki. Techniki białej skrzynki wymagają analizy kodu, testowanie statyczne nie uruchamia programu, a techniki oparte na doświadczeniu to np. zgadywanie błędów."
+ }
+]

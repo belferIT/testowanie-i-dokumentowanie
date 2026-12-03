@@ -1,0 +1,142 @@
+[
+ {
+  "id": "L22-01",
+  "lekcja": 22,
+  "kryterium": "INF.04.8.1.5",
+  "pytanie": "Refaktoryzacja to",
+  "odpowiedzi": [
+   "dodawanie nowych funkcji do istniejącego programu.",
+   "zmiana struktury kodu bez zmiany jego działania.",
+   "poprawianie defektów zgłoszonych przez testerów.",
+   "przepisanie programu w innym języku programowania."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Refaktoryzacja poprawia czytelność i strukturę kodu, a program działa dokładnie tak samo jak przedtem. Dodawanie funkcji i poprawianie defektów zmienia zachowanie programu, więc refaktoryzacją nie jest. Przepisanie w innym języku to migracja."
+ },
+ {
+  "id": "L22-02",
+  "lekcja": 22,
+  "kryterium": "INF.04.8.1.5",
+  "pytanie": "Program wielokrotnie sprawdza, czy identyfikator znajduje się w kolekcji 100 000 elementów. Która zmiana najbardziej przyspieszy działanie?",
+  "odpowiedzi": [
+   "Zamiana `List.Contains` na `HashSet.Contains`.",
+   "Zamiana wszystkich pętli `for` na pętle `while`.",
+   "Dodanie komentarzy do każdej linii kodu.",
+   "Zmiana nazw wszystkich zmiennych na krótsze."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "HashSet sprawdza przynależność średnio w czasie stałym O(1), a List przegląda elementy po kolei – O(n). Przy wielu wyszukiwaniach różnica jest ogromna. Rodzaj pętli, komentarze i długość nazw nie wpływają istotnie na wydajność."
+ },
+ {
+  "id": "L22-03",
+  "lekcja": 22,
+  "kryterium": "INF.04.8.1.5",
+  "pytanie": "Jaka jest złożoność obliczeniowa algorytmu, który dla każdego elementu tablicy przegląda wszystkie pozostałe elementy (pętla w pętli)?",
+  "odpowiedzi": [
+   "O(1)",
+   "O(log n)",
+   "O(n)",
+   "O(n²)"
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Dla każdego z n elementów wykonywanych jest około n porównań, czyli razem rzędu n·n = n² operacji. O(n) to jedna pętla, O(log n) – np. wyszukiwanie binarne, a O(1) – operacja niezależna od liczby danych."
+ },
+ {
+  "id": "L22-04",
+  "lekcja": 22,
+  "kryterium": "INF.04.8.1.5",
+  "pytanie": "Od czego należy zacząć optymalizację wolno działającego programu?",
+  "odpowiedzi": [
+   "Od przepisania całego programu od nowa.",
+   "Od pomiaru, który fragment kodu jest wolny.",
+   "Od usunięcia testów, by szybciej się kompilował.",
+   "Od zakupu szybszego komputera dla programisty."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Bez pomiaru łatwo optymalizować kod, który nie ma znaczenia. Profiler wskazuje wąskie gardło, którym warto się zająć. Przepisywanie całości jest kosztowne i ryzykowne, testy są potrzebne właśnie przy optymalizacji, a szybszy komputer programisty nie przyspieszy programu u użytkowników."
+ },
+ {
+  "id": "L22-05",
+  "lekcja": 22,
+  "kryterium": "INF.04.8.1.5",
+  "pytanie": "W kodzie w wielu miejscach występuje warunek `if (punkty >= 30)`, gdzie 30 to próg zaliczenia. Jaka refaktoryzacja jest najwłaściwsza?",
+  "odpowiedzi": [
+   "Zamiana liczby 30 na 30.0 w każdym miejscu.",
+   "Usunięcie warunku ze wszystkich metod.",
+   "Zastąpienie liczby stałą `ProgZaliczenia`.",
+   "Dopisanie komentarza „próg” przy każdym warunku."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Nazwana stała wyjaśnia znaczenie liczby, a zmiana progu wymaga poprawki tylko w jednym miejscu (zasada DRY). Zmiana typu nic nie poprawia, usunięcie warunku zmienia działanie programu, a komentarze nie usuwają powielenia."
+ },
+ {
+  "id": "L22-06",
+  "lekcja": 22,
+  "kryterium": "INF.04.8.1.5",
+  "pytanie": "Dlaczego przed refaktoryzacją kod powinien mieć testy automatyczne?",
+  "odpowiedzi": [
+   "Bo pozwalają sprawdzić, że działanie się nie zmieniło.",
+   "Bo bez testów Visual Studio blokuje refaktoryzację.",
+   "Bo testy same przeprowadzają refaktoryzację kodu.",
+   "Bo refaktoryzacja automatycznie usuwa stare testy."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Refaktoryzacja ma zachować działanie programu, a testy to jedyny szybki sposób, by to potwierdzić po każdej zmianie. Visual Studio niczego nie blokuje, testy nie zmieniają kodu, a refaktoryzacja nie usuwa testów."
+ },
+ {
+  "id": "L22-07",
+  "lekcja": 22,
+  "kryterium": "INF.04.8.1.5",
+  "pytanie": "Która klasa w C# jest zalecana do budowania długiego tekstu w pętli?",
+  "odpowiedzi": [
+   "`String`, z operatorem `+=`",
+   "`StringBuilder`",
+   "`Console`",
+   "`Math`"
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "StringBuilder dopisuje tekst do jednego bufora. Typ string jest niezmienny, więc każde += tworzy nowy obiekt i kopiuje cały dotychczasowy tekst – w pętli to bardzo wolne. Console służy do wejścia i wyjścia, a Math do obliczeń matematycznych."
+ },
+ {
+  "id": "L22-08",
+  "lekcja": 22,
+  "kryterium": "INF.04.8.1.5",
+  "pytanie": "Ten sam fragment 15 linii kodu jest skopiowany w czterech metodach. Którą zasadę narusza taki kod?",
+  "odpowiedzi": [
+   "KISS",
+   "YAGNI",
+   "DRY",
+   "FIRST"
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "DRY każe unikać powielania – wspólny fragment należy wydzielić do jednej metody, żeby zmiany robić w jednym miejscu. KISS dotyczy prostoty, YAGNI – niedopisywania funkcji na zapas, a FIRST to cechy dobrych testów jednostkowych."
+ },
+ {
+  "id": "L22-09",
+  "lekcja": 22,
+  "kryterium": "INF.04.8.1.5",
+  "pytanie": "Programista zmienił nazwę metody `Oblicz` na `ObliczCeneBiletu` i wydzielił część kodu do nowej metody. Program działa tak samo. Co zrobił?",
+  "odpowiedzi": [
+   "Optymalizację.",
+   "Debugowanie.",
+   "Test regresyjny.",
+   "Refaktoryzację."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Zmiana nazwy i wydzielenie metody to klasyczne techniki refaktoryzacji – poprawiają czytelność bez zmiany działania. Optymalizacja dotyczy wydajności, debugowanie – szukania przyczyny awarii, a test regresyjny sprawdza, czy zmiana czegoś nie zepsuła."
+ },
+ {
+  "id": "L22-10",
+  "lekcja": 22,
+  "kryterium": "INF.04.8.1.5",
+  "pytanie": "Aplikacja wyświetla listę 100 zamówień i dla każdego z nich wysyła osobne zapytanie do bazy o dane klienta (101 zapytań). Jaka optymalizacja jest najlepsza?",
+  "odpowiedzi": [
+   "Pobranie danych jednym zapytaniem łączącym tabele (JOIN).",
+   "Dodanie opóźnienia między zapytaniami.",
+   "Zwiększenie rozmiaru czcionki listy.",
+   "Wysyłanie zapytań w odwrotnej kolejności."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Każde zapytanie do bazy to dodatkowy czas na komunikację – jedno zapytanie z JOIN zastępuje 101 i znacznie skraca czas. Opóźnienia spowolnią działanie, a czcionka i kolejność zapytań nie zmniejszają ich liczby."
+ }
+]

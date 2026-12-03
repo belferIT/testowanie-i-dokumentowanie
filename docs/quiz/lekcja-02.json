@@ -1,0 +1,142 @@
+[
+ {
+  "id": "L02-01",
+  "lekcja": 2,
+  "kryterium": "INF.04.8.3.4",
+  "pytanie": "W modelu V testy akceptacyjne projektuje się na podstawie",
+  "odpowiedzi": [
+   "projektu szczegółowego modułów.",
+   "kodu źródłowego.",
+   "analizy wymagań biznesowych i użytkownika.",
+   "projektu architektury."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Testy akceptacyjne sprawdzają, czy system spełnia potrzeby klienta, więc odpowiadają najwyższemu etapowi – analizie wymagań. Projekt architektury łączy się z testami integracyjnymi, projekt modułów z jednostkowymi, a kod jest dołem litery V."
+ },
+ {
+  "id": "L02-02",
+  "lekcja": 2,
+  "kryterium": "INF.04.8.3.4",
+  "pytanie": "Któremu etapowi tworzenia w modelu V odpowiadają testy jednostkowe (modułowe)?",
+  "odpowiedzi": [
+   "Projektowi szczegółowemu modułów.",
+   "Specyfikacji wymagań systemowych.",
+   "Analizie wymagań biznesowych.",
+   "Wdrożeniu u klienta."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Testy jednostkowe sprawdzają pojedyncze moduły (klasy, metody), więc projektuje się je na podstawie projektu szczegółowego modułów. Specyfikacja systemu łączy się z testami systemowymi, wymagania biznesowe z akceptacyjnymi, a wdrożenie nie jest etapem lewego ramienia V."
+ },
+ {
+  "id": "L02-03",
+  "lekcja": 2,
+  "kryterium": "INF.04.8.3.4",
+  "pytanie": "Co odróżnia model V od klasycznego modelu kaskadowego?",
+  "odpowiedzi": [
+   "W modelu V nie ma osobnej fazy testów, bo testowanie odbywa się podczas kodowania.",
+   "Każdemu etapowi tworzenia odpowiada poziom testów projektowany już na tym etapie.",
+   "Model V dostarcza klientowi działającą wersję programu co dwa tygodnie, w sprintach.",
+   "W modelu V nie tworzy się dokumentacji wymagań, tylko od razu prototyp aplikacji."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Model V to rozwinięcie kaskady, w którym testowanie jest zaplanowane od początku: do każdego etapu tworzenia przypisany jest poziom testów. Wydania co dwa tygodnie to cecha metodyk zwinnych. Model V opiera się na dokumentacji wymagań, a nie z niej rezygnuje."
+ },
+ {
+  "id": "L02-04",
+  "lekcja": 2,
+  "kryterium": "INF.04.8.3.4",
+  "pytanie": "Weryfikacja odpowiada na pytanie:",
+  "odpowiedzi": [
+   "„Czy budujemy właściwy produkt?”",
+   "„Ile będzie kosztować utrzymanie produktu?”",
+   "„Kto jest odpowiedzialny za defekt?”",
+   "„Czy budujemy produkt poprawnie, zgodnie ze specyfikacją?”"
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Weryfikacja porównuje produkt ze specyfikacją i projektem (np. przegląd kodu, test jednostkowy). Pytanie o „właściwy produkt” dotyczy walidacji, czyli zgodności z rzeczywistymi potrzebami użytkownika. Koszty i odpowiedzialność nie są celem weryfikacji."
+ },
+ {
+  "id": "L02-05",
+  "lekcja": 2,
+  "kryterium": "INF.04.8.3.4",
+  "pytanie": "Klient testuje gotową aplikację i stwierdza, że działa zgodnie ze specyfikacją, ale nie pozwala mu wygodnie obsłużyć zamówień w jego firmie. Problem wykryto podczas",
+  "odpowiedzi": [
+   "walidacji.",
+   "kompilacji.",
+   "weryfikacji kodu.",
+   "analizy statycznej."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Walidacja sprawdza, czy produkt spełnia rzeczywiste potrzeby użytkownika – tu program jest zgodny ze specyfikacją, a mimo to nie pasuje do pracy klienta. Weryfikacja kodu i analiza statyczna porównują produkt ze specyfikacją lub regułami, a kompilacja tylko tłumaczy kod."
+ },
+ {
+  "id": "L02-06",
+  "lekcja": 2,
+  "kryterium": "INF.04.8.3.4",
+  "pytanie": "Przykładem wczesnego testowania (shift-left) jest",
+  "odpowiedzi": [
+   "uruchomienie testów wydajnościowych po wdrożeniu systemu.",
+   "zebranie opinii użytkowników rok po premierze.",
+   "przegląd dokumentu wymagań przez testera przed rozpoczęciem kodowania.",
+   "naprawa defektu zgłoszonego przez klienta."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Wczesne testowanie oznacza włączenie testera na początku projektu, np. przegląd wymagań, zanim powstanie kod. Testy po wdrożeniu, opinie po premierze i naprawa zgłoszeń klienta to działania na końcu cyklu życia."
+ },
+ {
+  "id": "L02-07",
+  "lekcja": 2,
+  "kryterium": "INF.04.8.3.4",
+  "pytanie": "W którym momencie usunięcie defektu jest zazwyczaj najtańsze?",
+  "odpowiedzi": [
+   "Gdy defekt wykryje klient po wdrożeniu.",
+   "Gdy defekt wykryje się na etapie wymagań.",
+   "Gdy defekt wykryją testy akceptacyjne.",
+   "Koszt jest taki sam niezależnie od etapu."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Defekt znaleziony w wymaganiach poprawia się w jednym dokumencie. Ten sam defekt odkryty później wymaga zmian w projekcie, kodzie, testach i dokumentacji, a po wdrożeniu dochodzą koszty u klienta. Dlatego koszt rośnie z każdym etapem."
+ },
+ {
+  "id": "L02-08",
+  "lekcja": 2,
+  "kryterium": "INF.04.8.3.4",
+  "pytanie": "Programista poprawił zgłoszony defekt. Tester ponownie wykonuje dokładnie ten test, który wcześniej zakończył się niepowodzeniem. Jest to",
+  "odpowiedzi": [
+   "testowanie regresyjne.",
+   "test dymny (smoke test).",
+   "test akceptacyjny użytkownika.",
+   "testowanie potwierdzające."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Testowanie potwierdzające sprawdza, czy poprawka usunęła konkretny defekt – powtarza się test, który wcześniej nie przeszedł. Testy regresyjne sprawdzają, czy zmiana nie zepsuła innych funkcji. Test dymny to szybkie sprawdzenie podstawowych funkcji, a akceptacyjny – zgodności z potrzebami klienta."
+ },
+ {
+  "id": "L02-09",
+  "lekcja": 2,
+  "kryterium": "INF.04.8.3.4",
+  "pytanie": "Po dodaniu do aplikacji modułu płatności BLIK zespół uruchamia testy logowania, koszyka i wyszukiwarki, które wcześniej działały. Jest to",
+  "odpowiedzi": [
+   "testowanie regresyjne.",
+   "testowanie potwierdzające.",
+   "testowanie eksploracyjne.",
+   "test użyteczności."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Testy regresyjne sprawdzają, czy zmiana (tu nowy moduł) nie zepsuła funkcji, które działały wcześniej. Testowanie potwierdzające dotyczy poprawionego defektu, eksploracyjne polega na swobodnym poznawaniu aplikacji, a test użyteczności – na ocenie wygody obsługi."
+ },
+ {
+  "id": "L02-10",
+  "lekcja": 2,
+  "kryterium": "INF.04.8.3.4",
+  "pytanie": "Jak wygląda testowanie w projekcie prowadzonym metodyką Scrum?",
+  "odpowiedzi": [
+   "Testy wykonuje się jeden raz, na końcu projektu, po napisaniu całego kodu.",
+   "Testy wykonuje wyłącznie klient, po odbiorze produktu na koniec każdego roku.",
+   "Nie testuje się, bo w metodykach zwinnych kod zmienia się zbyt szybko.",
+   "Testy są wykonywane w każdym sprincie i są częścią definicji ukończenia."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "W Scrumie każdy sprint kończy się działającym przyrostem, więc testy są wykonywane na bieżąco i wchodzą do definicji ukończenia (Definition of Done). Testowanie tylko na końcu to cecha modelu kaskadowego. Szybkie zmiany kodu sprawiają, że testy (zwłaszcza zautomatyzowane) są jeszcze ważniejsze."
+ }
+]

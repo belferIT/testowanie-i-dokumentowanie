@@ -1,0 +1,142 @@
+[
+ {
+  "id": "L01-01",
+  "lekcja": 1,
+  "kryterium": "INF.04.8.1.3",
+  "pytanie": "Programista źle zrozumiał wymaganie i w warunku napisał `<` zamiast `<=`. Według terminologii ISTQB pomyłka programisty to",
+  "odpowiedzi": [
+   "błąd.",
+   "defekt.",
+   "awaria.",
+   "incydent."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Błąd (error) to pomyłka człowieka – tu źle zrozumiane wymaganie. Defektem jest dopiero zły warunek zapisany w kodzie, awarią – złe działanie programu, a incydentem – zgłoszenie zdarzenia, które wymaga zbadania."
+ },
+ {
+  "id": "L01-02",
+  "lekcja": 1,
+  "kryterium": "INF.04.8.1.3",
+  "pytanie": "Niepoprawny fragment kodu źródłowego, np. zły warunek zakończenia pętli, to",
+  "odpowiedzi": [
+   "awaria.",
+   "defekt.",
+   "błąd.",
+   "ostrzeżenie kompilatora."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Defekt (defect, bug, fault) to wada w produkcie – w kodzie lub dokumencie. Błąd to pomyłka człowieka, która ten defekt wprowadziła, a awaria to skutek widoczny podczas działania. Ostrzeżenie kompilatora może wskazać defekt, ale nim nie jest."
+ },
+ {
+  "id": "L01-03",
+  "lekcja": 1,
+  "kryterium": "INF.04.8.1.3",
+  "pytanie": "Użytkownik aplikacji bankowej widzi saldo 0 zł, choć na koncie ma 500 zł. Zaobserwowane niepoprawne działanie programu to",
+  "odpowiedzi": [
+   "przyczyna źródłowa.",
+   "błąd.",
+   "defekt.",
+   "awaria."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Awaria (failure) to odchylenie działania programu od oczekiwanego, które można zaobserwować. Defekt jest ukryty w kodzie, błąd popełnił człowiek, a przyczyna źródłowa to pierwotny powód błędu (np. niejasne wymaganie)."
+ },
+ {
+  "id": "L01-04",
+  "lekcja": 1,
+  "kryterium": "INF.04.8.1.3",
+  "pytanie": "Która kolejność poprawnie opisuje związek przyczynowo-skutkowy?",
+  "odpowiedzi": [
+   "defekt → błąd → awaria",
+   "błąd → defekt → awaria",
+   "awaria → defekt → błąd",
+   "błąd → awaria → defekt"
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Najpierw człowiek popełnia błąd, przez który w produkcie pojawia się defekt. Wykonanie wadliwego kodu powoduje awarię. Pozostałe kolejności odwracają przyczynę i skutek."
+ },
+ {
+  "id": "L01-05",
+  "lekcja": 1,
+  "kryterium": "INF.04.8.1.3",
+  "pytanie": "Które zdanie jest prawdziwe?",
+  "odpowiedzi": [
+   "Każdy defekt zawsze powoduje awarię.",
+   "Defekty mogą występować tylko w kodzie, nigdy w dokumentacji.",
+   "Nie każdy defekt musi spowodować awarię.",
+   "Awaria może wystąpić tylko wtedy, gdy kompilator zgłosił błąd."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Defekt w kodzie, który się nie wykonuje albo w warunku, który w praktyce nie zachodzi, może nigdy nie dać awarii. Defekty bywają też w wymaganiach i dokumentacji. Kod, który się kompiluje, nadal może działać źle."
+ },
+ {
+  "id": "L01-06",
+  "lekcja": 1,
+  "kryterium": "INF.04.8.1.3",
+  "pytanie": "Czym debugowanie różni się od testowania?",
+  "odpowiedzi": [
+   "Debugowanie usuwa przyczynę awarii w kodzie, a testowanie wykrywa awarie i defekty.",
+   "Debugowanie wykonuje klient po odbiorze, a testowanie wyłącznie programista w swoim IDE.",
+   "Debugowanie to formalny przegląd wymagań, a testowanie to uruchamianie gotowego programu.",
+   "Debugowanie i testowanie to dwie nazwy tej samej czynności wykonywanej przez testera."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Testowanie pokazuje, że coś nie działa (wywołuje awarie, wykrywa defekty). Debugowanie zaczyna się później: programista szuka przyczyny w kodzie i ją poprawia. Przegląd wymagań to testowanie statyczne, a nie debugowanie."
+ },
+ {
+  "id": "L01-07",
+  "lekcja": 1,
+  "kryterium": "INF.04.8.1.3",
+  "pytanie": "Jaki wynik zwróci wywołanie `Srednia(new[] { 3, 4 })`?\n```csharp\npublic static double Srednia(int[] oceny)\n{\n    int suma = 0;\n    foreach (int o in oceny) suma += o;\n    return suma / oceny.Length;\n}\n```",
+  "odpowiedzi": [
+   "3.5",
+   "4",
+   "3",
+   "Zostanie rzucony wyjątek DivideByZeroException."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Suma wynosi 7, a długość tablicy 2. Oba składniki są typu int, więc 7 / 2 daje 3 (część ułamkowa jest odrzucana), a dopiero potem wynik zamienia się na double 3. Wynik 3.5 dałoby rzutowanie (double)suma. Wyjątek pojawiłby się tylko dla pustej tablicy."
+ },
+ {
+  "id": "L01-08",
+  "lekcja": 1,
+  "kryterium": "INF.04.8.1.3",
+  "pytanie": "Zasada „testowanie ujawnia obecność defektów, ale nie dowodzi ich braku” oznacza, że",
+  "odpowiedzi": [
+   "po udanym zestawie testów program na pewno nie ma defektów.",
+   "nawet jeśli testy nie wykryły defektów, nie można stwierdzić, że program jest ich pozbawiony.",
+   "testowanie ma sens tylko wtedy, gdy program ma defekty.",
+   "brak awarii w testach oznacza, że program spełnia oczekiwania klienta."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Testy sprawdzają tylko wybrane przypadki, więc mogą przeoczyć defekty. Brak wykrytych defektów zmniejsza ryzyko, ale niczego nie dowodzi. Spełnienie oczekiwań klienta to osobna sprawa (zasada o błędnym przekonaniu o braku defektów)."
+ },
+ {
+  "id": "L01-09",
+  "lekcja": 1,
+  "kryterium": "INF.04.8.1.3",
+  "pytanie": "Formularz ma 10 pól, a każde przyjmuje setki różnych wartości. Co wynika z zasady, że testowanie gruntowne jest niemożliwe?",
+  "odpowiedzi": [
+   "Należy przetestować wszystkie kombinacje wartości, nawet jeśli trwa to bardzo długo.",
+   "Formularza nie da się przetestować, więc testy można pominąć.",
+   "Wystarczy przetestować jedno pole, bo pozostałe działają tak samo.",
+   "Testy wybiera się na podstawie analizy ryzyka i technik projektowania testów."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Liczba kombinacji jest tak duża, że nie da się ich wszystkich sprawdzić. Dlatego tester wybiera reprezentatywne przypadki (np. klasy równoważności, wartości brzegowe) i skupia się na najbardziej ryzykownych obszarach. Rezygnacja z testów albo testowanie jednego pola to złe praktyki."
+ },
+ {
+  "id": "L01-10",
+  "lekcja": 1,
+  "kryterium": "INF.04.8.1.3",
+  "pytanie": "Wymaganie „wyniki wyszukiwania pojawiają się w czasie krótszym niż 2 sekundy” dotyczy cechy jakości",
+  "odpowiedzi": [
+   "przenaszalności.",
+   "utrzymywalności.",
+   "wydajności.",
+   "przydatności funkcjonalnej."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Czas odpowiedzi i zużycie zasobów to wydajność (performance efficiency) według ISO/IEC 25010. Przenaszalność dotyczy działania w innych środowiskach, utrzymywalność – łatwości zmian w kodzie, a przydatność funkcjonalna – tego, czy program w ogóle robi to, co powinien."
+ }
+]

@@ -1,0 +1,173 @@
+{
+  "pliki": [
+    {
+      "lekcja": 1,
+      "temat": "Jakość oprogramowania; błąd, defekt, awaria",
+      "plik": "lekcja-01.json",
+      "liczba": 10
+    },
+    {
+      "lekcja": 2,
+      "temat": "Testowanie w cyklu życia oprogramowania, model V",
+      "plik": "lekcja-02.json",
+      "liczba": 10
+    },
+    {
+      "lekcja": 3,
+      "temat": "Metodyki testowania: czarna i biała skrzynka, testy statyczne i dynamiczne",
+      "plik": "lekcja-03.json",
+      "liczba": 10
+    },
+    {
+      "lekcja": 4,
+      "temat": "Poziomy testów: jednostkowe, integracyjne, systemowe, akceptacyjne",
+      "plik": "lekcja-04.json",
+      "liczba": 10
+    },
+    {
+      "lekcja": 5,
+      "temat": "Testy funkcjonalne i niefunkcjonalne",
+      "plik": "lekcja-05.json",
+      "liczba": 10
+    },
+    {
+      "lekcja": 6,
+      "temat": "Projektowanie przypadków testowych: klasy równoważności, wartości brzegowe",
+      "plik": "lekcja-06.json",
+      "liczba": 10
+    },
+    {
+      "lekcja": 7,
+      "temat": "Plan testów i scenariusze testowe",
+      "plik": "lekcja-07.json",
+      "liczba": 10
+    },
+    {
+      "lekcja": 8,
+      "temat": "Środowiska i narzędzia testowe",
+      "plik": "lekcja-08.json",
+      "liczba": 10
+    },
+    {
+      "lekcja": 9,
+      "temat": "Debugowanie: debugger, pułapki, praca krokowa",
+      "plik": "lekcja-09.json",
+      "liczba": 10
+    },
+    {
+      "lekcja": 10,
+      "temat": "Typowe błędy w kodzie i ich poprawianie",
+      "plik": "lekcja-10.json",
+      "liczba": 10
+    },
+    {
+      "lekcja": 11,
+      "temat": "Testy jednostkowe i asercje (xUnit)",
+      "plik": "lekcja-11.json",
+      "liczba": 10
+    },
+    {
+      "lekcja": 12,
+      "temat": "TDD i pokrycie kodu testami",
+      "plik": "lekcja-12.json",
+      "liczba": 10
+    },
+    {
+      "lekcja": 13,
+      "temat": "Testy integracyjne, atrapy (mock, stub)",
+      "plik": "lekcja-13.json",
+      "liczba": 10
+    },
+    {
+      "lekcja": 14,
+      "temat": "Automatyzacja testów i ciągła integracja",
+      "plik": "lekcja-14.json",
+      "liczba": 10
+    },
+    {
+      "lekcja": 16,
+      "temat": "Testy interfejsu i testowanie prototypu",
+      "plik": "lekcja-16.json",
+      "liczba": 10
+    },
+    {
+      "lekcja": 17,
+      "temat": "Testy użyteczności",
+      "plik": "lekcja-17.json",
+      "liczba": 10
+    },
+    {
+      "lekcja": 18,
+      "temat": "Testy wydajnościowe i obciążeniowe",
+      "plik": "lekcja-18.json",
+      "liczba": 10
+    },
+    {
+      "lekcja": 19,
+      "temat": "Testy zgodności i bezpieczeństwa",
+      "plik": "lekcja-19.json",
+      "liczba": 10
+    },
+    {
+      "lekcja": 20,
+      "temat": "Zgłaszanie i raportowanie błędów (Jira, Bugzilla, GitHub Issues)",
+      "plik": "lekcja-20.json",
+      "liczba": 10
+    },
+    {
+      "lekcja": 21,
+      "temat": "Testy akceptacyjne i zgodność z oczekiwaniami klienta",
+      "plik": "lekcja-21.json",
+      "liczba": 10
+    },
+    {
+      "lekcja": 22,
+      "temat": "Optymalizacja i refaktoryzacja kodu",
+      "plik": "lekcja-22.json",
+      "liczba": 10
+    },
+    {
+      "lekcja": 24,
+      "temat": "Komentarze w kodzie: kiedy i jak",
+      "plik": "lekcja-24.json",
+      "liczba": 10
+    },
+    {
+      "lekcja": 25,
+      "temat": "Dokumentacja kodu i jej generowanie (XML doc, DocFX, Doxygen, Javadoc)",
+      "plik": "lekcja-25.json",
+      "liczba": 10
+    },
+    {
+      "lekcja": 26,
+      "temat": "Dokumentacja z wykonanych testów",
+      "plik": "lekcja-26.json",
+      "liczba": 10
+    },
+    {
+      "lekcja": 27,
+      "temat": "Pomoc programu i instrukcja użytkownika",
+      "plik": "lekcja-27.json",
+      "liczba": 10
+    },
+    {
+      "lekcja": 28,
+      "temat": "Dokumentacja wdrożenia projektu",
+      "plik": "lekcja-28.json",
+      "liczba": 10
+    },
+    {
+      "lekcja": 29,
+      "temat": "Git w testowaniu i dokumentowaniu (README, CHANGELOG, wersjonowanie)",
+      "plik": "lekcja-29.json",
+      "liczba": 10
+    },
+    {
+      "lekcja": 30,
+      "temat": "Praca zespołowa: standardy dokumentacji, kontrola jakości",
+      "plik": "lekcja-30.json",
+      "liczba": 10
+    }
+  ],
+  "razem": 280
+}

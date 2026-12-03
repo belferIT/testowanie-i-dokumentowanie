@@ -1,0 +1,142 @@
+[
+ {
+  "id": "L08-01",
+  "lekcja": 8,
+  "kryterium": "INF.04.8.1.1",
+  "pytanie": "Który framework służy do pisania testów jednostkowych w języku C#?",
+  "odpowiedzi": [
+   "JUnit",
+   "pytest",
+   "xUnit",
+   "Jest"
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "xUnit (obok NUnit i MSTest) to framework testów jednostkowych dla platformy .NET i języka C#. JUnit jest przeznaczony dla Javy, pytest dla Pythona, a Jest dla JavaScriptu."
+ },
+ {
+  "id": "L08-02",
+  "lekcja": 8,
+  "kryterium": "INF.04.8.3.9",
+  "pytanie": "Środowisko, które jest wierną kopią produkcji i służy do testów akceptacyjnych oraz próbnego wdrożenia, to środowisko",
+  "odpowiedzi": [
+   "przedprodukcyjne (staging).",
+   "deweloperskie.",
+   "produkcyjne.",
+   "lokalne programisty."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Staging odwzorowuje produkcję (konfiguracja, wersje, podobne dane), ale nie korzystają z niego klienci – dlatego tam sprawdza się wdrożenie i testy akceptacyjne. Środowisko deweloperskie i lokalne to komputer programisty, a na produkcji pracują prawdziwi użytkownicy."
+ },
+ {
+  "id": "L08-03",
+  "lekcja": 8,
+  "kryterium": "INF.04.8.3.9",
+  "pytanie": "Jakie dane należy wykorzystać w środowisku testowym aplikacji przychodni lekarskiej?",
+  "odpowiedzi": [
+   "Kopię prawdziwej bazy pacjentów, bo jest najbardziej realistyczna.",
+   "Dane prawdziwych pacjentów, ale tylko nazwiska i numery PESEL.",
+   "Żadnych danych – testy wykonuje się na pustej bazie.",
+   "Dane sztuczne lub zanonimizowane, przygotowane specjalnie do testów."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Dane osobowe, a zwłaszcza medyczne, są chronione przez RODO, więc w testach używa się danych wygenerowanych lub zanonimizowanych. Kopiowanie prawdziwej bazy (nawet części danych) narusza przepisy. Pusta baza nie pozwala przetestować większości funkcji."
+ },
+ {
+  "id": "L08-04",
+  "lekcja": 8,
+  "kryterium": "INF.04.8.1.1",
+  "pytanie": "Które narzędzie służy do testów obciążeniowych aplikacji internetowej?",
+  "odpowiedzi": [
+   "Git",
+   "JMeter",
+   "Doxygen",
+   "Moq"
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "JMeter generuje ruch wielu wirtualnych użytkowników i mierzy czasy odpowiedzi serwera. Git to system kontroli wersji, Doxygen generuje dokumentację z komentarzy, a Moq tworzy atrapy obiektów w testach jednostkowych."
+ },
+ {
+  "id": "L08-05",
+  "lekcja": 8,
+  "kryterium": "INF.04.8.3.9",
+  "pytanie": "Jaka jest główna zaleta użycia kontenerów (np. Docker) do przygotowania środowiska testowego?",
+  "odpowiedzi": [
+   "Kontenery eliminują potrzebę pisania testów jednostkowych.",
+   "Kontenery wielokrotnie przyspieszają kompilację kodu C#.",
+   "Identyczne środowisko uruchomisz szybko na każdym komputerze.",
+   "Kontenery automatycznie wykrywają i poprawiają defekty w kodzie."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Obraz kontenera zawiera system, zależności i konfigurację, więc każdy uruchamia dokładnie to samo środowisko – znika problem „u mnie działa”. Kontenery nie zastępują testów, nie poprawiają defektów i nie służą do przyspieszania kompilacji."
+ },
+ {
+  "id": "L08-06",
+  "lekcja": 8,
+  "kryterium": "INF.04.8.1.1",
+  "pytanie": "Którym poleceniem uruchomisz z wiersza poleceń testy projektu .NET?",
+  "odpowiedzi": [
+   "`dotnet test`",
+   "`dotnet publish`",
+   "`git test`",
+   "`dotnet new xunit`"
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "dotnet test kompiluje projekty testowe i uruchamia testy, pokazując wynik. dotnet publish przygotowuje aplikację do wdrożenia, dotnet new xunit tworzy nowy projekt testów, a polecenie git test nie istnieje."
+ },
+ {
+  "id": "L08-07",
+  "lekcja": 8,
+  "kryterium": "INF.04.8.1.1",
+  "pytanie": "Do automatyzacji testów interfejsu aplikacji internetowej w przeglądarce można użyć",
+  "odpowiedzi": [
+   "coverlet lub ReportGenerator.",
+   "Selenium lub Playwright.",
+   "JaCoCo lub coverage.py.",
+   "Bugzilli lub Jiry."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Selenium i Playwright sterują przeglądarką: wypełniają formularze, klikają i sprawdzają wyświetlane elementy. coverlet i JaCoCo mierzą pokrycie kodu (odpowiednio .NET i Java), a Bugzilla służy do zgłaszania defektów."
+ },
+ {
+  "id": "L08-08",
+  "lekcja": 8,
+  "kryterium": "INF.04.8.3.9",
+  "pytanie": "Dlaczego środowisko testowe powinno mieć te same wersje oprogramowania (np. .NET, serwera bazy danych) co środowisko produkcyjne?",
+  "odpowiedzi": [
+   "Bo inne wersje są niedozwolone przez licencję .NET.",
+   "Bo testy jednostkowe działają tylko na jednej wersji .NET.",
+   "Bo wtedy nie trzeba wykonywać testów akceptacyjnych.",
+   "Bo różnice wersji mogą ukryć lub wywołać awarie."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Zachowanie programu może zależeć od wersji platformy i bibliotek. Jeśli środowiska się różnią, testy mogą przejść, a na produkcji pojawi się awaria (albo odwrotnie). Zgodność wersji nie zwalnia z testów akceptacyjnych, a licencje nie są tu powodem."
+ },
+ {
+  "id": "L08-09",
+  "lekcja": 8,
+  "kryterium": "INF.04.8.1.1",
+  "pytanie": "Okno Visual Studio, w którym można przeglądać, uruchamiać i debugować testy jednostkowe, to",
+  "odpowiedzi": [
+   "Eksplorator rozwiązań (Solution Explorer).",
+   "Lista błędów (Error List).",
+   "Eksplorator testów (Test Explorer).",
+   "Okno Wyjście (Output)."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Eksplorator testów wyświetla wszystkie testy w rozwiązaniu, ich status (zaliczony, niezaliczony) i pozwala je uruchamiać lub debugować. Eksplorator rozwiązań pokazuje pliki projektu, Lista błędów – błędy i ostrzeżenia kompilacji, a okno Wyjście – komunikaty narzędzi."
+ },
+ {
+  "id": "L08-10",
+  "lekcja": 8,
+  "kryterium": "INF.04.8.3.9",
+  "pytanie": "Co należy zapewnić, aby testy automatyczne korzystające z bazy danych były powtarzalne?",
+  "odpowiedzi": [
+   "Przed testami przywrócić bazę do znanego stanu początkowego.",
+   "Uruchamiać testy tylko raz dziennie, w nocy, na serwerze.",
+   "Korzystać bezpośrednio z produkcyjnej bazy danych klienta.",
+   "Wyłączyć asercje w testach, które korzystają z bazy danych."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Test powinien dawać ten sam wynik przy każdym uruchomieniu, więc baza musi mieć przed testem ten sam, znany stan (np. odtworzona z kopii lub skryptu). Rzadsze uruchamianie nie rozwiązuje problemu, baza produkcyjna jest niedopuszczalna, a wyłączenie asercji sprawia, że test niczego nie sprawdza."
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "id": "L17-01",
+  "lekcja": 17,
+  "kryterium": "INF.04.8.3.5",
+  "pytanie": "Norma ISO 9241-11 opisuje użyteczność za pomocą trzech miar. Są to:",
+  "odpowiedzi": [
+   "szybkość, pamięć, przepustowość.",
+   "skuteczność, wydajność i satysfakcja.",
+   "pokrycie, złożoność, liczba defektów.",
+   "kompatybilność, przenaszalność, bezpieczeństwo."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Użyteczność to możliwość osiągnięcia celu skutecznie (czy się udało), wydajnie (jakim kosztem) i z satysfakcją (jak użytkownik to odebrał). Szybkość i przepustowość to miary wydajności systemu, pokrycie i złożoność dotyczą kodu, a kompatybilność i przenaszalność to inne cechy jakości."
+ },
+ {
+  "id": "L17-02",
+  "lekcja": 17,
+  "kryterium": "INF.04.8.3.5",
+  "pytanie": "Uczestnik testu wykonuje zadanie i na bieżąco mówi, co robi, czego szuka i co go zaskakuje. Jest to metoda",
+  "odpowiedzi": [
+   "myślenia na głos (think aloud).",
+   "testu obciążeniowego (load).",
+   "inspekcji kodu (inspection).",
+   "testu A/B (split test)."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Myślenie na głos pozwala poznać tok rozumowania użytkownika i zrozumieć, dlaczego coś jest dla niego niejasne. Test obciążeniowy bada wydajność, inspekcja to przegląd dokumentu lub kodu, a test A/B porównuje dwie wersje interfejsu na dużej grupie użytkowników."
+ },
+ {
+  "id": "L17-03",
+  "lekcja": 17,
+  "kryterium": "INF.04.8.3.5",
+  "pytanie": "Eksperci sprawdzają interfejs według listy uznanych zasad, np. „widoczność stanu systemu” i „zapobieganie błędom”. Jest to",
+  "odpowiedzi": [
+   "test penetracyjny.",
+   "test jednostkowy.",
+   "ocena heurystyczna.",
+   "analiza pokrycia kodu."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Ocena heurystyczna polega na sprawdzaniu interfejsu przez ekspertów według zasad (heurystyk), np. 10 heurystyk Nielsena. Test penetracyjny dotyczy bezpieczeństwa, test jednostkowy – pojedynczej metody, a pokrycie kodu – testów automatycznych."
+ },
+ {
+  "id": "L17-04",
+  "lekcja": 17,
+  "kryterium": "INF.04.8.3.5",
+  "pytanie": "Jaki minimalny kontrast tekstu do tła dla zwykłego tekstu wymaga WCAG na poziomie AA?",
+  "odpowiedzi": [
+   "1,5 : 1",
+   "2 : 1",
+   "10 : 1",
+   "4,5 : 1"
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "WCAG AA wymaga kontrastu co najmniej 4,5 : 1 dla zwykłego tekstu i 3 : 1 dla dużego. Wartości 1,5 : 1 i 2 : 1 są za niskie dla osób słabowidzących, a 10 : 1 przekracza wymagania (poziom AAA wymaga 7 : 1)."
+ },
+ {
+  "id": "L17-05",
+  "lekcja": 17,
+  "kryterium": "INF.04.8.3.5",
+  "pytanie": "W formularzu błędnie wypełnione pola są oznaczone wyłącznie czerwonym kolorem ramki. Jakie wymaganie dostępności jest naruszone?",
+  "odpowiedzi": [
+   "Informacja nie może być przekazywana tylko kolorem.",
+   "Ramki pól formularza nie mogą mieć żadnego koloru.",
+   "Formularz musi mieć co najmniej dziesięć pól.",
+   "Komunikaty o błędach są w formularzach niedozwolone."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Osoba z daltonizmem lub niewidoma (czytnik ekranu) nie odczyta informacji przekazanej samym kolorem. Wymagany jest tekst przy polu, np. „Podaj poprawny adres e-mail”. Kolorowe ramki są dozwolone jako dodatek, a liczba pól i zakaz komunikatów nie mają związku z WCAG."
+ },
+ {
+  "id": "L17-06",
+  "lekcja": 17,
+  "kryterium": "INF.04.8.3.5",
+  "pytanie": "Ilu uczestników wystarcza zwykle w jednej rundzie testu użyteczności, aby wykryć większość najpoważniejszych problemów?",
+  "odpowiedzi": [
+   "1",
+   "około 5",
+   "co najmniej 100",
+   "wszyscy przyszli użytkownicy"
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Obserwacje Jakoba Nielsena pokazują, że już około 5 uczestników ujawnia większość poważnych problemów, a kolejne osoby powtarzają te same. Lepiej więc robić kilka małych testów po kolejnych poprawkach. Jedna osoba to za mało, a testy na setkach osób są drogie i rzadko potrzebne na tym etapie."
+ },
+ {
+  "id": "L17-07",
+  "lekcja": 17,
+  "kryterium": "INF.04.8.3.5",
+  "pytanie": "Dlaczego testów użyteczności nie da się w pełni zautomatyzować?",
+  "odpowiedzi": [
+   "Bo nie istnieją narzędzia wspierające takie testy.",
+   "Bo testy użyteczności są testami funkcjonalnymi.",
+   "Bo wygodę i zrozumiałość ocenić może tylko człowiek.",
+   "Bo użyteczność dotyczy wyłącznie kodu źródłowego."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Automat może sprawdzić np. kontrast czy brak tekstów alternatywnych, ale nie oceni, czy ekran jest zrozumiały i czy użytkownik się nie gubi. Narzędzia wspierające istnieją (Lighthouse, WAVE, analityka), testy użyteczności są niefunkcjonalne, a użyteczność dotyczy interfejsu, nie kodu."
+ },
+ {
+  "id": "L17-08",
+  "lekcja": 17,
+  "kryterium": "INF.04.8.3.5",
+  "pytanie": "W aplikacji .NET MAUI czytnik ekranu przy obrazie odczytuje tylko słowo „obraz”. Co należy dodać do elementu `Image`?",
+  "odpowiedzi": [
+   "`FontSize=\"24\"` dla większej czytelności",
+   "`IsVisible=\"False\"` dla czytników ekranu",
+   "`BackgroundColor=\"White\"` dla kontrastu",
+   "`SemanticProperties.Description`"
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "SemanticProperties.Description dostarcza tekst, który czytnik ekranu odczyta zamiast słowa „obraz” – to odpowiednik atrybutu alt w HTML. Rozmiar czcionki i kolor tła nie wpływają na to, co odczyta czytnik ekranu, a ukrycie obrazu odbiera informację wszystkim użytkownikom."
+ },
+ {
+  "id": "L17-09",
+  "lekcja": 17,
+  "kryterium": "INF.04.8.3.5",
+  "pytanie": "Która zmiana realizuje heurystykę „zapobieganie błędom”?",
+  "odpowiedzi": [
+   "Potwierdzenie przed trwałym usunięciem konta.",
+   "Zmiana koloru logo firmy na bardziej wyrazisty.",
+   "Dodanie animacji powitalnej na stronie startowej.",
+   "Wydłużenie czasu sesji użytkownika do 24 godzin."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Potwierdzenie przed nieodwracalną operacją chroni użytkownika przed przypadkowym błędem. Kolor logo i animacja dotyczą estetyki, a długość sesji to kwestia wygody i bezpieczeństwa, a nie zapobiegania błędom użytkownika."
+ },
+ {
+  "id": "L17-10",
+  "lekcja": 17,
+  "kryterium": "INF.04.8.3.5",
+  "pytanie": "Sklep pokazuje połowie klientów zielony przycisk „Kup teraz”, a drugiej połowie – pomarańczowy, i porównuje liczbę zamówień. Jest to",
+  "odpowiedzi": [
+   "test regresyjny.",
+   "test A/B.",
+   "test integracyjny.",
+   "przegląd kodu."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "W teście A/B różne grupy użytkowników widzą różne wersje, a decyzję podejmuje się na podstawie zmierzonych wyników. Test regresyjny sprawdza, czy zmiana niczego nie zepsuła, test integracyjny – współpracę modułów, a przegląd kodu to testowanie statyczne."
+ }
+]

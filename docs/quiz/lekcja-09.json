@@ -1,0 +1,142 @@
+[
+ {
+  "id": "L09-01",
+  "lekcja": 9,
+  "kryterium": "INF.04.4.1.2",
+  "pytanie": "Które zdanie poprawnie opisuje interpreter?",
+  "odpowiedzi": [
+   "Tłumaczy cały program na kod maszynowy przed uruchomieniem.",
+   "Wykonuje kod źródłowy instrukcja po instrukcji w trakcie działania programu.",
+   "Służy wyłącznie do wyszukiwania błędów w kodzie.",
+   "Łączy skompilowane moduły w jeden plik wykonywalny."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Interpreter czyta i wykonuje program na bieżąco, dlatego błąd w dalszej części kodu wychodzi dopiero, gdy wykonanie do niej dojdzie. Tłumaczenie całego programu przed uruchomieniem to zadanie kompilatora, szukanie błędów wspiera debugger, a łączenie modułów – konsolidator (linker)."
+ },
+ {
+  "id": "L09-02",
+  "lekcja": 9,
+  "kryterium": "INF.04.4.1.2",
+  "pytanie": "Którego błędu kompilator C# NIE wykryje?",
+  "odpowiedzi": [
+   "Brakującego średnika na końcu instrukcji.",
+   "Przypisania tekstu do zmiennej typu `int`.",
+   "Użycia niezadeklarowanej zmiennej.",
+   "Użycia znaku `-` zamiast `+` we wzorze na sumę."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Zamiana operatora daje poprawny składniowo kod, który po prostu liczy co innego – to błąd logiczny, którego kompilator nie rozpozna. Brak średnika, niezgodność typów i niezadeklarowana zmienna to błędy wykrywane podczas kompilacji."
+ },
+ {
+  "id": "L09-03",
+  "lekcja": 9,
+  "kryterium": "INF.04.4.1.3",
+  "pytanie": "W Visual Studio program zatrzymał się na linii `wynik = Oblicz(x);`. Który klawisz pozwala wejść do wnętrza metody `Oblicz` i śledzić ją krok po kroku?",
+  "odpowiedzi": [
+   "F11 (Step Into)",
+   "F10 (Step Over)",
+   "Shift+F11 (Step Out)",
+   "F9"
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "F11 wkracza do wywoływanej metody. F10 wykonuje całą linię razem z metodą, bez wchodzenia do środka. Shift+F11 wychodzi z bieżącej metody, a F9 stawia lub usuwa pułapkę."
+ },
+ {
+  "id": "L09-04",
+  "lekcja": 9,
+  "kryterium": "INF.04.4.1.3",
+  "pytanie": "Pętla wykonuje się 10 000 razy, a błąd pojawia się dopiero przy `i == 9876`. Co najlepiej zastosować?",
+  "odpowiedzi": [
+   "Zwykłą pułapkę i 9876 razy nacisnąć F5.",
+   "Pułapkę warunkową z warunkiem `i == 9876`.",
+   "Uruchomienie programu bez debugowania (Ctrl+F5).",
+   "Usunięcie pętli z programu."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Pułapka warunkowa zatrzyma program dopiero wtedy, gdy warunek będzie prawdziwy, czyli dokładnie w interesującym obrocie pętli. Wielokrotne naciskanie F5 jest niepraktyczne, uruchomienie bez debugowania w ogóle się nie zatrzyma, a usunięcie pętli zmienia program."
+ },
+ {
+  "id": "L09-05",
+  "lekcja": 9,
+  "kryterium": "INF.04.4.1.3",
+  "pytanie": "Które okno debuggera pokazuje łańcuch wywołań metod prowadzący do bieżącego miejsca w programie?",
+  "odpowiedzi": [
+   "Czujka (Watch).",
+   "Lista błędów.",
+   "Stos wywołań (Call Stack).",
+   "Eksplorator rozwiązań."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Stos wywołań pokazuje, która metoda wywołała którą – od Main do bieżącej linii. Czujka wyświetla wartości wybranych zmiennych i wyrażeń, Lista błędów – komunikaty kompilatora, a Eksplorator rozwiązań – pliki projektu."
+ },
+ {
+  "id": "L09-06",
+  "lekcja": 9,
+  "kryterium": "INF.04.8.1.3",
+  "pytanie": "Metoda ma zsumować wszystkie elementy tablicy. Dla `{ 2, 4, 6 }` zwraca 10. Gdzie jest defekt?\n```csharp\nint suma = 0;\nfor (int i = 0; i < liczby.Length - 1; i++)\n    suma += liczby[i];\nreturn suma;\n```",
+  "odpowiedzi": [
+   "W inicjalizacji `suma = 0` przed pętlą.",
+   "W instrukcji `suma += liczby[i]` w pętli.",
+   "W instrukcji `return suma` po pętli.",
+   "W warunku pętli `i < liczby.Length - 1`."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Warunek i < Length - 1 kończy pętlę przed ostatnim indeksem, więc dodawane są tylko 2 i 4 (wynik 10 zamiast 12). Inicjalizacja sumy zerem, dodawanie i zwracanie wyniku są poprawne. Poprawny warunek to i < liczby.Length."
+ },
+ {
+  "id": "L09-07",
+  "lekcja": 9,
+  "kryterium": "INF.04.4.1.2",
+  "pytanie": "Do jakiej postaci kompilator C# tłumaczy kod źródłowy?",
+  "odpowiedzi": [
+   "Do kodu pośredniego IL, kompilowanego przez JIT przy uruchomieniu.",
+   "Bezpośrednio do kodu źródłowego w języku Python.",
+   "Do pliku HTML wyświetlanego przez przeglądarkę.",
+   "Nie tłumaczy – kod C# jest interpretowany linia po linii."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Kompilator C# tworzy kod pośredni (IL, Intermediate Language) zapisany w pliku .dll lub .exe, a środowisko .NET kompiluje go „w locie” (JIT) do kodu maszynowego. C# nie jest tłumaczony na Pythona ani HTML i nie jest klasycznie interpretowany."
+ },
+ {
+  "id": "L09-08",
+  "lekcja": 9,
+  "kryterium": "INF.04.8.1.3",
+  "pytanie": "Jaki jest pierwszy krok przy szukaniu przyczyny zgłoszonej awarii?",
+  "odpowiedzi": [
+   "Przepisanie całego modułu od nowa, innym sposobem.",
+   "Odtworzenie awarii: ustalenie danych i kroków.",
+   "Usunięcie wszystkich pułapek ustawionych w kodzie.",
+   "Zamknięcie zgłoszenia jako nieodtwarzalnego."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Bez odtworzenia awarii nie da się sprawdzić, gdzie powstaje zły wynik, ani potwierdzić poprawki. Przepisywanie modułu jest kosztowne i może wprowadzić nowe defekty, a zamknięcie zgłoszenia bez analizy pozostawia problem u użytkownika."
+ },
+ {
+  "id": "L09-09",
+  "lekcja": 9,
+  "kryterium": "INF.04.4.1.3",
+  "pytanie": "Do czego służy okno Czujka (Watch) w debuggerze?",
+  "odpowiedzi": [
+   "Do mierzenia czasu wykonania poszczególnych metod.",
+   "Do automatycznego poprawiania znalezionych defektów.",
+   "Do śledzenia wartości wybranych zmiennych i wyrażeń.",
+   "Do wyświetlania historii zmian pliku w Git."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "W oknie Czujka wpisuje się zmienne lub wyrażenia (np. suma / licznik) i obserwuje ich wartości przy każdym kroku. Czas wykonania mierzy profiler, debugger niczego sam nie poprawia, a historię zmian pokazuje Git."
+ },
+ {
+  "id": "L09-10",
+  "lekcja": 9,
+  "kryterium": "INF.04.4.1.3",
+  "pytanie": "Jak działa punkt śledzenia (tracepoint)?",
+  "odpowiedzi": [
+   "Zatrzymuje program przy każdej kolejnej instrukcji.",
+   "Wyłącza kompilację linii, w której został ustawiony.",
+   "Usuwa z pamięci zmienne lokalne bieżącej metody.",
+   "Nie zatrzymuje programu, tylko wypisuje komunikat."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Punkt śledzenia to pułapka, która zamiast zatrzymywać program, zapisuje komunikat – pozwala śledzić wartości bez przerywania działania i bez dopisywania Console.WriteLine do kodu. Nie wpływa na kompilację ani na zmienne."
+ }
+]

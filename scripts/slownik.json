@@ -1,0 +1,770 @@
+[
+ {
+  "id": "analiza-statyczna",
+  "haslo": "Analiza statyczna",
+  "ang": "*static analysis*",
+  "opis": "Sprawdzanie kodu źródłowego przez narzędzie, bez uruchamiania programu. Wykrywa m.in. nieużywane zmienne, nieosiągalny kod, naruszenia zasad stylu i niektóre luki bezpieczeństwa. Przykłady narzędzi: ostrzeżenia kompilatora, analizatory Roslyn, SonarQube, ESLint, Pylint."
+ },
+ {
+  "id": "awaria",
+  "haslo": "Awaria",
+  "ang": "*failure*",
+  "opis": "Zaobserwowane niepoprawne działanie programu, np. zły wynik, zawieszenie, komunikat o wyjątku. Najczęściej jest skutkiem wykonania kodu z defektem."
+ },
+ {
+  "id": "blad",
+  "haslo": "Błąd",
+  "ang": "*error, mistake*",
+  "opis": "Pomyłka człowieka, np. źle zrozumiane wymaganie albo nieuwaga przy pisaniu kodu. Błąd wprowadza do produktu defekt."
+ },
+ {
+  "id": "cykl-zycia-oprogramowania",
+  "haslo": "Cykl życia oprogramowania",
+  "ang": "*software development lifecycle, SDLC*",
+  "opis": "Kolejne etapy istnienia programu: wymagania, projekt, kodowanie, testy, wdrożenie, utrzymanie i wycofanie. Sposób ułożenia etapów opisuje model cyklu życia (np. kaskadowy, V, zwinny)."
+ },
+ {
+  "id": "debugowanie",
+  "haslo": "Debugowanie",
+  "ang": "*debugging*",
+  "opis": "Szukanie w kodzie przyczyny awarii, jej analiza i usunięcie defektu. Wykonuje je zwykle programista, często z pomocą debuggera. To nie to samo co testowanie."
+ },
+ {
+  "id": "defekt",
+  "haslo": "Defekt",
+  "ang": "*defect, bug, fault*",
+  "opis": "Wada w produkcie pracy – w kodzie, wymaganiach lub dokumentacji – która może spowodować awarię. Potocznie nazywany „bugiem”."
+ },
+ {
+  "id": "inspekcja",
+  "haslo": "Inspekcja",
+  "ang": "*inspection*",
+  "opis": "Najbardziej formalny rodzaj przeglądu: prowadzi go moderator, uczestnicy mają przypisane role, korzysta się z list kontrolnych, a wyniki są mierzone."
+ },
+ {
+  "id": "iso-iec-25010",
+  "haslo": "ISO/IEC 25010",
+  "ang": "",
+  "opis": "Międzynarodowa norma opisująca model jakości produktu programowego. Wymienia cechy jakości, m.in. przydatność funkcjonalną, wydajność, kompatybilność, użyteczność, niezawodność, bezpieczeństwo, utrzymywalność i przenaszalność."
+ },
+ {
+  "id": "jakosc-oprogramowania",
+  "haslo": "Jakość oprogramowania",
+  "ang": "*software quality*",
+  "opis": "Stopień, w jakim program spełnia wymagania oraz potrzeby i oczekiwania użytkowników."
+ },
+ {
+  "id": "klasy-rownowaznosci",
+  "haslo": "Klasy równoważności",
+  "ang": "*equivalence partitioning*",
+  "opis": "Technika czarnej skrzynki: dane wejściowe dzieli się na grupy (klasy), które program powinien traktować tak samo, i z każdej klasy wybiera się co najmniej jedną wartość testową."
+ },
+ {
+  "id": "metodyka-zwinna",
+  "haslo": "Metodyka zwinna",
+  "ang": "*agile*",
+  "opis": "Podejście do wytwarzania oprogramowania w krótkich iteracjach, ze stałym kontaktem z klientem i gotowością na zmiany. Najpopularniejszy przykład to Scrum. Testowanie odbywa się w każdej iteracji."
+ },
+ {
+  "id": "model-kaskadowy",
+  "haslo": "Model kaskadowy",
+  "ang": "*waterfall model*",
+  "opis": "Model cyklu życia, w którym etapy następują po sobie, a do poprzedniego etapu się nie wraca. Testowanie odbywa się dopiero po zakończeniu kodowania."
+ },
+ {
+  "id": "model-v",
+  "haslo": "Model V",
+  "ang": "*V-model*",
+  "opis": "Model cyklu życia, w którym każdemu etapowi tworzenia odpowiada poziom testów: wymaganiom – testy akceptacyjne, specyfikacji systemu – systemowe, architekturze – integracyjne, projektowi modułów – jednostkowe."
+ },
+ {
+  "id": "pokrycie-galezi",
+  "haslo": "Pokrycie gałęzi",
+  "ang": "*branch coverage*",
+  "opis": "Odsetek gałęzi (wyników decyzji: true i false w instrukcjach if, pętlach, switch) wykonanych przez testy. 100% pokrycia gałęzi oznacza też 100% pokrycia instrukcji."
+ },
+ {
+  "id": "pokrycie-instrukcji",
+  "haslo": "Pokrycie instrukcji",
+  "ang": "*statement coverage*",
+  "opis": "Odsetek instrukcji kodu wykonanych przez testy. Najsłabsza miara pokrycia kodu."
+ },
+ {
+  "id": "przeglad",
+  "haslo": "Przegląd",
+  "ang": "*review*",
+  "opis": "Testowanie statyczne, w którym ludzie czytają produkt pracy (kod, wymagania, projekt) i szukają defektów. Rodzaje: nieformalny, przejrzenie, techniczny, inspekcja."
+ },
+ {
+  "id": "przyczyna-zrodlowa",
+  "haslo": "Przyczyna źródłowa",
+  "ang": "*root cause*",
+  "opis": "Pierwotny powód, dla którego doszło do błędu i defektu, np. niejasne wymaganie, presja czasu, brak wiedzy. Jej usunięcie zapobiega podobnym defektom w przyszłości."
+ },
+ {
+  "id": "testowanie",
+  "haslo": "Testowanie",
+  "ang": "*testing*",
+  "opis": "Proces sprawdzania programu i związanej z nim dokumentacji, aby wykryć defekty, ocenić jakość i upewnić się, że produkt spełnia wymagania. Obejmuje planowanie, projektowanie, wykonanie testów i raportowanie wyników."
+ },
+ {
+  "id": "testowanie-bialoskrzynkowe",
+  "haslo": "Testowanie białoskrzynkowe",
+  "ang": "*white-box testing*",
+  "opis": "Testowanie oparte na wewnętrznej strukturze programu. Tester zna kod i projektuje testy tak, aby wykonały określone instrukcje lub gałęzie."
+ },
+ {
+  "id": "testowanie-czarnoskrzynkowe",
+  "haslo": "Testowanie czarnoskrzynkowe",
+  "ang": "*black-box testing*",
+  "opis": "Testowanie oparte na specyfikacji, bez znajomości kodu. Techniki: klasy równoważności, wartości brzegowe, tablice decyzyjne, przejścia między stanami."
+ },
+ {
+  "id": "testowanie-dynamiczne",
+  "haslo": "Testowanie dynamiczne",
+  "ang": "*dynamic testing*",
+  "opis": "Testowanie, które wymaga uruchomienia programu, np. testy jednostkowe, systemowe, wydajnościowe."
+ },
+ {
+  "id": "testowanie-eksploracyjne",
+  "haslo": "Testowanie eksploracyjne",
+  "ang": "*exploratory testing*",
+  "opis": "Technika oparta na doświadczeniu: tester równocześnie poznaje aplikację, projektuje i wykonuje testy, bez szczegółowego scenariusza przygotowanego wcześniej."
+ },
+ {
+  "id": "testowanie-potwierdzajace",
+  "haslo": "Testowanie potwierdzające",
+  "ang": "*confirmation testing*, potocznie *retest*",
+  "opis": "Ponowne wykonanie testu, który wcześniej wykazał awarię, aby sprawdzić, czy poprawka usunęła defekt."
+ },
+ {
+  "id": "testowanie-regresyjne",
+  "haslo": "Testowanie regresyjne",
+  "ang": "*regression testing*",
+  "opis": "Testowanie po zmianie w programie, które sprawdza, czy zmiana nie zepsuła funkcji działających wcześniej. Zwykle automatyzowane."
+ },
+ {
+  "id": "testowanie-statyczne",
+  "haslo": "Testowanie statyczne",
+  "ang": "*static testing*",
+  "opis": "Testowanie bez uruchamiania programu: przeglądy i analiza statyczna. Można je stosować do kodu, wymagań i dokumentacji."
+ },
+ {
+  "id": "testowanie-szaroskrzynkowe",
+  "haslo": "Testowanie szaroskrzynkowe",
+  "ang": "*grey-box testing*",
+  "opis": "Testowanie przez interfejs programu, przy częściowej znajomości jego budowy, np. struktury bazy danych lub API."
+ },
+ {
+  "id": "walidacja",
+  "haslo": "Walidacja",
+  "ang": "*validation*",
+  "opis": "Sprawdzenie, czy produkt spełnia rzeczywiste potrzeby użytkownika i nadaje się do zamierzonego użycia. Odpowiada na pytanie: „Czy budujemy właściwy produkt?”."
+ },
+ {
+  "id": "wartosci-brzegowe",
+  "haslo": "Wartości brzegowe",
+  "ang": "*boundary value analysis*",
+  "opis": "Technika czarnej skrzynki: testuje się wartości na granicach klas równoważności (np. 49 i 50 dla progu „od 50”), bo na granicach programiści najczęściej się mylą."
+ },
+ {
+  "id": "weryfikacja",
+  "haslo": "Weryfikacja",
+  "ang": "*verification*",
+  "opis": "Sprawdzenie, czy produkt jest zgodny ze specyfikacją i projektem. Odpowiada na pytanie: „Czy budujemy produkt poprawnie?”."
+ },
+ {
+  "id": "zgadywanie-bledow",
+  "haslo": "Zgadywanie błędów",
+  "ang": "*error guessing*",
+  "opis": "Technika oparta na doświadczeniu: tester przewiduje typowe pomyłki programistów (puste pole, zero, wartość ujemna, bardzo długi tekst) i projektuje testy, które je wykryją."
+ },
+ {
+  "id": "api",
+  "haslo": "API",
+  "ang": "*application programming interface*",
+  "opis": "Interfejs programistyczny – zestaw operacji, przez które jeden program korzysta z innego (np. adresy i formaty żądań HTTP usługi sieciowej albo publiczne metody biblioteki)."
+ },
+ {
+  "id": "asercja",
+  "haslo": "Asercja",
+  "ang": "*assertion*",
+  "opis": "Instrukcja w teście sprawdzająca, czy warunek jest spełniony, np. `Assert.Equal(oczekiwana, rzeczywista)`. Fałszywa asercja kończy test niepowodzeniem."
+ },
+ {
+  "id": "atrapa",
+  "haslo": "Atrapa",
+  "ang": "*test double*",
+  "opis": "Obiekt zastępujący w teście prawdziwą zależność (bazę danych, usługę sieciową, zegar). Rodzaje: zaślepka, mock, fake, szpieg."
+ },
+ {
+  "id": "automatyzacja-testow",
+  "haslo": "Automatyzacja testów",
+  "ang": "*test automation*",
+  "opis": "Wykonywanie testów przez program: skrypt uruchamia testy, porównuje wyniki z oczekiwanymi i tworzy raport. Opłaca się głównie przy testach często powtarzanych, np. regresyjnych."
+ },
+ {
+  "id": "bdd",
+  "haslo": "BDD",
+  "ang": "*Behavior-Driven Development*",
+  "opis": "Podejście, w którym wymagania i kryteria akceptacji zapisuje się jako przykłady zachowania w formacie Given–When–Then (język Gherkin). Scenariusze mogą być uruchamiane jako testy automatyczne (Reqnroll, Cucumber)."
+ },
+ {
+  "id": "blad-logiczny",
+  "haslo": "Błąd logiczny",
+  "ang": "*logic error*",
+  "opis": "Błąd, przy którym program kompiluje się i działa, ale daje zły wynik, np. zły wzór lub zły warunek pętli. Wykrywają go tylko testy."
+ },
+ {
+  "id": "blad-skladniowy",
+  "haslo": "Błąd składniowy",
+  "ang": "*syntax error*",
+  "opis": "Naruszenie reguł zapisu języka programowania (np. brak średnika, niezamknięty nawias). Wykrywa go kompilator lub interpreter przed wykonaniem danej instrukcji."
+ },
+ {
+  "id": "changelog",
+  "haslo": "CHANGELOG",
+  "ang": "*changelog*",
+  "opis": "Plik z listą zmian wprowadzonych w kolejnych wersjach programu, pisany dla ludzi, np. w sekcjach Added, Changed, Fixed, Removed (format Keep a Changelog)."
+ },
+ {
+  "id": "ciagla-integracja",
+  "haslo": "Ciągła integracja",
+  "ang": "*continuous integration, CI*",
+  "opis": "Praktyka częstego łączenia zmian z główną gałęzią repozytorium, przy której każda zmiana automatycznie uruchamia kompilację i testy. Pozwala szybko wykrywać defekty."
+ },
+ {
+  "id": "commit",
+  "haslo": "Commit",
+  "ang": "*commit*",
+  "opis": "Zapisany w systemie kontroli wersji stan plików wraz z opisem zmiany, autorem i datą."
+ },
+ {
+  "id": "cykl-zycia-defektu",
+  "haslo": "Cykl życia defektu",
+  "ang": "*defect lifecycle*",
+  "opis": "Kolejne statusy zgłoszenia defektu, np. Nowy → Przypisany → W naprawie → Naprawiony → Do weryfikacji → Zamknięty, z możliwością ponownego otwarcia lub odrzucenia."
+ },
+ {
+  "id": "dane-testowe",
+  "haslo": "Dane testowe",
+  "ang": "*test data*",
+  "opis": "Dane przygotowane do wykonania testów. Powinny być sztuczne lub zanonimizowane – nie używa się prawdziwych danych osobowych."
+ },
+ {
+  "id": "debugger",
+  "haslo": "Debugger",
+  "ang": "*debugger*",
+  "opis": "Narzędzie pozwalające zatrzymać działający program (pułapki), wykonywać go krok po kroku i oglądać wartości zmiennych oraz stos wywołań."
+ },
+ {
+  "id": "definicja-ukonczenia",
+  "haslo": "Definicja ukończenia",
+  "ang": "*Definition of Done, DoD*",
+  "opis": "Uzgodniona w zespole lista warunków, które musi spełnić każde zadanie, aby uznać je za skończone (np. testy przechodzą, kod przejrzany, dokumentacja zaktualizowana)."
+ },
+ {
+  "id": "docstring",
+  "haslo": "Docstring",
+  "ang": "",
+  "opis": "W Pythonie: napis w potrójnym cudzysłowie na początku modułu, klasy lub funkcji, opisujący ich działanie. Można go odczytać funkcją `help()` i wygenerować z niego dokumentację."
+ },
+ {
+  "id": "dokumentacja-kodu",
+  "haslo": "Dokumentacja kodu",
+  "ang": "*code documentation*",
+  "opis": "Opis budowy programu przeznaczony dla programistów: klasy, metody, parametry, wartości zwracane, wyjątki, architektura. Częściowo generowana z komentarzy dokumentacyjnych."
+ },
+ {
+  "id": "dokumentacja-wdrozenia",
+  "haslo": "Dokumentacja wdrożenia",
+  "ang": "*deployment documentation*",
+  "opis": "Dokument dla administratorów opisujący wymagania systemowe, instalację, konfigurację, weryfikację, plan wycofania i utrzymanie systemu."
+ },
+ {
+  "id": "dostepnosc",
+  "haslo": "Dostępność",
+  "ang": "*accessibility*",
+  "opis": "Cecha aplikacji, dzięki której mogą z niej korzystać także osoby z niepełnosprawnościami (np. niewidome, słabowidzące, z ograniczoną sprawnością rąk). Wymagania opisuje standard WCAG."
+ },
+ {
+  "id": "dziennik-testow",
+  "haslo": "Dziennik testów",
+  "ang": "*test log*",
+  "opis": "Chronologiczny zapis wykonania testów: co, kiedy, kto, na jakiej wersji i z jakim wynikiem przetestował."
+ },
+ {
+  "id": "framework-testowy",
+  "haslo": "Framework testowy",
+  "ang": "*test framework*",
+  "opis": "Biblioteka i narzędzia do pisania i uruchamiania testów automatycznych, np. xUnit, NUnit, MSTest (C#), pytest (Python), JUnit (Java)."
+ },
+ {
+  "id": "generator-dokumentacji",
+  "haslo": "Generator dokumentacji",
+  "ang": "*documentation generator*",
+  "opis": "Narzędzie tworzące dokumentację (np. stronę HTML) z komentarzy w kodzie: DocFX (C#), Doxygen (wiele języków), Javadoc (Java), Sphinx (Python)."
+ },
+ {
+  "id": "historyjka-uzytkownika",
+  "haslo": "Historyjka użytkownika",
+  "ang": "*user story*",
+  "opis": "Krótki opis wymagania z perspektywy użytkownika w formie „Jako [kto] chcę [co], aby [po co]”, uzupełniony kryteriami akceptacji."
+ },
+ {
+  "id": "instrukcja-uzytkownika",
+  "haslo": "Instrukcja użytkownika",
+  "ang": "*user manual*",
+  "opis": "Dokument dla osób korzystających z programu lub aplikacji: wymagania, instalacja lub logowanie, opis interfejsu, funkcje krok po kroku i rozwiązywanie problemów."
+ },
+ {
+  "id": "interpreter",
+  "haslo": "Interpreter",
+  "ang": "*interpreter*",
+  "opis": "Program wykonujący kod źródłowy instrukcja po instrukcji w trakcie działania, bez wcześniejszego tłumaczenia całości (np. Python, PHP)."
+ },
+ {
+  "id": "komentarz",
+  "haslo": "Komentarz",
+  "ang": "*comment*",
+  "opis": "Tekst w kodzie źródłowym pomijany przez kompilator lub interpreter, przeznaczony dla ludzi. W C#: `//` i `/* */`, w Pythonie: `#`."
+ },
+ {
+  "id": "komentarz-dokumentacyjny",
+  "haslo": "Komentarz dokumentacyjny",
+  "ang": "*documentation comment*",
+  "opis": "Komentarz opisujący publiczne elementy kodu w ustalonym formacie, z którego można wygenerować dokumentację: w C# `///` z tagami XML, w Javie `/** */` (Javadoc), w Pythonie docstring."
+ },
+ {
+  "id": "kompilator",
+  "haslo": "Kompilator",
+  "ang": "*compiler*",
+  "opis": "Program tłumaczący cały kod źródłowy na kod maszynowy lub pośredni przed uruchomieniem; wykrywa błędy składniowe i zgłasza ostrzeżenia."
+ },
+ {
+  "id": "kontener",
+  "haslo": "Kontener",
+  "ang": "*container*",
+  "opis": "Lekkie, odizolowane środowisko uruchomieniowe zawierające aplikację z zależnościami i konfiguracją (np. Docker). Pozwala powtarzalnie uruchamiać identyczne środowiska."
+ },
+ {
+  "id": "kontrola-jakosci",
+  "haslo": "Kontrola jakości",
+  "ang": "*quality control, QC*",
+  "opis": "Działania sprawdzające wytworzony produkt w celu wykrycia defektów, np. testy, przeglądy kodu, inspekcje dokumentów."
+ },
+ {
+  "id": "kryteria-akceptacji",
+  "haslo": "Kryteria akceptacji",
+  "ang": "*acceptance criteria*",
+  "opis": "Konkretne, sprawdzalne warunki, które musi spełnić funkcja (historyjka), aby klient ją odebrał. Są podstawą testów akceptacyjnych."
+ },
+ {
+  "id": "kryteria-wejscia-i-wyjscia",
+  "haslo": "Kryteria wejścia i wyjścia",
+  "ang": "*entry / exit criteria*",
+  "opis": "Warunki rozpoczęcia (wejścia) i zakończenia (wyjścia) etapu testów, określone w planie testów, np. „brak otwartych defektów krytycznych”."
+ },
+ {
+  "id": "macierz-sledzenia",
+  "haslo": "Macierz śledzenia",
+  "ang": "*traceability matrix*",
+  "opis": "Tabela łącząca wymagania z przypadkami testowymi. Pokazuje, czy każde wymaganie ma testy, i które testy dotyczą zmienionego wymagania."
+ },
+ {
+  "id": "mock",
+  "haslo": "Mock",
+  "ang": "*mock object*, obiekt pozorny",
+  "opis": "Atrapa, która poza zwracaniem przygotowanych wartości pozwala sprawdzić, czy i jak została wywołana (np. `Verify` w bibliotece Moq)."
+ },
+ {
+  "id": "ocena-heurystyczna",
+  "haslo": "Ocena heurystyczna",
+  "ang": "*heuristic evaluation*",
+  "opis": "Metoda badania użyteczności, w której eksperci sprawdzają interfejs według listy zasad (heurystyk), np. 10 heurystyk Nielsena."
+ },
+ {
+  "id": "oczekiwany-rezultat",
+  "haslo": "Oczekiwany rezultat",
+  "ang": "*expected result*",
+  "opis": "Wynik, jaki powinien dać test zgodnie ze specyfikacją; ustala się go przed wykonaniem testu i porównuje z rzeczywistym rezultatem."
+ },
+ {
+  "id": "optymalizacja",
+  "haslo": "Optymalizacja",
+  "ang": "*optimization*",
+  "opis": "Zmiana programu tak, aby działał szybciej lub zużywał mniej zasobów, przy zachowaniu tych samych wyników. Zaczyna się od pomiaru."
+ },
+ {
+  "id": "piramida-testow",
+  "haslo": "Piramida testów",
+  "ang": "*test pyramid*",
+  "opis": "Model pokazujący proporcje testów automatycznych: najwięcej szybkich testów jednostkowych, mniej integracyjnych i najmniej wolnych testów całego systemu przez interfejs."
+ },
+ {
+  "id": "plan-testow",
+  "haslo": "Plan testów",
+  "ang": "*test plan*",
+  "opis": "Dokument opisujący zakres, cele, podejście, zasoby, harmonogram, środowisko, ryzyka oraz kryteria wejścia i wyjścia testów."
+ },
+ {
+  "id": "plan-wycofania",
+  "haslo": "Plan wycofania",
+  "ang": "*rollback plan*",
+  "opis": "Opis sposobu szybkiego powrotu do poprzedniej, działającej wersji systemu, gdy wdrożenie się nie powiedzie."
+ },
+ {
+  "id": "plik-konfiguracyjny",
+  "haslo": "Plik konfiguracyjny",
+  "ang": "*configuration file*",
+  "opis": "Plik z ustawieniami aplikacji niezależnymi od kodu, np. `appsettings.json` w .NET. Hasła i klucze przechowuje się poza nim (zmienne środowiskowe, menedżer sekretów)."
+ },
+ {
+  "id": "pokrycie-kodu",
+  "haslo": "Pokrycie kodu",
+  "ang": "*code coverage*",
+  "opis": "Procent kodu (instrukcji, gałęzi) wykonanego podczas testów. Niskie pokrycie wskazuje nieprzetestowany kod; wysokie nie gwarantuje dobrych testów."
+ },
+ {
+  "id": "pomoc-kontekstowa",
+  "haslo": "Pomoc kontekstowa",
+  "ang": "*context-sensitive help*",
+  "opis": "Pomoc dotycząca miejsca, w którym użytkownik jest w danej chwili, np. opis bieżącego okna wyświetlany po naciśnięciu F1."
+ },
+ {
+  "id": "pomoc-programu",
+  "haslo": "Pomoc programu",
+  "ang": "*online help*",
+  "opis": "Informacje dla użytkownika dostępne wewnątrz programu: pomoc kontekstowa, podpowiedzi, teksty przy polach, samouczek, FAQ, parametr `--help`."
+ },
+ {
+  "id": "pomylka-o-jeden",
+  "haslo": "Pomyłka o jeden",
+  "ang": "*off-by-one error*",
+  "opis": "Błąd logiczny polegający na wykonaniu pętli lub obliczenia o jeden raz za dużo lub za mało, np. `<=` zamiast `<` w warunku pętli."
+ },
+ {
+  "id": "potok-ci-cd",
+  "haslo": "Potok CI/CD",
+  "ang": "*pipeline*",
+  "opis": "Zautomatyzowany ciąg kroków uruchamiany po zmianie w repozytorium: pobranie kodu, kompilacja, testy, analiza, ewentualnie wdrożenie (np. GitHub Actions)."
+ },
+ {
+  "id": "praca-krokowa",
+  "haslo": "Praca krokowa",
+  "ang": "*stepping*",
+  "opis": "Wykonywanie programu w debuggerze po jednej instrukcji: Step Over (F10), Step Into (F11), Step Out (Shift+F11) w Visual Studio."
+ },
+ {
+  "id": "profiler",
+  "haslo": "Profiler",
+  "ang": "*profiler*",
+  "opis": "Narzędzie mierzące działający program: które metody zużywają najwięcej czasu procesora i pamięci. Pomaga znaleźć wąskie gardła."
+ },
+ {
+  "id": "prototyp",
+  "haslo": "Prototyp",
+  "ang": "*prototype*",
+  "opis": "Wczesna, uproszczona wersja interfejsu (od szkicu do klikalnej makiety), służąca do sprawdzenia pomysłu z użytkownikami przed napisaniem kodu."
+ },
+ {
+  "id": "przejscia-miedzy-stanami",
+  "haslo": "Przejścia między stanami",
+  "ang": "*state transition testing*",
+  "opis": "Technika czarnej skrzynki dla systemów, których zachowanie zależy od stanu i historii zdarzeń (np. blokada konta po 3 błędnych hasłach). Testuje dozwolone i niedozwolone przejścia."
+ },
+ {
+  "id": "przepustowosc",
+  "haslo": "Przepustowość",
+  "ang": "*throughput*",
+  "opis": "Liczba operacji (np. żądań) obsłużonych przez system w jednostce czasu, np. 350 żądań na sekundę."
+ },
+ {
+  "id": "przypadek-testowy",
+  "haslo": "Przypadek testowy",
+  "ang": "*test case*",
+  "opis": "Opis pojedynczego testu: identyfikator, warunki wstępne, dane testowe, kroki, oczekiwany rezultat, a po wykonaniu – rzeczywisty rezultat i status."
+ },
+ {
+  "id": "przypadek-uzycia",
+  "haslo": "Przypadek użycia",
+  "ang": "*use case*",
+  "opis": "Opis interakcji użytkownika (aktora) z systemem prowadzącej do określonego celu, z przebiegiem głównym i alternatywnymi. Podstawa projektowania scenariuszy testowych."
+ },
+ {
+  "id": "pulapka",
+  "haslo": "Pułapka",
+  "ang": "*breakpoint*, punkt przerwania",
+  "opis": "Miejsce w kodzie, w którym debugger zatrzymuje program (w Visual Studio klawisz F9). Może być warunkowa – zatrzymuje tylko przy spełnionym warunku."
+ },
+ {
+  "id": "raport-o-defekcie",
+  "haslo": "Raport o defekcie",
+  "ang": "*defect report, bug report*",
+  "opis": "Zgłoszenie zaobserwowanej awarii: tytuł, środowisko, kroki do odtworzenia, oczekiwany i rzeczywisty rezultat, waga, priorytet, załączniki."
+ },
+ {
+  "id": "raport-z-testow",
+  "haslo": "Raport z testów",
+  "ang": "*test report*",
+  "opis": "Dokument podsumowujący testy: raport z postępu (okresowy) lub raport końcowy z wynikami, miarami, ryzykami i rekomendacją dotyczącą wydania."
+ },
+ {
+  "id": "readme",
+  "haslo": "README",
+  "ang": "*readme file*",
+  "opis": "Plik (zwykle `README.md`) w głównym folderze repozytorium z opisem projektu, wymaganiami, instrukcją instalacji, uruchomienia i testów."
+ },
+ {
+  "id": "refaktoryzacja",
+  "haslo": "Refaktoryzacja",
+  "ang": "*refactoring*",
+  "opis": "Poprawianie struktury i czytelności kodu bez zmiany jego zewnętrznego działania, np. zmiana nazw, wydzielenie metody, usunięcie powtórzeń. Wymaga testów."
+ },
+ {
+  "id": "scenariusz-testowy",
+  "haslo": "Scenariusz testowy",
+  "ang": "*test scenario*",
+  "opis": "Ogólny opis sytuacji lub funkcji do przetestowania (np. „rejestracja użytkownika”), który obejmuje zwykle kilka szczegółowych przypadków testowych."
+ },
+ {
+  "id": "sql-injection",
+  "haslo": "SQL injection",
+  "ang": "wstrzyknięcie SQL",
+  "opis": "Atak polegający na przemyceniu fragmentu polecenia SQL w danych wejściowych, gdy aplikacja skleja zapytanie z tekstem od użytkownika. Ochrona: zapytania parametryzowane."
+ },
+ {
+  "id": "srodowisko-testowe",
+  "haslo": "Środowisko testowe",
+  "ang": "*test environment*",
+  "opis": "Sprzęt, system, oprogramowanie, konfiguracja, sieć i dane potrzebne do wykonania testów. Dla testów systemowych i wydajnościowych powinno przypominać produkcyjne."
+ },
+ {
+  "id": "standard-kodowania",
+  "haslo": "Standard kodowania",
+  "ang": "*coding standard*",
+  "opis": "Uzgodnione w zespole zasady pisania kodu: nazewnictwo (np. PascalCase dla metod w C#), formatowanie, komentarze. Zapisywany np. w pliku `.editorconfig`."
+ },
+ {
+  "id": "sterownik",
+  "haslo": "Sterownik",
+  "ang": "*driver*",
+  "opis": "W testach integracyjnych: kod wywołujący testowany moduł zamiast brakującego modułu wyższego poziomu (integracja wstępująca)."
+ },
+ {
+  "id": "stos-wywolan",
+  "haslo": "Stos wywołań",
+  "ang": "*call stack*",
+  "opis": "Lista aktywnych wywołań metod prowadzących do bieżącego miejsca w programie; widoczna w oknie debuggera i w komunikacie wyjątku."
+ },
+ {
+  "id": "system-kontroli-wersji",
+  "haslo": "System kontroli wersji",
+  "ang": "*version control system*",
+  "opis": "Narzędzie przechowujące historię zmian plików i ułatwiające pracę zespołową (gałęzie, scalanie). Najpopularniejszy jest Git."
+ },
+ {
+  "id": "system-sledzenia-defektow",
+  "haslo": "System śledzenia defektów",
+  "ang": "*bug tracker, issue tracker*",
+  "opis": "Narzędzie do zgłaszania defektów i śledzenia ich statusu, np. Jira, Bugzilla, GitHub Issues, Redmine."
+ },
+ {
+  "id": "szkic-ekranu",
+  "haslo": "Szkic ekranu",
+  "ang": "*wireframe*",
+  "opis": "Prototyp niskiej wierności: schematyczny układ elementów ekranu (prostokąty, etykiety), bez kolorów i grafiki."
+ },
+ {
+  "id": "tablica-decyzyjna",
+  "haslo": "Tablica decyzyjna",
+  "ang": "*decision table*",
+  "opis": "Technika czarnej skrzynki dla wymagań, w których wynik zależy od kombinacji warunków. Każda kolumna (reguła) to jeden przypadek testowy; przy n warunkach tak/nie – najwyżej 2ⁿ reguł."
+ },
+ {
+  "id": "tdd",
+  "haslo": "TDD",
+  "ang": "*Test-Driven Development*",
+  "opis": "Programowanie sterowane testami: najpierw test, który nie przechodzi (red), potem najprostszy kod (green), następnie refaktoryzacja – w krótkich cyklach."
+ },
+ {
+  "id": "test-dymny",
+  "haslo": "Test dymny",
+  "ang": "*smoke test*",
+  "opis": "Krótki zestaw testów sprawdzający, czy najważniejsze funkcje nowej wersji w ogóle działają, zanim zacznie się dokładne testowanie (także po wdrożeniu)."
+ },
+ {
+  "id": "testy-akceptacyjne",
+  "haslo": "Testy akceptacyjne",
+  "ang": "*acceptance testing*",
+  "opis": "Poziom testów, na którym klient lub użytkownicy sprawdzają, czy system spełnia ich potrzeby i może zostać odebrany. Odmiany: UAT, operacyjne, kontraktowe, regulacyjne, alfa i beta."
+ },
+ {
+  "id": "testy-alfa-i-beta",
+  "haslo": "Testy alfa i beta",
+  "ang": "*alpha / beta testing*",
+  "opis": "Odmiany testów akceptacyjnych: alfa – w siedzibie producenta, z udziałem użytkowników; beta – u użytkowników, w ich własnym środowisku."
+ },
+ {
+  "id": "testy-bezpieczenstwa",
+  "haslo": "Testy bezpieczeństwa",
+  "ang": "*security testing*",
+  "opis": "Testy niefunkcjonalne sprawdzające ochronę danych i funkcji przed nieuprawnionym dostępem: uwierzytelnianie, autoryzację, odporność na ataki (np. SQL injection, XSS)."
+ },
+ {
+  "id": "testy-funkcjonalne",
+  "haslo": "Testy funkcjonalne",
+  "ang": "*functional testing*",
+  "opis": "Testy sprawdzające, czy system wykonuje swoje funkcje zgodnie ze specyfikacją – co system robi."
+ },
+ {
+  "id": "testy-integracyjne",
+  "haslo": "Testy integracyjne",
+  "ang": "*integration testing*",
+  "opis": "Poziom testów sprawdzający współpracę i interfejsy między modułami lub systemami. Strategie: wielki wybuch, zstępująca, wstępująca."
+ },
+ {
+  "id": "testy-interfejsu",
+  "haslo": "Testy interfejsu",
+  "ang": "*GUI / API testing*",
+  "opis": "Testy graficznego interfejsu użytkownika (formularze, przyciski, komunikaty, nawigacja) lub interfejsu programistycznego API (żądania, odpowiedzi, kody statusu)."
+ },
+ {
+  "id": "testy-jednostkowe",
+  "haslo": "Testy jednostkowe",
+  "ang": "*unit testing, component testing*",
+  "opis": "Poziom testów sprawdzający pojedyncze moduły (metody, klasy) w izolacji. Zwykle automatyczne, pisane przez programistów, np. w xUnit."
+ },
+ {
+  "id": "testy-niefunkcjonalne",
+  "haslo": "Testy niefunkcjonalne",
+  "ang": "*non-functional testing*",
+  "opis": "Testy sprawdzające, jak dobrze działa system: użyteczność, wydajność, obciążenie, zgodność, bezpieczeństwo i inne cechy jakości."
+ },
+ {
+  "id": "testy-obciazeniowe",
+  "haslo": "Testy obciążeniowe",
+  "ang": "*load testing*",
+  "opis": "Testy wydajnościowe przy ruchu rosnącym do przewidywanego maksimum z wymagań (np. 2000 użytkowników)."
+ },
+ {
+  "id": "testy-penetracyjne",
+  "haslo": "Testy penetracyjne",
+  "ang": "*penetration testing*",
+  "opis": "Kontrolowany atak na system przeprowadzany przez specjalistów za zgodą właściciela w celu znalezienia luk bezpieczeństwa."
+ },
+ {
+  "id": "testy-przeciazeniowe",
+  "haslo": "Testy przeciążeniowe",
+  "ang": "*stress testing*",
+  "opis": "Testy przy ruchu przekraczającym przewidywane maksimum, pokazujące punkt załamania systemu i sposób odzyskiwania sprawności."
+ },
+ {
+  "id": "testy-systemowe",
+  "haslo": "Testy systemowe",
+  "ang": "*system testing*",
+  "opis": "Poziom testów sprawdzający cały, zintegrowany system pod kątem zgodności ze specyfikacją wymagań, w środowisku zbliżonym do produkcyjnego."
+ },
+ {
+  "id": "testy-wydajnosciowe",
+  "haslo": "Testy wydajnościowe",
+  "ang": "*performance testing*",
+  "opis": "Testy mierzące czas odpowiedzi, przepustowość i zużycie zasobów systemu. Odmiany: obciążeniowe, przeciążeniowe, skokowe, długotrwałe, skalowalności."
+ },
+ {
+  "id": "testy-zgodnosci",
+  "haslo": "Testy zgodności",
+  "ang": "*compatibility testing*",
+  "opis": "Testy sprawdzające działanie aplikacji w różnych przeglądarkach, systemach, na różnych urządzeniach oraz współdziałanie z innymi systemami."
+ },
+ {
+  "id": "uwierzytelnianie-i-autoryzacja",
+  "haslo": "Uwierzytelnianie i autoryzacja",
+  "ang": "*authentication / authorization*",
+  "opis": "Uwierzytelnianie potwierdza tożsamość użytkownika („kim jesteś?”, np. logowanie). Autoryzacja sprawdza uprawnienia („co ci wolno?”)."
+ },
+ {
+  "id": "uzytecznosc",
+  "haslo": "Użyteczność",
+  "ang": "*usability*",
+  "opis": "Stopień, w jakim użytkownicy mogą osiągnąć swoje cele skutecznie, wydajnie i z satysfakcją (ISO 9241-11). Badana testami z użytkownikami i oceną heurystyczną."
+ },
+ {
+  "id": "waga-i-priorytet",
+  "haslo": "Waga i priorytet",
+  "ang": "*severity / priority*",
+  "opis": "Waga defektu opisuje jego wpływ na działanie systemu, a priorytet – jak pilnie trzeba go naprawić. Mogą się różnić (np. literówka na stronie głównej: niska waga, wysoki priorytet)."
+ },
+ {
+  "id": "wcag",
+  "haslo": "WCAG",
+  "ang": "*Web Content Accessibility Guidelines*",
+  "opis": "Międzynarodowe wytyczne dostępności treści cyfrowych. Poziom AA wymaga m.in. kontrastu tekstu co najmniej 4,5 : 1, tekstów alternatywnych i obsługi klawiaturą."
+ },
+ {
+  "id": "wdrozenie",
+  "haslo": "Wdrożenie",
+  "ang": "*deployment*",
+  "opis": "Przeniesienie gotowej wersji programu do środowiska produkcyjnego i udostępnienie jej użytkownikom."
+ },
+ {
+  "id": "wersjonowanie-semantyczne",
+  "haslo": "Wersjonowanie semantyczne",
+  "ang": "*Semantic Versioning, SemVer*",
+  "opis": "Numeracja wersji MAJOR.MINOR.PATCH: MAJOR – zmiany niezgodne wstecz, MINOR – nowe funkcje zgodne wstecz, PATCH – poprawki defektów."
+ },
+ {
+  "id": "wstrzykiwanie-zaleznosci",
+  "haslo": "Wstrzykiwanie zależności",
+  "ang": "*dependency injection*",
+  "opis": "Przekazywanie klasie jej zależności z zewnątrz (zwykle przez konstruktor, jako interfejs) zamiast tworzenia ich wewnątrz. Umożliwia podmianę zależności na atrapy w testach."
+ },
+ {
+  "id": "wyjatek",
+  "haslo": "Wyjątek",
+  "ang": "*exception*",
+  "opis": "Obiekt sygnalizujący błąd wykonania programu, np. `NullReferenceException`, `IndexOutOfRangeException`. Obsługiwany blokiem `try`–`catch`–`finally`."
+ },
+ {
+  "id": "wymaganie",
+  "haslo": "Wymaganie",
+  "ang": "*requirement*",
+  "opis": "Opis tego, co system ma robić (wymaganie funkcjonalne) lub jaki ma być (wymaganie niefunkcjonalne, np. czas odpowiedzi). Powinno być jednoznaczne i testowalne."
+ },
+ {
+  "id": "wzorzec-aaa",
+  "haslo": "Wzorzec AAA",
+  "ang": "*Arrange–Act–Assert*",
+  "opis": "Układ testu jednostkowego: przygotuj dane (Arrange), wywołaj testowaną metodę (Act), sprawdź wynik asercją (Assert)."
+ },
+ {
+  "id": "xss",
+  "haslo": "XSS",
+  "ang": "*cross-site scripting*",
+  "opis": "Atak polegający na wstrzyknięciu skryptu (np. w komentarzu), który wykonuje się w przeglądarkach innych użytkowników. Ochrona: kodowanie wyświetlanych danych."
+ },
+ {
+  "id": "zapach-kodu",
+  "haslo": "Zapach kodu",
+  "ang": "*code smell*",
+  "opis": "Cecha kodu sygnalizująca potrzebę refaktoryzacji, np. zbyt długa metoda, powielony kod, magiczne liczby, nic niemówiące nazwy."
+ },
+ {
+  "id": "zapewnienie-jakosci",
+  "haslo": "Zapewnienie jakości",
+  "ang": "*quality assurance, QA*",
+  "opis": "Działania skierowane na proces wytwarzania, które mają zapobiegać defektom: standardy, szkolenia, szablony, przeglądy procesu, ciągła integracja."
+ },
+ {
+  "id": "zaslepka",
+  "haslo": "Zaślepka",
+  "ang": "*stub*",
+  "opis": "Atrapa zastępująca moduł wywoływany przez testowany kod i zwracająca z góry przygotowane dane (np. stały kurs waluty)."
+ },
+ {
+  "id": "zlozonosc-obliczeniowa",
+  "haslo": "Złożoność obliczeniowa",
+  "ang": "*computational complexity*",
+  "opis": "Opis, jak rośnie czas działania (lub zużycie pamięci) algorytmu wraz z rozmiarem danych n, np. O(1), O(log n), O(n), O(n²)."
+ }
+]

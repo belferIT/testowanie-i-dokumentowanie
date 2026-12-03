@@ -1,0 +1,142 @@
+[
+ {
+  "id": "L07-01",
+  "lekcja": 7,
+  "kryterium": "INF.04.8.3.10",
+  "pytanie": "Dokument opisujący zakres, podejście, zasoby, harmonogram i ryzyka testowania to",
+  "odpowiedzi": [
+   "raport o defekcie.",
+   "plan testów.",
+   "przypadek testowy.",
+   "instrukcja użytkownika."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Plan testów określa, co, jak, kiedy, kto i czym będzie testował, a także ryzyka i kryteria zakończenia. Raport o defekcie opisuje jedną znalezioną awarię, przypadek testowy – jeden konkretny test, a instrukcja użytkownika służy do obsługi programu."
+ },
+ {
+  "id": "L07-02",
+  "lekcja": 7,
+  "kryterium": "INF.04.8.3.11",
+  "pytanie": "Na jakiej podstawie ustala się oczekiwany rezultat przypadku testowego?",
+  "odpowiedzi": [
+   "Na podstawie wyniku zwróconego przez testowaną aplikację.",
+   "Na podstawie opinii programisty po wykonaniu testu.",
+   "Na podstawie specyfikacji wymagań, przed wykonaniem testu.",
+   "Na podstawie liczby wykonanych kroków."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Oczekiwany rezultat wynika z wymagań i ustala się go przed testem. Gdyby przepisać wynik z aplikacji, test zawsze by przechodził, nawet przy defekcie. Opinia programisty po teście nie jest niezależną podstawą, a liczba kroków nie mówi nic o poprawnym wyniku."
+ },
+ {
+  "id": "L07-03",
+  "lekcja": 7,
+  "kryterium": "INF.04.8.3.11",
+  "pytanie": "Który element NIE należy do typowego przypadku testowego?",
+  "odpowiedzi": [
+   "Warunki wstępne testu.",
+   "Ponumerowane kroki testu.",
+   "Oczekiwany rezultat.",
+   "Kod testowanej metody."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Przypadek testowy zawiera m.in. identyfikator, warunki wstępne, dane testowe, kroki i oczekiwany rezultat. Kod źródłowy testowanej metody nie jest jego częścią – przypadki testowe często pisze się w ogóle bez dostępu do kodu (czarna skrzynka)."
+ },
+ {
+  "id": "L07-04",
+  "lekcja": 7,
+  "kryterium": "INF.04.8.3.10",
+  "pytanie": "Zapis „Testy systemowe kończymy, gdy wszystkie przypadki o priorytecie wysokim są zaliczone i nie ma otwartych defektów krytycznych” to przykład",
+  "odpowiedzi": [
+   "kryterium wyjścia.",
+   "kryterium wejścia.",
+   "warunku wstępnego przypadku testowego.",
+   "oczekiwanego rezultatu."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Kryteria wyjścia (exit criteria) określają, kiedy można zakończyć dany etap testów. Kryteria wejścia mówią, kiedy można testy rozpocząć (np. „wersja przeszła test dymny”). Warunek wstępny i oczekiwany rezultat dotyczą pojedynczego przypadku testowego."
+ },
+ {
+  "id": "L07-05",
+  "lekcja": 7,
+  "kryterium": "INF.04.8.3.11",
+  "pytanie": "Czym scenariusz testowy różni się od przypadku testowego?",
+  "odpowiedzi": [
+   "Scenariusz zawiera kod testu, a przypadek – tylko jego opis słowny.",
+   "Scenariusz jest ogólny i zwykle obejmuje kilka przypadków testowych.",
+   "Scenariusz pisze zawsze klient, a przypadek testowy – programista.",
+   "Nie ma różnicy – to dwie nazwy tego samego dokumentu testowego."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Scenariusz mówi, co sprawdzamy (np. „rejestracja użytkownika”), a przypadki testowe precyzują dane, kroki i oczekiwane wyniki dla poszczególnych wariantów tej sytuacji. Żaden z nich nie musi zawierać kodu, a oba przygotowuje zwykle tester."
+ },
+ {
+  "id": "L07-06",
+  "lekcja": 7,
+  "kryterium": "INF.04.8.3.10",
+  "pytanie": "W której czynności procesu testowego przygotowuje się szczegółowe przypadki testowe na podstawie warunków testowych?",
+  "odpowiedzi": [
+   "W planowaniu.",
+   "W ukończeniu testów.",
+   "W projektowaniu testów.",
+   "W monitorowaniu."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Projektowanie odpowiada na pytanie „jak testować” i jego produktem są przypadki testowe. Planowanie ustala zakres i podejście, monitorowanie porównuje postęp z planem, a ukończenie podsumowuje testy w raporcie końcowym."
+ },
+ {
+  "id": "L07-07",
+  "lekcja": 7,
+  "kryterium": "INF.04.8.3.10",
+  "pytanie": "Tester ma czas tylko na część testów. Według jakiej zasady powinien ustalić kolejność ich wykonania?",
+  "odpowiedzi": [
+   "Alfabetycznie według nazw przypadków testowych.",
+   "Od testów najkrótszych do najdłuższych w wykonaniu.",
+   "Losowo, aby uniknąć powtarzalności wyników.",
+   "Według priorytetu wynikającego z ryzyka."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Testowanie oparte na ryzyku każe zacząć od funkcji najważniejszych i najbardziej narażonych na defekty – wtedy przerwanie testów wcześniej zostawia nieprzetestowane tylko mniej ważne obszary. Kolejność alfabetyczna, według długości lub losowa nie uwzględnia ryzyka."
+ },
+ {
+  "id": "L07-08",
+  "lekcja": 7,
+  "kryterium": "INF.04.8.3.11",
+  "pytanie": "Który zapis kroku przypadku testowego jest najlepszy?",
+  "odpowiedzi": [
+   "Sprawdź, czy logowanie do systemu działa poprawnie.",
+   "Wpisz `jan.kowalski` w pole „Login” i kliknij „Zaloguj”.",
+   "Zaloguj się do systemu w dowolny sposób, jaki znasz.",
+   "Przetestuj formularz logowania na kilka różnych sposobów."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Krok powinien być jednoznaczny – każdy tester wykona go tak samo. Dlatego zawiera konkretne pole, konkretną wartość i konkretną akcję. Pozostałe zapisy są ogólnikowe i każdy tester zrozumie je inaczej."
+ },
+ {
+  "id": "L07-09",
+  "lekcja": 7,
+  "kryterium": "INF.04.8.3.10",
+  "pytanie": "Do czego służy macierz śledzenia (traceability matrix)?",
+  "odpowiedzi": [
+   "Do powiązania wymagań z przypadkami testowymi.",
+   "Do mierzenia czasu odpowiedzi serwera przy obciążeniu.",
+   "Do śledzenia historii zmian w repozytorium Git.",
+   "Do wyświetlania stosu wywołań w oknie debuggera."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Macierz śledzenia to tabela łącząca wymagania z testami – od razu widać wymagania bez testów i testy, które dotyczą zmienionego wymagania. Pomiar czasu odpowiedzi to test wydajnościowy, historia zmian to Git, a stos wywołań to okno debuggera."
+ },
+ {
+  "id": "L07-10",
+  "lekcja": 7,
+  "kryterium": "INF.04.8.3.10",
+  "pytanie": "Przygotowując scenariusze dla funkcji „wypłata z bankomatu”, tester uwzględnia poprawną wypłatę, wypłatę przy braku środków i wypłatę z błędnym PIN-em. Przypadek „poprawna wypłata” nazywa się",
+  "odpowiedzi": [
+   "ścieżką błędu.",
+   "testem regresyjnym.",
+   "ścieżką główną (happy path).",
+   "testem obciążeniowym."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Ścieżka główna to przebieg, w którym wszystko idzie zgodnie z oczekiwaniami użytkownika. Brak środków i błędny PIN to ścieżki błędów. Test regresyjny i obciążeniowy to typy testów, a nie rodzaje ścieżek w scenariuszu."
+ }
+]

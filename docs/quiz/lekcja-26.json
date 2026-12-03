@@ -1,0 +1,142 @@
+[
+ {
+  "id": "L26-01",
+  "lekcja": 26,
+  "kryterium": "INF.04.8.2.7",
+  "pytanie": "Zaplanowano 200 przypadków testowych, wykonano 160, z czego 120 zakończyło się sukcesem. Jaki jest odsetek testów zaliczonych w stosunku do wykonanych?",
+  "odpowiedzi": [
+   "60%",
+   "75%",
+   "80%",
+   "90%"
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Odsetek zaliczonych liczy się od testów wykonanych: 120 / 160 = 0,75, czyli 75%. 60% to 120 / 200 (od zaplanowanych), a 80% to postęp wykonania 160 / 200. 90% nie wynika z podanych liczb."
+ },
+ {
+  "id": "L26-02",
+  "lekcja": 26,
+  "kryterium": "INF.04.8.2.7",
+  "pytanie": "Który dokument podsumowuje testy po ich zakończeniu i zawiera rekomendację, czy produkt jest gotowy do wydania?",
+  "odpowiedzi": [
+   "Plan testów.",
+   "Przypadek testowy.",
+   "Raport końcowy z testów.",
+   "Raport o defekcie."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Raport końcowy zbiera wyniki, miary, ryzyka i porównuje je z kryteriami wyjścia, kończąc się rekomendacją. Plan testów powstaje przed testami, przypadek testowy opisuje jeden test, a raport o defekcie – jedną awarię."
+ },
+ {
+  "id": "L26-03",
+  "lekcja": 26,
+  "kryterium": "INF.04.8.2.7",
+  "pytanie": "Testu nie dało się wykonać, ponieważ środowisko testowe nie miało dostępu do modułu płatności. Jaki status powinien otrzymać ten przypadek testowy?",
+  "odpowiedzi": [
+   "Zablokowany.",
+   "Zaliczony.",
+   "Niezaliczony.",
+   "Zamknięty."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Status „zablokowany” oznacza, że test nie mógł zostać wykonany z przyczyn zewnętrznych. „Niezaliczony” dotyczy testu, który wykonano i który dał zły wynik, a „zaliczony” – testu z poprawnym wynikiem. „Zamknięty” to status zgłoszenia defektu, nie przypadku testowego."
+ },
+ {
+  "id": "L26-04",
+  "lekcja": 26,
+  "kryterium": "INF.04.8.2.7",
+  "pytanie": "Dokument, w którym zapisuje się chronologicznie, jakie testy, kiedy, przez kogo, na jakiej wersji i z jakim wynikiem wykonano, to",
+  "odpowiedzi": [
+   "plan testów.",
+   "instrukcja użytkownika.",
+   "dokumentacja wdrożenia.",
+   "dziennik testów (test log)."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Dziennik testów to zapis przebiegu wykonania – stanowi dowód, co faktycznie przetestowano. Plan testów opisuje zamierzenia, instrukcja użytkownika – obsługę programu, a dokumentacja wdrożenia – instalację i konfigurację."
+ },
+ {
+  "id": "L26-05",
+  "lekcja": 26,
+  "kryterium": "INF.04.8.2.7",
+  "pytanie": "Projekt ma 50 wymagań, a przypadki testowe przygotowano dla 45 z nich. Jakie jest pokrycie wymagań testami?",
+  "odpowiedzi": [
+   "45%",
+   "50%",
+   "90%",
+   "95%"
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Pokrycie wymagań to stosunek wymagań z testami do wszystkich wymagań: 45 / 50 = 0,9, czyli 90%. Wartości 45% i 50% mylą liczby z procentami, a 95% wynikałoby z 47,5 wymagania."
+ },
+ {
+  "id": "L26-06",
+  "lekcja": 26,
+  "kryterium": "INF.04.8.2.7",
+  "pytanie": "Które polecenie zapisze wyniki testów .NET do pliku raportu w formacie TRX?",
+  "odpowiedzi": [
+   "`dotnet build --logger \"trx\"`",
+   "`dotnet test --logger \"trx\"`",
+   "`dotnet publish --report trx`",
+   "`git log --format=trx`"
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Opcja --logger polecenia dotnet test wybiera format zapisu wyników, np. trx, html lub junit. dotnet build tylko kompiluje, dotnet publish przygotowuje wdrożenie, a git log pokazuje historię commitów."
+ },
+ {
+  "id": "L26-07",
+  "lekcja": 26,
+  "kryterium": "INF.04.8.2.7",
+  "pytanie": "Która informacja NIE należy do typowego raportu końcowego z testów?",
+  "odpowiedzi": [
+   "Liczba defektów według wagi.",
+   "Odstępstwa od planu testów.",
+   "Rekomendacja dotycząca wydania.",
+   "Pełny kod źródłowy testowanej aplikacji."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Raport końcowy podsumowuje testy: wyniki, defekty, odstępstwa, ryzyka i rekomendację. Kod źródłowy znajduje się w repozytorium i nie jest częścią raportu – raport może co najwyżej wskazywać wersję, której dotyczy."
+ },
+ {
+  "id": "L26-08",
+  "lekcja": 26,
+  "kryterium": "INF.04.8.2.7",
+  "pytanie": "Na jakiej podstawie w raporcie końcowym formułuje się rekomendację „gotowe do wydania” lub „niegotowe”?",
+  "odpowiedzi": [
+   "Na podstawie porównania wyników z kryteriami wyjścia.",
+   "Na podstawie liczby linii kodu w testowanej wersji.",
+   "Na podstawie opinii programisty, który napisał kod.",
+   "Na podstawie daty zakończenia testów w harmonogramie."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Kryteria wyjścia (np. brak otwartych defektów krytycznych, 95% testów zaliczonych) to obiektywny próg ustalony wcześniej w planie testów. Liczba linii kodu i data nie świadczą o jakości, a opinia autora kodu nie jest niezależną oceną."
+ },
+ {
+  "id": "L26-09",
+  "lekcja": 26,
+  "kryterium": "INF.04.8.2.7",
+  "pytanie": "Kierownik projektu co tydzień otrzymuje dokument z informacją, ile testów wykonano, ile zostało i jakie są problemy. Jest to",
+  "odpowiedzi": [
+   "raport końcowy z testów.",
+   "raport z postępu testów.",
+   "przypadek testowy.",
+   "dokumentacja kodu."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Raport z postępu powstaje okresowo w trakcie testów i pozwala reagować na opóźnienia oraz ryzyka. Raport końcowy powstaje raz, po zakończeniu testów. Przypadek testowy opisuje pojedynczy test, a dokumentacja kodu – klasy i metody."
+ },
+ {
+  "id": "L26-10",
+  "lekcja": 26,
+  "kryterium": "INF.04.8.2.7",
+  "pytanie": "Która norma opisuje dokumentację testów, m.in. plan testów i raporty?",
+  "odpowiedzi": [
+   "ISO/IEC 27001:2022",
+   "ISO 9241-11:2018",
+   "ISO/IEC/IEEE 29119-3",
+   "WCAG 2.1 poziom AA"
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "ISO/IEC/IEEE 29119-3 (część serii norm o testowaniu oprogramowania) opisuje dokumenty testowe i zastąpiła wcześniejszy standard IEEE 829. ISO/IEC 27001 dotyczy bezpieczeństwa informacji, ISO 9241-11 – użyteczności, a WCAG – dostępności treści internetowych."
+ }
+]

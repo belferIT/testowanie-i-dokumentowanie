@@ -1,0 +1,142 @@
+[
+ {
+  "id": "L13-01",
+  "lekcja": 13,
+  "kryterium": "INF.04.8.3.4",
+  "pytanie": "Obiekt, który w teście zastępuje prawdziwą zależność i zwraca z góry przygotowane dane, to",
+  "odpowiedzi": [
+   "sterownik (driver).",
+   "zaślepka (stub).",
+   "debugger.",
+   "asercja."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Zaślepka zastępuje moduł wywoływany przez testowany kod i zwraca ustalone wartości. Sterownik działa odwrotnie – wywołuje testowany moduł. Debugger to narzędzie do śledzenia programu, a asercja to sprawdzenie warunku w teście."
+ },
+ {
+  "id": "L13-02",
+  "lekcja": 13,
+  "kryterium": "INF.04.8.3.4",
+  "pytanie": "Czym mock różni się od zwykłej zaślepki?",
+  "odpowiedzi": [
+   "Mock działa tylko w Javie.",
+   "Mock zawsze łączy się z prawdziwą bazą danych.",
+   "Mock pozwala dodatkowo zweryfikować, czy i jak został wywołany.",
+   "Mock służy wyłącznie do testów wydajnościowych."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Mock, poza zwracaniem przygotowanych wartości, zapamiętuje wywołania – test może sprawdzić np., że metodę Wyslij wywołano dokładnie raz z określonym argumentem. Mocki są dostępne w wielu językach (Moq w C#, Mockito w Javie, unittest.mock w Pythonie), nie łączą się z prawdziwymi zależnościami i nie służą do testów wydajności."
+ },
+ {
+  "id": "L13-03",
+  "lekcja": 13,
+  "kryterium": "INF.04.8.3.4",
+  "pytanie": "W integracji wstępującej (bottom-up) brakujący moduł wyższego poziomu, który wywołuje testowany moduł, zastępuje się",
+  "odpowiedzi": [
+   "zaślepką.",
+   "plikiem konfiguracyjnym.",
+   "raportem z testów.",
+   "sterownikiem."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Przy integracji wstępującej testuje się najpierw moduły najniższe, a brakujący moduł wywołujący zastępuje sterownik (driver). Zaślepki stosuje się w integracji zstępującej – zastępują moduły niższe, wywoływane. Plik konfiguracyjny i raport nie zastępują modułów."
+ },
+ {
+  "id": "L13-04",
+  "lekcja": 13,
+  "kryterium": "INF.04.8.3.4",
+  "pytanie": "Jaka jest główna wada strategii integracji „wielkiego wybuchu” (big bang)?",
+  "odpowiedzi": [
+   "Trudno ustalić, który moduł spowodował awarię.",
+   "Wymaga napisania bardzo wielu zaślepek i sterowników.",
+   "Nie pozwala przetestować całego systemu jednocześnie.",
+   "Można ją stosować tylko w projektach w Pythonie."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Gdy wszystkie moduły łączy się naraz, awaria może pochodzić z dowolnego miejsca, więc lokalizacja defektu jest trudna. Wiele zaślepek wymaga integracja zstępująca. Big bang testuje całość od razu i nie zależy od języka programowania."
+ },
+ {
+  "id": "L13-05",
+  "lekcja": 13,
+  "kryterium": "INF.04.8.3.4",
+  "pytanie": "Klasa `Raport` tworzy w konstruktorze obiekt `new BazaSql()`. Dlaczego utrudnia to testy jednostkowe?",
+  "odpowiedzi": [
+   "Bo taka klasa się nie skompiluje w .NET.",
+   "Bo test nie może podmienić bazy na atrapę.",
+   "Bo konstruktor nie może tworzyć innych obiektów.",
+   "Bo xUnit nie obsługuje klas z konstruktorami."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Klasa sama tworzy zależność, więc test nie może przekazać zamiast niej atrapy. Rozwiązaniem jest wstrzykiwanie zależności: klasa przyjmuje w konstruktorze interfejs, a test podaje zaślepkę lub mock. Kod się kompiluje, konstruktor może tworzyć obiekty, a xUnit obsługuje takie klasy."
+ },
+ {
+  "id": "L13-06",
+  "lekcja": 13,
+  "kryterium": "INF.04.8.3.4",
+  "pytanie": "Co sprawdza linia `mock.Verify(m => m.Wyslij(\"jan@szkola.pl\"), Times.Once);` w bibliotece Moq?",
+  "odpowiedzi": [
+   "Czy adres e-mail jest poprawny składniowo.",
+   "Czy wiadomość naprawdę dotarła do skrzynki.",
+   "Czy `Wyslij` wywołano raz z tym adresem.",
+   "Ile czasu trwało wysłanie wiadomości."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Verify sprawdza historię wywołań mocka – tu, czy metodę wywołano dokładnie raz z podanym adresem. Mock nie wysyła prawdziwych e-maili, więc nie sprawdza dostarczenia. Poprawność adresu i czas wysyłki to inne testy."
+ },
+ {
+  "id": "L13-07",
+  "lekcja": 13,
+  "kryterium": "INF.04.8.3.4",
+  "pytanie": "Która z wymienionych sytuacji jest typowym defektem wykrywanym w testach integracyjnych?",
+  "odpowiedzi": [
+   "Literówka w nazwie zmiennej lokalnej w metodzie.",
+   "Moduły przekazują kwotę w różnych jednostkach.",
+   "Zbyt mały kontrast kolorów na przycisku „Zapłać”.",
+   "Brak komentarza dokumentacyjnego w publicznej metodzie."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Niezgodność jednostek lub formatów między modułami ujawnia się dopiero, gdy moduły zaczną ze sobą współpracować – to klasyczny defekt integracji. Literówkę wykryje kompilator, kontrast to sprawa użyteczności i dostępności, a brak komentarza – przeglądu kodu."
+ },
+ {
+  "id": "L13-08",
+  "lekcja": 13,
+  "kryterium": "INF.04.8.3.4",
+  "pytanie": "Uproszczona, ale działająca implementacja zależności, np. baza danych przechowywana w pamięci, to",
+  "odpowiedzi": [
+   "fake (imitacja).",
+   "sterownik (driver).",
+   "mock (obiekt pozorny).",
+   "szpieg (spy)."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Fake naprawdę działa (np. zapisuje i odczytuje dane w pamięci), ale jest uproszczony i nie nadaje się na produkcję. Mock i zaślepka zwracają przygotowane odpowiedzi, szpieg zapisuje wywołania, a sterownik wywołuje testowany moduł."
+ },
+ {
+  "id": "L13-09",
+  "lekcja": 13,
+  "kryterium": "INF.04.8.3.4",
+  "pytanie": "Jaką korzyść daje zastąpienie usługi sieciowej atrapą w teście jednostkowym?",
+  "odpowiedzi": [
+   "Test sprawdza przy okazji wydajność sieci.",
+   "Test wykrywa defekty w zewnętrznej usłudze.",
+   "Test nie wymaga już żadnych asercji.",
+   "Test jest szybki i nie zależy od sieci."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Atrapa odpowiada natychmiast i zawsze tak samo, więc test nie zawiedzie z powodu braku sieci czy zmiany danych na serwerze. Właśnie dlatego taki test nie sprawdza wydajności sieci ani zewnętrznej usługi – to zadanie testów integracyjnych. Asercje są nadal potrzebne."
+ },
+ {
+  "id": "L13-10",
+  "lekcja": 13,
+  "kryterium": "INF.04.8.3.4",
+  "pytanie": "W integracji zstępującej (top-down) testowanie zaczyna się od",
+  "odpowiedzi": [
+   "modułów najniższego poziomu i sterowników.",
+   "wszystkich modułów połączonych jednocześnie.",
+   "modułu głównego; moduły niższe zastępują zaślepki.",
+   "testów akceptacyjnych przeprowadzanych z klientem."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "W podejściu zstępującym integruje się moduły od góry hierarchii, a niegotowe moduły niższe zastępują zaślepki. Start od modułów najniższych to integracja wstępująca, wszystkie naraz – big bang, a testy akceptacyjne to inny poziom testów."
+ }
+]

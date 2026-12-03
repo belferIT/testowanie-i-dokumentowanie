@@ -1,0 +1,142 @@
+[
+ {
+  "id": "L12-01",
+  "lekcja": 12,
+  "kryterium": "INF.04.8.1.2",
+  "pytanie": "Jaka jest poprawna kolejność kroków w cyklu TDD?",
+  "odpowiedzi": [
+   "Kod → test → wdrożenie",
+   "Refaktoryzacja → kod → test",
+   "Test → kod → refaktoryzacja",
+   "Dokumentacja → kod → test"
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "W TDD najpierw pisze się test (red), potem minimalny kod, który go spełnia (green), a na końcu porządkuje się kod (refactor). Pisanie testów po kodzie to klasyczne podejście, a nie TDD. Refaktoryzacja na początku nie ma sensu, bo nie ma jeszcze testów, które by ją zabezpieczały."
+ },
+ {
+  "id": "L12-02",
+  "lekcja": 12,
+  "kryterium": "INF.04.8.1.2",
+  "pytanie": "W pierwszym kroku cyklu TDD nowy test",
+  "odpowiedzi": [
+   "powinien od razu przejść, potwierdzając gotowy kod.",
+   "nie przechodzi, bo funkcji jeszcze nie napisano.",
+   "jest pomijany atrybutem Skip do czasu napisania kodu.",
+   "jest uruchamiany dopiero po wdrożeniu na produkcję."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Test, który na początku nie przechodzi, pokazuje, że naprawdę sprawdza nową funkcję. Jeśli przechodzi od razu, funkcja już istnieje albo test jest źle napisany. Pomijanie testu czy uruchamianie go po wdrożeniu przeczy idei TDD."
+ },
+ {
+  "id": "L12-03",
+  "lekcja": 12,
+  "kryterium": "INF.04.8.3.14",
+  "pytanie": "Testy dały 100% pokrycia linii kodu. Co można na tej podstawie stwierdzić?",
+  "odpowiedzi": [
+   "Program nie zawiera żadnych defektów.",
+   "Testy są na pewno dobrze napisane i mają asercje.",
+   "Program spełnia wszystkie wymagania klienta.",
+   "Każda linia kodu wykonała się w testach."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Pokrycie mówi tylko, które linie się wykonały. Testy mogą nie mieć asercji albo sprawdzać złe wartości, więc defekty mogą zostać. Pokrycie kodu nie mówi też nic o brakujących funkcjach ani o zgodności z wymaganiami."
+ },
+ {
+  "id": "L12-04",
+  "lekcja": 12,
+  "kryterium": "INF.04.8.3.14",
+  "pytanie": "Które narzędzie mierzy pokrycie kodu testami w projektach .NET?",
+  "odpowiedzi": [
+   "coverlet",
+   "Postman",
+   "JMeter",
+   "Doxygen"
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "coverlet zbiera dane o pokryciu podczas dotnet test (np. --collect:\"XPlat Code Coverage\"). Postman testuje API, JMeter mierzy wydajność pod obciążeniem, a Doxygen generuje dokumentację z komentarzy."
+ },
+ {
+  "id": "L12-05",
+  "lekcja": 12,
+  "kryterium": "INF.04.8.1.2",
+  "pytanie": "Co robi programista w kroku „Refactor” cyklu TDD?",
+  "odpowiedzi": [
+   "Dodaje kolejną funkcję, na razie bez testów.",
+   "Usuwa testy, które już przechodzą, by przyspieszyć build.",
+   "Porządkuje kod bez zmiany działania; testy przechodzą.",
+   "Zmienia oczekiwane wyniki w testach na rzeczywiste."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Refaktoryzacja to porządkowanie kodu (nazwy, powtórzenia, podział na metody) z zachowaniem zachowania – testy muszą pozostać zielone. Nowa funkcja zaczyna się od nowego testu, a usuwanie testów lub zmiana oczekiwanych wyników niszczy zabezpieczenie."
+ },
+ {
+  "id": "L12-06",
+  "lekcja": 12,
+  "kryterium": "INF.04.8.1.2",
+  "pytanie": "Która z wymienionych jest zaletą TDD?",
+  "odpowiedzi": [
+   "Nie trzeba pisać testów jednostkowych dla nowych klas.",
+   "Każda funkcja ma test od chwili powstania.",
+   "Testy interfejsu użytkownika stają się zbędne.",
+   "Pisanie kodu jest szybsze już od pierwszego dnia."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "TDD sprawia, że testy powstają razem z kodem, więc tworzą zestaw testów regresyjnych i pozwalają bezpiecznie zmieniać kod. TDD opiera się na testach jednostkowych, nie zastępuje innych poziomów testów, a na początku zwykle spowalnia pracę."
+ },
+ {
+  "id": "L12-07",
+  "lekcja": 12,
+  "kryterium": "INF.04.8.3.14",
+  "pytanie": "Raport pokrycia pokazuje, że moduł płatności ma 15% pokrycia linii. Jaki wniosek jest poprawny?",
+  "odpowiedzi": [
+   "Większość kodu nie była testowana – trzeba dopisać testy.",
+   "Moduł jest prawie bezbłędny, bo ma mało kodu do testów.",
+   "Moduł zawiera dokładnie 85% wszystkich defektów aplikacji.",
+   "Moduł należy usunąć z aplikacji jako zbędny."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Niskie pokrycie jest wiarygodnym sygnałem, że kod nie był testowany – a moduł płatności jest krytyczny. Nie mówi nic o liczbie defektów (85% to nie odsetek defektów) i nie jest powodem do usuwania modułu."
+ },
+ {
+  "id": "L12-08",
+  "lekcja": 12,
+  "kryterium": "INF.04.8.1.2",
+  "pytanie": "Napisano test `Assert.True(Kalendarz.CzyPrzestepny(2024))`, a metoda jeszcze nie istnieje. W kroku „Green” programista powinien napisać",
+  "odpowiedzi": [
+   "pełny algorytm uwzględniający wszystkie wyjątki od reguły i obsługę błędów.",
+   "dokumentację XML metody.",
+   "test akceptacyjny.",
+   "najprostszy kod, który sprawi, że ten test przejdzie."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Zasada TDD: w kroku green piszesz tylko tyle kodu, ile wymaga bieżący test. Kolejne reguły (np. lata podzielne przez 100) dodasz, gdy pojawią się dla nich nowe testy. Dokumentacja i testy akceptacyjne nie są częścią kroku green."
+ },
+ {
+  "id": "L12-09",
+  "lekcja": 12,
+  "kryterium": "INF.04.8.3.14",
+  "pytanie": "Dlaczego zespoły rzadko dążą do 100% pokrycia kodu?",
+  "odpowiedzi": [
+   "Bo narzędzia nie potrafią zmierzyć pokrycia powyżej 90%.",
+   "Bo ostatnie procenty kosztują dużo, a dają mało.",
+   "Bo przepisy prawa zabraniają pełnego pokrycia kodu.",
+   "Bo przy 100% pokrycia program przestaje się kompilować."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Ostatnie procenty pokrycia to często kod trudny do wywołania (np. obsługa rzadkich błędów) i niezbyt ryzykowny – testowanie go jest drogie. Dlatego ustala się rozsądny próg, np. 80% dla logiki biznesowej. Narzędzia mierzą 100% bez problemu, a pozostałe odpowiedzi są nieprawdziwe."
+ },
+ {
+  "id": "L12-10",
+  "lekcja": 12,
+  "kryterium": "INF.04.8.3.14",
+  "pytanie": "Test wywołuje metodę `ObliczRabat(500)`, ale nie zawiera żadnej asercji. Jak taki test wpływa na pokrycie kodu i na wykrywanie defektów?",
+  "odpowiedzi": [
+   "Zwiększa pokrycie, ale nie wykryje złego wyniku.",
+   "Nie zwiększa pokrycia, za to wykrywa wszystkie defekty.",
+   "Nie da się go uruchomić, bo xUnit wymaga asercji.",
+   "Zawsze kończy się niepowodzeniem z powodu braku asercji."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Kod metody się wykona, więc pokrycie wzrośnie. Bez asercji test nie porównuje wyniku z oczekiwanym, więc zły rabat nie zostanie wykryty – test nie przejdzie tylko wtedy, gdy wystąpi wyjątek. To przykład, że wysokie pokrycie nie świadczy o dobrych testach."
+ }
+]

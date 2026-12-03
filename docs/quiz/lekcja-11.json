@@ -1,0 +1,142 @@
+[
+ {
+  "id": "L11-01",
+  "lekcja": 11,
+  "kryterium": "INF.04.8.1.2",
+  "pytanie": "Wzorzec AAA w testach jednostkowych oznacza kolejno:",
+  "odpowiedzi": [
+   "Analyze – Approve – Archive",
+   "Arrange – Act – Assert",
+   "Assert – Act – Arrange",
+   "Accept – Adjust – Apply"
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Arrange przygotowuje obiekty i dane, Act wywołuje testowaną metodę, a Assert sprawdza wynik. Odwrócona kolejność nie ma sensu, bo nie można sprawdzić wyniku przed jego obliczeniem. Pozostałe rozwinięcia nie są nazwami tego wzorca."
+ },
+ {
+  "id": "L11-02",
+  "lekcja": 11,
+  "kryterium": "INF.04.8.1.2",
+  "pytanie": "Który atrybut xUnit oznacza test sparametryzowany, wykonywany dla wielu zestawów danych?",
+  "odpowiedzi": [
+   "`[Fact]`",
+   "`[TestMethod]`",
+   "`[Theory]`",
+   "`[Test]`"
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "[Theory] razem z [InlineData] uruchamia ten sam test dla różnych danych. [Fact] to test bez parametrów. [TestMethod] pochodzi z MSTest, a [Test] z NUnit – w xUnit ich nie ma."
+ },
+ {
+  "id": "L11-03",
+  "lekcja": 11,
+  "kryterium": "INF.04.8.3.3",
+  "pytanie": "Jak w xUnit sprawdzić, że wywołanie `konto.Wyplac(500m)` zgłasza wyjątek `InvalidOperationException`?",
+  "odpowiedzi": [
+   "`Assert.Throws<InvalidOperationException>(() => konto.Wyplac(500m));`",
+   "`Assert.Equal(InvalidOperationException, konto.Wyplac(500m));`",
+   "`Assert.True(konto.Wyplac(500m));`",
+   "`Assert.Null(konto.Wyplac(500m));`"
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Assert.Throws<T> przyjmuje wyrażenie lambda, wykonuje je i sprawdza, czy zgłoszono wyjątek wskazanego typu. Pozostałe zapisy są błędne: typu wyjątku nie porównuje się przez Equal, a metoda typu void nie zwraca wartości, którą mogłyby sprawdzić True lub Null."
+ },
+ {
+  "id": "L11-04",
+  "lekcja": 11,
+  "kryterium": "INF.04.8.1.2",
+  "pytanie": "Który argument metody `Assert.Equal(a, b)` powinien zawierać wartość oczekiwaną?",
+  "odpowiedzi": [
+   "Drugi (`b`).",
+   "Obojętnie który, kolejność nie ma żadnego znaczenia.",
+   "Żaden – wartość oczekiwaną podaje się w nazwie testu.",
+   "Pierwszy (`a`)."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Konwencja xUnit to Assert.Equal(expected, actual). Wynik testu jest taki sam przy odwrotnej kolejności, ale komunikat błędu („Expected: …, Actual: …”) pokazałby wartości zamienione miejscami i wprowadził w błąd."
+ },
+ {
+  "id": "L11-05",
+  "lekcja": 11,
+  "kryterium": "INF.04.8.3.3",
+  "pytanie": "Metoda `Pole(2, 3)` powinna zwrócić 6, a zwraca 5. Test zawiera `Assert.Equal(6, Pole(2, 3));`. Jaki będzie wynik testu?",
+  "odpowiedzi": [
+   "Test zostanie pominięty, bo wynik jest różny od 6.",
+   "Test nie przejdzie: oczekiwano 6, otrzymano 5.",
+   "Test przejdzie, bo metoda nie zgłosiła wyjątku.",
+   "Kod testu się nie skompiluje z powodu typu int."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Asercja porównuje oczekiwane 6 z rzeczywistym 5 – są różne, więc test nie przechodzi i raport pokazuje obie wartości. Brak wyjątku nie oznacza poprawnego wyniku. Test pomija się tylko jawnie (Skip), a kod jest poprawny składniowo."
+ },
+ {
+  "id": "L11-06",
+  "lekcja": 11,
+  "kryterium": "INF.04.8.1.2",
+  "pytanie": "Co oznacza cecha „Independent” (niezależny) dobrego testu jednostkowego?",
+  "odpowiedzi": [
+   "Nie zależy od innych testów ani od ich kolejności.",
+   "Pisze go niezależny tester, a nie autor kodu.",
+   "Nie zawiera asercji, więc nie zależy od wyniku.",
+   "Działa bez frameworka testowego, np. bez xUnit."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Niezależność oznacza, że każdy test sam przygotowuje potrzebne dane i nie liczy na skutki innych testów – można go uruchomić osobno lub w dowolnej kolejności. Autor testu nie ma tu znaczenia, test bez asercji niczego nie sprawdza, a framework jest potrzebny do uruchamiania testów."
+ },
+ {
+  "id": "L11-07",
+  "lekcja": 11,
+  "kryterium": "INF.04.8.3.3",
+  "pytanie": "Metoda zwraca `double`, np. 3.14159. Jak sprawdzić wynik z dokładnością do 2 miejsc po przecinku?",
+  "odpowiedzi": [
+   "`Assert.True(wynik == 3.14);`",
+   "`Assert.Equal(\"3.14\", wynik);`",
+   "`Assert.Equal(3.14, wynik, 2);`",
+   "`Assert.Same(3.14, wynik);`"
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Przeciążenie Assert.Equal(double, double, int precision) porównuje liczby zaokrąglone do podanej liczby miejsc. Porównanie == nie przejdzie (3.14159 ≠ 3.14), porównanie tekstu z liczbą nie ma sensu, a Assert.Same sprawdza, czy to ten sam obiekt w pamięci."
+ },
+ {
+  "id": "L11-08",
+  "lekcja": 11,
+  "kryterium": "INF.04.8.1.2",
+  "pytanie": "Jak w xUnit przygotować wspólne dane przed każdym testem w klasie testowej?",
+  "odpowiedzi": [
+   "W metodzie oznaczonej atrybutem `[TestInitialize]`.",
+   "W metodzie `Main` projektu testowego.",
+   "W pliku `appsettings.json` projektu testów.",
+   "W konstruktorze klasy testowej."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "xUnit dla każdego testu tworzy nowy obiekt klasy testowej, więc konstruktor działa jak przygotowanie przed każdym testem, a Dispose – jak sprzątanie. [TestInitialize] to atrybut z MSTest, projekt testów nie ma metody Main, a plik konfiguracji nie służy do przygotowania obiektów testowych."
+ },
+ {
+  "id": "L11-09",
+  "lekcja": 11,
+  "kryterium": "INF.04.8.3.3",
+  "pytanie": "Która nazwa testu jednostkowego jest najlepsza?",
+  "odpowiedzi": [
+   "`Test_Konto_Wyplata_Przypadek1`",
+   "`Wyplata_ponad_saldo_zglasza_wyjatek`",
+   "`SprawdzMetodeWyplacWKlasieKonto`",
+   "`TestJakisDoPoprawy`"
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Dobra nazwa mówi, jaki scenariusz i jaki oczekiwany wynik test sprawdza – gdy test nie przejdzie, od razu wiadomo, co nie działa. Pozostałe nazwy mówią najwyżej, którą metodę lub klasę testujemy, ale nie, jakie zachowanie jest sprawdzane."
+ },
+ {
+  "id": "L11-10",
+  "lekcja": 11,
+  "kryterium": "INF.04.8.1.2",
+  "pytanie": "Dlaczego test jednostkowy nie powinien łączyć się z prawdziwą bazą danych ani z Internetem?",
+  "odpowiedzi": [
+   "Bo byłby wolny, a jego wynik zależałby od bazy i sieci.",
+   "Bo framework xUnit blokuje wszystkie połączenia sieciowe.",
+   "Bo testy jednostkowe uruchamia się tylko bez debuggera.",
+   "Bo prawdziwa baza danych zawsze zawiera defekty."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Test jednostkowy ma być szybki i powtarzalny (cechy F i R z FIRST). Zależność od bazy lub sieci spowalnia go i sprawia, że może nie przejść z przyczyn niezwiązanych z kodem. Zależności zastępuje się atrapami. xUnit niczego tu nie blokuje, a taki test byłby po prostu testem integracyjnym."
+ }
+]

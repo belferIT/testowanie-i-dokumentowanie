@@ -1,0 +1,142 @@
+[
+ {
+  "id": "L28-01",
+  "lekcja": 28,
+  "kryterium": "INF.04.8.2.6",
+  "pytanie": "Kto jest głównym odbiorcą dokumentacji wdrożenia?",
+  "odpowiedzi": [
+   "Użytkownik końcowy aplikacji w firmie klienta.",
+   "Administrator odpowiedzialny za system.",
+   "Dział marketingu przygotowujący premierę.",
+   "Uczeń korzystający z aplikacji mobilnej."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Dokumentacja wdrożenia opisuje wymagania, instalację, konfigurację i utrzymanie, więc korzystają z niej administratorzy i zespół DevOps. Użytkownicy końcowi (także uczniowie) korzystają z instrukcji użytkownika, a marketing nie instaluje systemów."
+ },
+ {
+  "id": "L28-02",
+  "lekcja": 28,
+  "kryterium": "INF.04.8.2.6",
+  "pytanie": "Opis sposobu powrotu do poprzedniej wersji systemu w razie nieudanego wdrożenia to",
+  "odpowiedzi": [
+   "plan wycofania (rollback).",
+   "raport o defekcie.",
+   "test akceptacyjny.",
+   "instrukcja użytkownika."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Plan wycofania mówi, jak szybko przywrócić działającą wersję (np. z kopii zapasowej), gdy nowa wersja nie przejdzie weryfikacji. Raport o defekcie opisuje awarię, test akceptacyjny – odbiór przez klienta, a instrukcja użytkownika – obsługę programu."
+ },
+ {
+  "id": "L28-03",
+  "lekcja": 28,
+  "kryterium": "INF.04.8.2.6",
+  "pytanie": "Gdzie NIE należy zapisywać hasła do produkcyjnej bazy danych?",
+  "odpowiedzi": [
+   "W zmiennej środowiskowej na serwerze.",
+   "W menedżerze sekretów (np. Azure Key Vault).",
+   "W konfiguracji usługi dostępnej tylko dla administratorów.",
+   "W dokumentacji wdrożenia i w pliku `appsettings.json` w repozytorium."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Dokumentacja i repozytorium są czytane przez wiele osób i mogą wyciec, więc hasło byłoby zagrożone. Dokumentacja podaje tylko nazwę ustawienia i miejsce, w którym należy je skonfigurować. Zmienne środowiskowe, menedżery sekretów i chroniona konfiguracja to właściwe miejsca na hasła."
+ },
+ {
+  "id": "L28-04",
+  "lekcja": 28,
+  "kryterium": "INF.04.8.2.6",
+  "pytanie": "Które polecenie przygotowuje aplikację .NET do wdrożenia (kompiluje ją w trybie Release i kopiuje potrzebne pliki do folderu)?",
+  "odpowiedzi": [
+   "`dotnet test -c Release`",
+   "`dotnet new console`",
+   "`dotnet publish -c Release`",
+   "`git clone --release`"
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "dotnet publish tworzy gotową do wdrożenia paczkę z aplikacją i jej zależnościami. dotnet test uruchamia testy, dotnet new tworzy nowy projekt, a git clone pobiera repozytorium."
+ },
+ {
+  "id": "L28-05",
+  "lekcja": 28,
+  "kryterium": "INF.04.8.2.6",
+  "pytanie": "Które informacje należą do części „Wymagania systemowe” dokumentacji wdrożenia?",
+  "odpowiedzi": [
+   "System, środowisko .NET, baza danych, RAM i dysk.",
+   "Opis przycisków i menu na ekranie głównym.",
+   "Lista testów jednostkowych z wynikami.",
+   "Historia spotkań i decyzji zespołu projektowego."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Wymagania systemowe mówią, na czym aplikacja może działać: system, środowisko uruchomieniowe, baza, zasoby sprzętowe. Opis przycisków należy do instrukcji użytkownika, testy jednostkowe są w repozytorium, a historia spotkań nie jest częścią dokumentacji wdrożenia."
+ },
+ {
+  "id": "L28-06",
+  "lekcja": 28,
+  "kryterium": "INF.04.8.2.6",
+  "pytanie": "Co należy zrobić bezpośrednio po zainstalowaniu nowej wersji na produkcji?",
+  "odpowiedzi": [
+   "Usunąć kopię zapasową poprzedniej wersji.",
+   "Wykonać test dymny najważniejszych funkcji.",
+   "Wyłączyć logowanie zdarzeń, by odciążyć serwer.",
+   "Usunąć dokumentację wdrożenia jako zbędną."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Test dymny potwierdza, że system po wdrożeniu działa (np. strona się otwiera, logowanie działa, odpowiada adres /health). Kopia zapasowa jest potrzebna do ewentualnego wycofania, logi pomagają w diagnozie, a dokumentacja przyda się przy kolejnych wdrożeniach."
+ },
+ {
+  "id": "L28-07",
+  "lekcja": 28,
+  "kryterium": "INF.04.8.2.6",
+  "pytanie": "Dlaczego wdrożenie warto najpierw przećwiczyć w środowisku przedprodukcyjnym (staging) według dokumentacji?",
+  "odpowiedzi": [
+   "Bo na produkcji nie wolno instalować programów.",
+   "Bo staging jest zawsze szybszy od produkcji.",
+   "Bo sprawdza dokumentację i wdrożenie bez ryzyka.",
+   "Bo staging zastępuje wszystkie testy jednostkowe."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Próba wdrożenia na kopii produkcji ujawnia brakujące kroki, złą konfigurację i problemy z migracją danych bez ryzyka dla użytkowników. Na produkcji oczywiście instaluje się oprogramowanie, staging nie musi być szybszy i nie zastępuje testów jednostkowych."
+ },
+ {
+  "id": "L28-08",
+  "lekcja": 28,
+  "kryterium": "INF.04.8.2.6",
+  "pytanie": "Ustalony z klientem przedział czasu (np. sobota 22:00–2:00), w którym system może być niedostępny z powodu wdrożenia, to",
+  "odpowiedzi": [
+   "sprint.",
+   "okno serwisowe.",
+   "okres gwarancji.",
+   "timeout."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Okno serwisowe to zaplanowany czas na prace techniczne, wybierany tak, by jak najmniej przeszkadzać użytkownikom. Sprint to iteracja w Scrumie, okres gwarancji dotyczy odpowiedzialności za wady, a timeout to limit czasu oczekiwania na odpowiedź."
+ },
+ {
+  "id": "L28-09",
+  "lekcja": 28,
+  "kryterium": "INF.04.8.2.6",
+  "pytanie": "W aplikacji ASP.NET Core zmienna środowiskowa `ConnectionStrings__Baza` ustawiona na serwerze",
+  "odpowiedzi": [
+   "jest ignorowana przez aplikację w produkcji.",
+   "usuwa plik appsettings.json przy starcie.",
+   "powoduje błąd kompilacji aplikacji.",
+   "nadpisuje `ConnectionStrings:Baza` z pliku."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "System konfiguracji .NET czyta kolejno plik appsettings.json, plik dla środowiska i zmienne środowiskowe – późniejsze źródła nadpisują wcześniejsze, a podwójne podkreślenie oznacza zagnieżdżenie (dwukropek). Zmienna nie usuwa pliku i nie ma wpływu na kompilację."
+ },
+ {
+  "id": "L28-10",
+  "lekcja": 28,
+  "kryterium": "INF.04.8.2.6",
+  "pytanie": "Który element dokumentacji wdrożenia pozwala szybko odtworzyć system po awarii serwera?",
+  "odpowiedzi": [
+   "Procedura tworzenia i odtwarzania kopii zapasowych.",
+   "Spis kolorów i czcionek używanych w interfejsie.",
+   "Lista uczestników testów użyteczności z adresami.",
+   "Historyjki użytkownika z kryteriami akceptacji."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Opisana procedura kopii zapasowych (co, jak często, gdzie) i ich odtwarzania pozwala przywrócić dane i działanie systemu. Kolory interfejsu, lista uczestników testów i historyjki użytkownika nie pomagają w odtworzeniu systemu po awarii."
+ }
+]

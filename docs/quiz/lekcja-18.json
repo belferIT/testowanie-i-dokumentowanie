@@ -1,0 +1,142 @@
+[
+ {
+  "id": "L18-01",
+  "lekcja": 18,
+  "kryterium": "INF.04.8.3.5",
+  "pytanie": "Wymagania mówią, że sklep ma obsłużyć do 2000 jednoczesnych użytkowników. Test, w którym ruch zwiększa się do 2000 użytkowników i mierzy czasy odpowiedzi, to test",
+  "odpowiedzi": [
+   "przeciążeniowy.",
+   "obciążeniowy.",
+   "użyteczności.",
+   "jednostkowy."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Test obciążeniowy sprawdza system przy ruchu do przewidywanego maksimum z wymagań. Przeciążeniowy celowo przekracza to maksimum, żeby znaleźć punkt załamania. Test użyteczności dotyczy wygody obsługi, a jednostkowy – pojedynczej metody."
+ },
+ {
+  "id": "L18-02",
+  "lekcja": 18,
+  "kryterium": "INF.04.8.3.5",
+  "pytanie": "Celem testu przeciążeniowego (stress test) jest",
+  "odpowiedzi": [
+   "sprawdzenie, czy interfejs jest wygodny w obsłudze.",
+   "zmierzenie pokrycia kodu testami jednostkowymi.",
+   "znalezienie punktu załamania i sprawdzenie powrotu.",
+   "sprawdzenie zgodności z różnymi przeglądarkami."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Test przeciążeniowy wykracza poza wymagania, aby poznać granice systemu i sposób zachowania przy awarii (np. czy zwraca komunikat, czy traci dane, czy się podnosi). Wygoda obsługi to użyteczność, pokrycie kodu dotyczy testów jednostkowych, a przeglądarki – testów zgodności."
+ },
+ {
+  "id": "L18-03",
+  "lekcja": 18,
+  "kryterium": "INF.04.8.3.5",
+  "pytanie": "Serwis działa poprawnie w krótkich testach, ale po 12 godzinach pracy zużycie pamięci stale rośnie i system zwalnia. Który test wykrył ten problem?",
+  "odpowiedzi": [
+   "Test długotrwały (soak).",
+   "Test dymny (smoke).",
+   "Test jednostkowy (unit).",
+   "Test A/B (split)."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Test długotrwały polega na wielogodzinnej pracy przy typowym ruchu i ujawnia wycieki pamięci oraz spadek wydajności w czasie. Test dymny jest krótki, test jednostkowy sprawdza pojedynczą metodę, a test A/B porównuje dwie wersje interfejsu."
+ },
+ {
+  "id": "L18-04",
+  "lekcja": 18,
+  "kryterium": "INF.04.8.3.5",
+  "pytanie": "Wskaźnik „350 obsłużonych żądań na sekundę” to",
+  "odpowiedzi": [
+   "czas odpowiedzi.",
+   "odsetek błędów.",
+   "pokrycie kodu.",
+   "przepustowość."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Przepustowość (throughput) mówi, ile operacji system obsługuje w jednostce czasu. Czas odpowiedzi mierzy się w sekundach na jedno żądanie, odsetek błędów – w procentach odpowiedzi błędnych, a pokrycie kodu nie jest wskaźnikiem wydajności."
+ },
+ {
+  "id": "L18-05",
+  "lekcja": 18,
+  "kryterium": "INF.04.8.3.5",
+  "pytanie": "Które narzędzie jest przeznaczone do testów obciążeniowych aplikacji internetowych?",
+  "odpowiedzi": [
+   "JMeter",
+   "Figma",
+   "DocFX",
+   "Moq"
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "JMeter symuluje wielu użytkowników wysyłających żądania i zbiera statystyki czasów odpowiedzi i błędów. Figma służy do prototypowania, DocFX do generowania dokumentacji, a Moq do tworzenia atrap w testach jednostkowych."
+ },
+ {
+  "id": "L18-06",
+  "lekcja": 18,
+  "kryterium": "INF.04.8.3.5",
+  "pytanie": "Które wymaganie wydajnościowe jest zapisane poprawnie?",
+  "odpowiedzi": [
+   "Aplikacja ma działać szybko przy każdym obciążeniu.",
+   "Strona ma się ładować błyskawicznie na każdym telefonie.",
+   "Przy 500 użytkownikach 95% wyszukiwań trwa poniżej 2 s.",
+   "System nie może się zawieszać przy dużej liczbie osób."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Wymaganie wydajnościowe musi zawierać warunki (500 użytkowników) i mierzalny próg (95% poniżej 2 s) – tylko wtedy test da jednoznaczny wynik. „Szybko”, „błyskawicznie” i „nie może się zawieszać” są nieprecyzyjne i nie da się ich obiektywnie sprawdzić."
+ },
+ {
+  "id": "L18-07",
+  "lekcja": 18,
+  "kryterium": "INF.04.8.3.5",
+  "pytanie": "Do pomiaru, które metody programu zużywają najwięcej czasu procesora i pamięci, służy",
+  "odpowiedzi": [
+   "kompilator.",
+   "analizator składni.",
+   "generator dokumentacji.",
+   "profiler."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Profiler (np. Narzędzia diagnostyczne w Visual Studio) obserwuje działający program i pokazuje, gdzie spędza on czas i ile pamięci przydziela – pozwala znaleźć wąskie gardła. Kompilator tłumaczy kod, analizator składni sprawdza jego poprawność, a generator dokumentacji tworzy opis API."
+ },
+ {
+  "id": "L18-08",
+  "lekcja": 18,
+  "kryterium": "INF.04.8.3.5",
+  "pytanie": "Dlaczego testy wydajnościowe wykonuje się w środowisku zbliżonym do produkcyjnego?",
+  "odpowiedzi": [
+   "Bo na komputerze programisty aplikacja się nie uruchomi.",
+   "Bo wydajność zależy od sprzętu, konfiguracji i danych.",
+   "Bo w środowisku testowym nie działają bazy danych.",
+   "Bo tak wymaga licencja narzędzia Apache JMeter."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Czasy odpowiedzi zależą od mocy serwera, sieci, konfiguracji i rozmiaru bazy. Wyniki ze słabszego lub mocniejszego sprzętu albo z małej bazy nie przekładają się na produkcję. Aplikację da się uruchomić na komputerze programisty, bazy w środowisku testowym działają, a JMeter jest darmowy."
+ },
+ {
+  "id": "L18-09",
+  "lekcja": 18,
+  "kryterium": "INF.04.8.3.5",
+  "pytanie": "Biletomat internetowy otwiera sprzedaż na koncert i w ciągu minuty ruch rośnie dziesięciokrotnie. Który test najlepiej sprawdzi tę sytuację?",
+  "odpowiedzi": [
+   "Test skokowy (spike).",
+   "Test długotrwały.",
+   "Test jednostkowy.",
+   "Test użyteczności."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Test skokowy symuluje nagły, gwałtowny wzrost ruchu i pokazuje, czy system go przetrwa. Test długotrwały bada pracę przez wiele godzin przy stałym ruchu, test jednostkowy – pojedynczą metodę, a test użyteczności – wygodę obsługi."
+ },
+ {
+  "id": "L18-10",
+  "lekcja": 18,
+  "kryterium": "INF.04.8.3.5",
+  "pytanie": "Podczas testu obciążeniowego okazało się, że czas odpowiedzi rośnie gwałtownie przez jedno wolne zapytanie do bazy danych. Takie miejsce nazywa się",
+  "odpowiedzi": [
+   "przypadkiem testowym.",
+   "pułapką.",
+   "wąskim gardłem (bottleneck).",
+   "zaślepką."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Wąskie gardło to element, który ogranicza wydajność całego systemu – tu wolne zapytanie SQL. Przypadek testowy to opis testu, pułapka to punkt zatrzymania w debuggerze, a zaślepka zastępuje moduł w testach."
+ }
+]

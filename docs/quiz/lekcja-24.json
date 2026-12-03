@@ -1,0 +1,142 @@
+[
+ {
+  "id": "L24-01",
+  "lekcja": 24,
+  "kryterium": "INF.04.8.2.1",
+  "pytanie": "Która sekwencja znaków rozpoczyna komentarz dokumentacyjny XML w języku C#?",
+  "odpowiedzi": [
+   "`//`",
+   "`/*`",
+   "`///`",
+   "`#`"
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Trzy ukośniki /// rozpoczynają komentarz dokumentacyjny z tagami XML, np. <summary>. Dwa ukośniki // to zwykły komentarz jednoliniowy, /* rozpoczyna komentarz blokowy, a # w C# oznacza dyrektywę preprocesora (w Pythonie – komentarz)."
+ },
+ {
+  "id": "L24-02",
+  "lekcja": 24,
+  "kryterium": "INF.04.8.2.1",
+  "pytanie": "Którym znakiem rozpoczyna się komentarz jednoliniowy w języku Python?",
+  "odpowiedzi": [
+   "`#`",
+   "`//`",
+   "`--`",
+   "`'`"
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "W Pythonie komentarz zaczyna się od # i trwa do końca linii. // to komentarz w C#, Javie i JavaScripcie, -- w SQL, a apostrof ' rozpoczyna komentarz w Visual Basicu."
+ },
+ {
+  "id": "L24-03",
+  "lekcja": 24,
+  "kryterium": "INF.04.8.2.1",
+  "pytanie": "Który komentarz jest najbardziej wartościowy?",
+  "odpowiedzi": [
+   "`licznik++; // zwiększ licznik o jeden przy każdym obrocie`",
+   "`int x; // zmienna x typu całkowitego, używana w obliczeniach`",
+   "`// Pętla for przechodząca przez wszystkie elementy listy`",
+   "`// W weekend API NBP nie publikuje kursu – bierzemy piątkowy`"
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Dobry komentarz wyjaśnia, dlaczego kod działa w określony sposób – tej informacji nie da się odczytać z samego kodu. Pozostałe komentarze powtarzają to, co widać w kodzie, więc niczego nie wnoszą i zaśmiecają go."
+ },
+ {
+  "id": "L24-04",
+  "lekcja": 24,
+  "kryterium": "INF.04.8.2.1",
+  "pytanie": "Jak w C# zapisuje się komentarz obejmujący kilka linii?",
+  "odpowiedzi": [
+   "`<!-- tekst -->`",
+   "`/* tekst */`",
+   "`\"\"\" tekst \"\"\"`",
+   "`{ tekst }`"
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Komentarz blokowy w C# (także w Javie i C++) zaczyna się od /* i kończy */. <!-- --> to komentarz w HTML i XML, potrójny cudzysłów to docstring w Pythonie, a nawiasy klamrowe ograniczają blok kodu."
+ },
+ {
+  "id": "L24-05",
+  "lekcja": 24,
+  "kryterium": "INF.04.8.2.1",
+  "pytanie": "Programista ma w kodzie zmienną `int d; // liczba dni do terminu`. Jak najlepiej poprawić ten fragment?",
+  "odpowiedzi": [
+   "Dopisać dłuższy komentarz z opisem zmiennej.",
+   "Zamienić komentarz jednoliniowy na blokowy.",
+   "Zmienić nazwę na `dniDoTerminu`, usunąć komentarz.",
+   "Przenieść komentarz na koniec pliku źródłowego."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Opisowa nazwa sprawia, że komentarz staje się zbędny, a znaczenie zmiennej jest widoczne w każdym miejscu jej użycia – to kod samodokumentujący się. Dłuższy lub blokowy komentarz nie poprawia nazwy, a przeniesienie komentarza oddziela go od zmiennej."
+ },
+ {
+  "id": "L24-06",
+  "lekcja": 24,
+  "kryterium": "INF.04.8.2.1",
+  "pytanie": "Co należy zrobić z fragmentem starego, zakomentowanego kodu, którego już się nie używa?",
+  "odpowiedzi": [
+   "Usunąć go – historię przechowuje Git.",
+   "Zostawić na zawsze, na wszelki wypadek.",
+   "Skopiować go do każdego pliku projektu.",
+   "Zamienić go na komentarz dokumentacyjny."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Zakomentowany kod zaciemnia plik i szybko się dezaktualizuje. Jeśli kiedyś będzie potrzebny, można go odzyskać z historii w Git. Kopiowanie go lub zamiana na komentarz dokumentacyjny tylko pogarsza czytelność."
+ },
+ {
+  "id": "L24-07",
+  "lekcja": 24,
+  "kryterium": "INF.04.8.2.1",
+  "pytanie": "Jak w Pythonie nazywa się tekst w potrójnym cudzysłowie umieszczony na początku funkcji, opisujący jej działanie?",
+  "odpowiedzi": [
+   "Javadoc",
+   "Annotation",
+   "Docstring",
+   "Header"
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Docstring to napis w \"\"\" \"\"\" na początku modułu, klasy lub funkcji – można go odczytać funkcją help() i wygenerować z niego dokumentację (np. Sphinx). Javadoc to komentarze dokumentacyjne w Javie, a adnotacje i nagłówki to inne pojęcia."
+ },
+ {
+  "id": "L24-08",
+  "lekcja": 24,
+  "kryterium": "INF.04.8.2.1",
+  "pytanie": "Gdzie Visual Studio zbiera komentarze zaczynające się od `// TODO`?",
+  "odpowiedzi": [
+   "W oknie Wyjście.",
+   "W pliku README.md.",
+   "W Eksploratorze testów.",
+   "W oknie Lista zadań (Task List)."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Lista zadań pokazuje komentarze ze znacznikami TODO, HACK i innymi, co ułatwia wracanie do niedokończonych miejsc. Okno Wyjście zawiera komunikaty narzędzi, Eksplorator testów – testy, a README to plik, który programista pisze sam."
+ },
+ {
+  "id": "L24-09",
+  "lekcja": 24,
+  "kryterium": "INF.04.8.2.1",
+  "pytanie": "Jak kompilator C# traktuje komentarze?",
+  "odpowiedzi": [
+   "Pomija je – nie wpływają na działanie programu.",
+   "Wykonuje je jako instrukcje.",
+   "Zamienia je na komunikaty dla użytkownika.",
+   "Zgłasza błąd, jeśli komentarz jest po polsku."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Komentarze są przeznaczone dla ludzi i kompilator je ignoruje, więc nie zmieniają działania programu. Komentarze dokumentacyjne mogą jednak zostać zapisane do osobnego pliku XML z dokumentacją. Język komentarza nie ma znaczenia dla kompilatora."
+ },
+ {
+  "id": "L24-10",
+  "lekcja": 24,
+  "kryterium": "INF.04.8.2.1",
+  "pytanie": "Który z wymienionych komentarzy jest szkodliwy?",
+  "odpowiedzi": [
+   "`// Uwaga: kolejność pól wymagana przez format pliku JPK`",
+   "`// Zwraca sumę netto` nad metodą, która od roku zwraca sumę brutto",
+   "`/// <summary>Oblicza podatek VAT.</summary>`",
+   "`// TODO: obsłużyć brak połączenia z serwerem`"
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Nieaktualny komentarz wprowadza w błąd – czytelnik zaufa mu bardziej niż kodowi i popełni błąd. Ostrzeżenie o formacie, poprawny komentarz dokumentacyjny i znacznik TODO są przydatne, o ile są aktualne."
+ }
+]

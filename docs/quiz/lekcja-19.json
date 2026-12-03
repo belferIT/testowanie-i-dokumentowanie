@@ -1,0 +1,142 @@
+[
+ {
+  "id": "L19-01",
+  "lekcja": 19,
+  "kryterium": "INF.04.8.3.5",
+  "pytanie": "Tester sprawdza, czy aplikacja internetowa wygląda i działa tak samo w Chrome, Firefoksie, Edge i Safari. Wykonuje test",
+  "odpowiedzi": [
+   "obciążeniowy.",
+   "zgodności.",
+   "penetracyjny.",
+   "jednostkowy."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Sprawdzanie działania w różnych przeglądarkach, systemach i na różnych urządzeniach to test zgodności (kompatybilności). Test obciążeniowy bada duży ruch, penetracyjny – odporność na ataki, a jednostkowy – pojedynczą metodę."
+ },
+ {
+  "id": "L19-02",
+  "lekcja": 19,
+  "kryterium": "INF.04.8.3.5",
+  "pytanie": "Która metoda chroni aplikację przed atakiem SQL injection?",
+  "odpowiedzi": [
+   "Ukrycie adresu serwera bazy danych przed użytkownikami.",
+   "Wyłączenie wyświetlania komunikatów o błędach SQL.",
+   "Stosowanie zapytań parametryzowanych.",
+   "Zmiana nazwy tabeli z hasłami na mniej oczywistą."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "W zapytaniu parametryzowanym dane użytkownika są przekazywane osobno i baza traktuje je wyłącznie jako wartości, więc nie mogą zmienić polecenia SQL. Ukrycie adresu, wyłączenie komunikatów czy zmiana nazwy tabeli utrudniają atak, ale nie usuwają podatności."
+ },
+ {
+  "id": "L19-03",
+  "lekcja": 19,
+  "kryterium": "INF.04.8.3.5",
+  "pytanie": "Użytkownik wpisał w polu komentarza tekst `<script>alert('hack')</script>`, a skrypt wykonuje się u każdego, kto otworzy stronę. Jest to podatność",
+  "odpowiedzi": [
+   "XSS (cross-site scripting).",
+   "SQL injection.",
+   "przepełnienie stosu.",
+   "błąd zgodności przeglądarek."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "XSS polega na wstrzyknięciu skryptu, który wykonuje się w przeglądarkach innych użytkowników – ochroną jest kodowanie (escapowanie) wyświetlanych danych. SQL injection dotyczy zapytań do bazy, przepełnienie stosu – np. nieskończonej rekurencji, a problem występuje w każdej przeglądarce."
+ },
+ {
+  "id": "L19-04",
+  "lekcja": 19,
+  "kryterium": "INF.04.8.3.5",
+  "pytanie": "Uczeń zalogowany do dziennika zmienia w pasku adresu `/oceny/1024` na `/oceny/1025` i widzi oceny innej osoby. Która funkcja bezpieczeństwa działa źle?",
+  "odpowiedzi": [
+   "Uwierzytelnianie.",
+   "Szyfrowanie transmisji.",
+   "Kopia zapasowa.",
+   "Autoryzacja (kontrola dostępu)."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Uczeń jest poprawnie zalogowany (uwierzytelnianie działa), ale serwer nie sprawdza, czy wolno mu oglądać cudze dane – to błąd autoryzacji, jedno z najczęstszych zagrożeń z listy OWASP Top 10. Szyfrowanie i kopie zapasowe nie mają tu związku."
+ },
+ {
+  "id": "L19-05",
+  "lekcja": 19,
+  "kryterium": "INF.04.8.3.5",
+  "pytanie": "W jaki sposób należy przechowywać hasła użytkowników w bazie danych?",
+  "odpowiedzi": [
+   "Jako skróty utworzone algorytmem do haseł z solą, np. bcrypt lub PBKDF2.",
+   "Jawnym tekstem, aby administrator mógł je przypomnieć.",
+   "Zakodowane w Base64.",
+   "Jako skrót MD5 bez soli."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Algorytmy przeznaczone do haseł (bcrypt, PBKDF2, Argon2) są celowo wolne, a sól sprawia, że takie same hasła mają różne skróty – utrudnia to łamanie. Jawny tekst i Base64 (to kodowanie, a nie szyfrowanie) ujawniają hasła po wycieku, a MD5 jest za szybki i łatwy do złamania."
+ },
+ {
+  "id": "L19-06",
+  "lekcja": 19,
+  "kryterium": "INF.04.8.3.5",
+  "pytanie": "Kontrolowany atak na system, przeprowadzany przez specjalistów za zgodą właściciela w celu znalezienia luk, to",
+  "odpowiedzi": [
+   "test akceptacyjny.",
+   "test penetracyjny.",
+   "test regresyjny.",
+   "test dymny."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Test penetracyjny symuluje działania prawdziwego napastnika, ale odbywa się legalnie, za zgodą właściciela i według ustalonego zakresu. Test akceptacyjny sprawdza zgodność z potrzebami klienta, regresyjny – czy zmiany niczego nie zepsuły, a dymny – czy działają podstawowe funkcje."
+ },
+ {
+  "id": "L19-07",
+  "lekcja": 19,
+  "kryterium": "INF.04.8.3.5",
+  "pytanie": "Jak dobrać przeglądarki i urządzenia do testów zgodności, skoro nie da się sprawdzić wszystkich kombinacji?",
+  "odpowiedzi": [
+   "Losowo, za każdym razem inny zestaw.",
+   "Tylko komputer i przeglądarka programisty.",
+   "Według statystyk użytkowników aplikacji.",
+   "Najstarsze dostępne wersje każdej przeglądarki."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Statystyki użytkowników pokazują, które kombinacje są najważniejsze, więc testy obejmują rzeczywistą większość odbiorców. Wybór losowy lub tylko komputer programisty pomija ważne środowiska, a najstarsze wersje mogą w ogóle nie być używane."
+ },
+ {
+  "id": "L19-08",
+  "lekcja": 19,
+  "kryterium": "INF.04.8.3.5",
+  "pytanie": "Które narzędzie automatycznie skanuje działającą aplikację internetową w poszukiwaniu podatności?",
+  "odpowiedzi": [
+   "xUnit",
+   "Figma",
+   "Doxygen",
+   "OWASP ZAP"
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "OWASP ZAP wysyła do aplikacji spreparowane żądania i raportuje podatności, np. XSS czy brak nagłówków bezpieczeństwa. xUnit to framework testów jednostkowych, Figma służy do projektowania interfejsów, a Doxygen – do generowania dokumentacji."
+ },
+ {
+  "id": "L19-09",
+  "lekcja": 19,
+  "kryterium": "INF.04.8.3.5",
+  "pytanie": "Której cechy bezpieczeństwa z triady CIA dotyczy atak, po którym serwis przestaje odpowiadać przez zalew sztucznych żądań?",
+  "odpowiedzi": [
+   "Dostępności.",
+   "Poufności.",
+   "Integralności.",
+   "Przenaszalności."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Atak odmowy usługi (DoS/DDoS) uniemożliwia korzystanie z systemu, czyli narusza dostępność. Poufność dotyczy ochrony danych przed odczytem, integralność – przed nieuprawnioną zmianą. Przenaszalność nie należy do triady CIA – to inna cecha jakości."
+ },
+ {
+  "id": "L19-10",
+  "lekcja": 19,
+  "kryterium": "INF.04.8.3.5",
+  "pytanie": "Dla loginu `' OR '1'='1` zapytanie budowane przez sklejanie tekstu `\"SELECT * FROM Uzytkownicy WHERE Login = '\" + login + \"'\"` zwróci",
+  "odpowiedzi": [
+   "pusty wynik, bo login jest pusty.",
+   "błąd kompilacji programu w C#.",
+   "wszystkie rekordy z tabeli.",
+   "tylko użytkownika o loginie `OR`."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Po sklejeniu powstaje warunek Login = '' OR '1'='1', a ponieważ druga część jest zawsze prawdziwa, zapytanie zwraca wszystkie wiersze – to istota SQL injection. Kod C# kompiluje się poprawnie, bo problem pojawia się dopiero w czasie działania."
+ }
+]

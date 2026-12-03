@@ -1,0 +1,142 @@
+[
+ {
+  "id": "L04-01",
+  "lekcja": 4,
+  "kryterium": "INF.04.8.3.4",
+  "pytanie": "Programista sprawdza w izolacji, czy metoda `ObliczPodatek` zwraca poprawną kwotę dla różnych dochodów. Jest to test",
+  "odpowiedzi": [
+   "akceptacyjny.",
+   "jednostkowy.",
+   "systemowy.",
+   "integracyjny."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Sprawdzanie pojedynczej metody w oderwaniu od reszty programu to test jednostkowy (modułowy). Test integracyjny dotyczy współpracy kilku modułów, systemowy – całego systemu, a akceptacyjny – zgodności z potrzebami klienta."
+ },
+ {
+  "id": "L04-02",
+  "lekcja": 4,
+  "kryterium": "INF.04.8.3.4",
+  "pytanie": "Sklep internetowy po złożeniu zamówienia wysyła dane do zewnętrznej bramki płatności. Zespół sprawdza, czy oba systemy poprawnie wymieniają dane. Jest to test",
+  "odpowiedzi": [
+   "integracyjny.",
+   "jednostkowy.",
+   "użyteczności.",
+   "alfa."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Sprawdzanie współpracy dwóch systemów (sklep i bramka płatności) to test integracyjny – a dokładniej integracja systemów. Test jednostkowy dotyczy jednej metody lub klasy, test użyteczności – wygody obsługi, a test alfa to odmiana testów akceptacyjnych."
+ },
+ {
+  "id": "L04-03",
+  "lekcja": 4,
+  "kryterium": "INF.04.8.3.4",
+  "pytanie": "Testy akceptacyjne użytkownika (UAT) wykonują przede wszystkim",
+  "odpowiedzi": [
+   "programiści, którzy napisali kod modułów.",
+   "kompilator i analizator statyczny w potoku CI.",
+   "administratorzy sieci w serwerowni producenta.",
+   "przyszli użytkownicy systemu lub klient."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Celem UAT jest sprawdzenie, czy system pozwala użytkownikom wykonać ich pracę, więc testują go oni sami lub przedstawiciele klienta. Programiści wykonują głównie testy jednostkowe, administratorzy – testy akceptacyjne operacyjne, a kompilator nie wykonuje testów akceptacyjnych."
+ },
+ {
+  "id": "L04-04",
+  "lekcja": 4,
+  "kryterium": "INF.04.8.3.1",
+  "pytanie": "Firma udostępniła wersję aplikacji mobilnej grupie chętnych użytkowników, którzy testują ją na swoich telefonach i zgłaszają uwagi. Są to testy",
+  "odpowiedzi": [
+   "alfa.",
+   "jednostkowe.",
+   "beta.",
+   "integracyjne."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Testy beta przeprowadzają użytkownicy w swoim własnym środowisku, poza siedzibą producenta. Testy alfa odbywają się u producenta. Testy jednostkowe i integracyjne wykonuje zespół wytwórczy, a nie użytkownicy."
+ },
+ {
+  "id": "L04-05",
+  "lekcja": 4,
+  "kryterium": "INF.04.8.3.1",
+  "pytanie": "Testy alfa to testy",
+  "odpowiedzi": [
+   "akceptacyjne prowadzone u producenta, często z udziałem użytkowników.",
+   "wykonywane automatycznie po każdym commicie.",
+   "pojedynczych metod w izolacji.",
+   "przeprowadzane przez użytkowników w ich własnym środowisku po premierze."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Testy alfa są odmianą testów akceptacyjnych przeprowadzaną w siedzibie producenta. Testy u użytkowników w ich środowisku to testy beta. Testy pojedynczych metod to testy jednostkowe, a uruchamianie testów po commicie to ciągła integracja."
+ },
+ {
+  "id": "L04-06",
+  "lekcja": 4,
+  "kryterium": "INF.04.8.3.1",
+  "pytanie": "Zgodnie z piramidą testów w projekcie powinno być najwięcej testów",
+  "odpowiedzi": [
+   "systemowych przez interfejs użytkownika.",
+   "jednostkowych.",
+   "akceptacyjnych.",
+   "wykonywanych ręcznie."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "U podstawy piramidy są testy jednostkowe: szybkie, tanie i łatwe do zautomatyzowania, więc może ich być najwięcej. Testy systemowe przez interfejs i akceptacyjne są wolne i drogie, dlatego są na szczycie. Piramida opisuje testy automatyczne, a nie ręczne."
+ },
+ {
+  "id": "L04-07",
+  "lekcja": 4,
+  "kryterium": "INF.04.8.3.4",
+  "pytanie": "Testy systemowe powinny być wykonywane w środowisku",
+  "odpowiedzi": [
+   "programisty, na jego komputerze, w trybie debugowania.",
+   "bez bazy danych, aby testy były szybsze.",
+   "jak najbardziej zbliżonym do środowiska produkcyjnego.",
+   "produkcyjnym, na danych prawdziwych klientów."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Testy systemowe sprawdzają cały system, więc środowisko powinno przypominać produkcyjne (ta sama konfiguracja, podobne dane), żeby wyniki były wiarygodne. Komputer programisty i brak bazy zniekształcają wyniki, a testy na produkcji i prawdziwych danych klientów są ryzykowne i często niezgodne z RODO."
+ },
+ {
+  "id": "L04-08",
+  "lekcja": 4,
+  "kryterium": "INF.04.8.3.4",
+  "pytanie": "Strategia integracji „wielkiego wybuchu” (big bang) polega na",
+  "odpowiedzi": [
+   "dołączaniu modułów pojedynczo, od najniższego poziomu.",
+   "połączeniu wszystkich modułów naraz i przetestowaniu ich razem.",
+   "testowaniu wyłącznie modułu głównego.",
+   "zastąpieniu wszystkich modułów atrapami."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "W big bang wszystkie moduły łączy się jednocześnie. Jest to proste, ale gdy wystąpi awaria, trudno wskazać, który moduł lub interfejs ją spowodował. Dołączanie modułów pojedynczo to integracja przyrostowa (np. wstępująca)."
+ },
+ {
+  "id": "L04-09",
+  "lekcja": 4,
+  "kryterium": "INF.04.8.3.1",
+  "pytanie": "Administratorzy sprawdzają przed wdrożeniem, czy działa tworzenie kopii zapasowej i odtwarzanie systemu po awarii. Jest to odmiana testów",
+  "odpowiedzi": [
+   "akceptacyjnych operacyjnych.",
+   "jednostkowych.",
+   "akceptacyjnych kontraktowych.",
+   "integracyjnych modułów."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Testy akceptacyjne operacyjne sprawdzają, czy system da się utrzymać w eksploatacji: kopie zapasowe, odtwarzanie, instalacja, monitorowanie. Testy kontraktowe sprawdzają zgodność z umową, a testy jednostkowe i integracyjne modułów dotyczą kodu, a nie eksploatacji."
+ },
+ {
+  "id": "L04-10",
+  "lekcja": 4,
+  "kryterium": "INF.04.8.3.1",
+  "pytanie": "Które zdanie poprawnie opisuje związek poziomów i typów testów?",
+  "odpowiedzi": [
+   "Testy wydajnościowe można wykonywać tylko na poziomie jednostkowym.",
+   "Testy funkcjonalne wykonuje się wyłącznie na poziomie akceptacyjnym.",
+   "Poziom i typ testów to dwie nazwy tego samego pojęcia.",
+   "Na każdym poziomie testów można wykonywać zarówno testy funkcjonalne, jak i niefunkcjonalne."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Poziom mówi, co jest obiektem testów (moduł, integracja, system), a typ – jaką cechę sprawdzamy (funkcje, wydajność, bezpieczeństwo). To dwa niezależne podziały, więc np. wydajność mierzy się zarówno dla pojedynczej metody, jak i dla całego systemu."
+ }
+]

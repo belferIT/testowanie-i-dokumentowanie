@@ -1,0 +1,142 @@
+[
+ {
+  "id": "L05-01",
+  "lekcja": 5,
+  "kryterium": "INF.04.8.3.2",
+  "pytanie": "Które wymaganie jest wymaganiem funkcjonalnym?",
+  "odpowiedzi": [
+   "Aplikacja działa w przeglądarkach Chrome, Firefox i Edge.",
+   "Strona główna ładuje się w czasie poniżej 2 sekund.",
+   "Użytkownik może wygenerować fakturę w formacie PDF.",
+   "Hasła są przechowywane w postaci skrótów."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Wymaganie funkcjonalne mówi, co system robi – tu generuje fakturę PDF. Działanie w wielu przeglądarkach to zgodność, czas ładowania to wydajność, a sposób przechowywania haseł to bezpieczeństwo – wszystkie są wymaganiami niefunkcjonalnymi."
+ },
+ {
+  "id": "L05-02",
+  "lekcja": 5,
+  "kryterium": "INF.04.8.3.2",
+  "pytanie": "Test, w którym sprawdza się, czy serwis obsłuży 1000 jednoczesnych użytkowników bez przekroczenia czasu odpowiedzi 3 s, jest testem",
+  "odpowiedzi": [
+   "funkcjonalnym (systemowym).",
+   "jednostkowym (modułowym).",
+   "potwierdzającym (retestem).",
+   "obciążeniowym."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Liczba użytkowników i czas odpowiedzi to parametry jakości, a nie funkcja – to test niefunkcjonalny, konkretnie obciążeniowy. Test funkcjonalny sprawdzałby, czy funkcja daje dobry wynik, test jednostkowy dotyczy pojedynczej metody, a potwierdzający – poprawionego defektu."
+ },
+ {
+  "id": "L05-03",
+  "lekcja": 5,
+  "kryterium": "INF.04.8.3.3",
+  "pytanie": "Tester wpisuje w formularzu kwotę 200 zł i sprawdza, czy aplikacja naliczyła 10% rabatu zgodnie ze specyfikacją. Przeprowadza test",
+  "odpowiedzi": [
+   "funkcjonalny.",
+   "wydajnościowy.",
+   "użyteczności.",
+   "zgodności."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Sprawdzanie, czy funkcja (naliczanie rabatu) daje wynik zgodny ze specyfikacją, to test funkcjonalny. Test wydajnościowy mierzyłby czas, test użyteczności – wygodę obsługi, a test zgodności – działanie w różnych środowiskach."
+ },
+ {
+  "id": "L05-04",
+  "lekcja": 5,
+  "kryterium": "INF.04.8.3.2",
+  "pytanie": "Które wymaganie niefunkcjonalne jest zapisane poprawnie, czyli w sposób mierzalny?",
+  "odpowiedzi": [
+   "System powinien być szybki.",
+   "Aplikacja ma być przyjazna dla użytkownika.",
+   "95% wyszukiwań kończy się w czasie poniżej 1 sekundy.",
+   "Program powinien działać bez zarzutu."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Tylko wymaganie z konkretną miarą (95%, 1 sekunda) da się sprawdzić testem i jednoznacznie ocenić. Określenia „szybki”, „przyjazny”, „bez zarzutu” są subiektywne – nie wiadomo, kiedy test jest zaliczony."
+ },
+ {
+  "id": "L05-05",
+  "lekcja": 5,
+  "kryterium": "INF.04.8.3.3",
+  "pytanie": "Krótki zestaw testów wykonywany po otrzymaniu nowej wersji programu, sprawdzający, czy aplikacja się uruchamia i czy działają jej najważniejsze funkcje, to",
+  "odpowiedzi": [
+   "test obciążeniowy.",
+   "test dymny (smoke test).",
+   "test akceptacyjny kontraktowy.",
+   "inspekcja kodu."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Test dymny szybko sprawdza, czy wersja nadaje się do dalszych, dokładniejszych testów. Test obciążeniowy bada zachowanie przy dużym ruchu, akceptacyjny kontraktowy – zgodność z umową, a inspekcja to przegląd statyczny, bez uruchamiania programu."
+ },
+ {
+  "id": "L05-06",
+  "lekcja": 5,
+  "kryterium": "INF.04.8.3.2",
+  "pytanie": "Do testów niefunkcjonalnych NIE należą testy",
+  "odpowiedzi": [
+   "bezpieczeństwa danych osobowych.",
+   "użyteczności formularzy.",
+   "zgodności z przeglądarkami.",
+   "poprawności obliczeń płac."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Sprawdzenie, czy moduł płac dobrze liczy wynagrodzenie, dotyczy funkcji systemu, więc jest testem funkcjonalnym. Bezpieczeństwo, użyteczność i zgodność to cechy jakości z normy ISO/IEC 25010, sprawdzane testami niefunkcjonalnymi."
+ },
+ {
+  "id": "L05-07",
+  "lekcja": 5,
+  "kryterium": "INF.04.8.3.3",
+  "pytanie": "Kiedy przypadek testowy uznaje się za zaliczony (pass)?",
+  "odpowiedzi": [
+   "Gdy rzeczywisty wynik jest zgodny z oczekiwanym rezultatem.",
+   "Gdy program nie zgłosił wyjątku.",
+   "Gdy tester wykonał wszystkie kroki w wyznaczonym czasie.",
+   "Gdy kod się skompilował."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "O wyniku testu decyduje porównanie rzeczywistego rezultatu z oczekiwanym. Program może działać bez wyjątku i skompilować się, a mimo to zwracać zły wynik. Czas wykonania kroków przez testera nie ma znaczenia dla oceny."
+ },
+ {
+  "id": "L05-08",
+  "lekcja": 5,
+  "kryterium": "INF.04.8.3.3",
+  "pytanie": "Dla metody `CzyHasloPoprawne` (hasło ma co najmniej 8 znaków i zawiera cyfrę) który przypadek testowy ma oczekiwany wynik `true`?",
+  "odpowiedzi": [
+   "`\"haslo12\"`",
+   "`\"tajnehaslo\"`",
+   "`\"12345\"`",
+   "`\"zima2026\"`"
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Tekst zima2026 ma 8 znaków i zawiera cyfry, więc spełnia oba warunki. haslo12 ma tylko 7 znaków, tajnehaslo nie zawiera cyfry, a 12345 jest za krótkie."
+ },
+ {
+  "id": "L05-09",
+  "lekcja": 5,
+  "kryterium": "INF.04.8.3.2",
+  "pytanie": "Atrybut `[Theory]` z `[InlineData]` w xUnit pozwala",
+  "odpowiedzi": [
+   "zmierzyć pokrycie kodu.",
+   "wykonać ten sam test dla wielu zestawów danych.",
+   "pominąć test podczas uruchamiania.",
+   "uruchomić test tylko w trybie debugowania."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "[Theory] oznacza test sparametryzowany, a każdy [InlineData] dostarcza jeden zestaw argumentów – test wykona się raz dla każdego zestawu. Pokrycie mierzy osobne narzędzie (np. coverlet), a do pomijania testu służy właściwość Skip."
+ },
+ {
+  "id": "L05-10",
+  "lekcja": 5,
+  "kryterium": "INF.04.8.3.2",
+  "pytanie": "Wymaganie „Aplikacja mobilna działa poprawnie na Androidzie 12 i nowszym oraz na iOS 16 i nowszym” należy sprawdzić testami",
+  "odpowiedzi": [
+   "zgodności.",
+   "obciążeniowymi.",
+   "jednostkowymi.",
+   "bezpieczeństwa."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Działanie na różnych systemach i ich wersjach to cecha zgodności (kompatybilności), sprawdzana testami zgodności. Testy obciążeniowe badają duży ruch, jednostkowe – pojedyncze metody, a bezpieczeństwa – ochronę danych."
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "id": "L14-01",
+  "lekcja": 14,
+  "kryterium": "INF.04.8.3.13",
+  "pytanie": "Które testy w pierwszej kolejności warto zautomatyzować?",
+  "odpowiedzi": [
+   "Testy regresyjne wykonywane po każdej zmianie w kodzie.",
+   "Jednorazowy test nowej, eksperymentalnej funkcji.",
+   "Testy użyteczności z udziałem użytkowników.",
+   "Testy eksploracyjne."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Testy regresyjne powtarza się bardzo często, więc ich automatyzacja szybko się zwraca. Test jednorazowy nie opłaca się automatyzować, testy użyteczności wymagają oceny człowieka, a testy eksploracyjne polegają na swobodnym, twórczym poznawaniu aplikacji."
+ },
+ {
+  "id": "L14-02",
+  "lekcja": 14,
+  "kryterium": "INF.04.8.3.13",
+  "pytanie": "Ciągła integracja (CI) to praktyka, w której",
+  "odpowiedzi": [
+   "testy wykonuje się ręcznie raz na kwartał, przed wydaniem.",
+   "programiści integrują kod tylko przed oddaniem projektu.",
+   "każda zmiana w repozytorium uruchamia kompilację i testy.",
+   "klient codziennie zatwierdza nową wersję programu."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "W CI kod jest często łączony z główną gałęzią, a serwer automatycznie buduje projekt i uruchamia testy, dzięki czemu defekty wychodzą od razu. Integracja raz przed oddaniem to odwrotność CI, a ręczne testy kwartalne i codzienne zatwierdzanie przez klienta nie opisują tej praktyki."
+ },
+ {
+  "id": "L14-03",
+  "lekcja": 14,
+  "kryterium": "INF.04.8.3.13",
+  "pytanie": "Które narzędzie służy do konfiguracji potoku ciągłej integracji?",
+  "odpowiedzi": [
+   "Figma",
+   "GitHub Actions",
+   "Doxygen",
+   "Apache JMeter"
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "GitHub Actions (podobnie jak GitLab CI czy Jenkins) uruchamia zdefiniowane kroki – kompilację, testy, wdrożenie – po zdarzeniach w repozytorium. Figma służy do projektowania interfejsów, Doxygen do generowania dokumentacji, a Apache JMeter do testów obciążeniowych."
+ },
+ {
+  "id": "L14-04",
+  "lekcja": 14,
+  "kryterium": "INF.04.8.3.13",
+  "pytanie": "Test automatyczny raz przechodzi, a raz nie, chociaż kod aplikacji się nie zmienił. Taki test nazywamy",
+  "odpowiedzi": [
+   "testem dymnym.",
+   "testem regresyjnym.",
+   "testem akceptacyjnym.",
+   "testem niestabilnym (flaky)."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Test niestabilny daje różne wyniki przy tym samym kodzie, zwykle przez zależność od czasu, kolejności, sieci lub losowych danych – trzeba go naprawić, bo podważa zaufanie do testów. Test dymny, regresyjny i akceptacyjny to nazwy typów testów, a nie opis niestabilności."
+ },
+ {
+  "id": "L14-05",
+  "lekcja": 14,
+  "kryterium": "INF.04.8.3.13",
+  "pytanie": "Jaki jest główny koszt automatyzacji testów, o którym często się zapomina?",
+  "odpowiedzi": [
+   "Utrzymanie skryptów testowych przy każdej zmianie aplikacji.",
+   "Konieczność zakupu nowego komputera dla każdego testu.",
+   "Brak możliwości uruchamiania testów w nocy.",
+   "Zakaz używania testów automatycznych w projektach komercyjnych."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Gdy aplikacja się zmienia (np. interfejs, API), skrypty testowe też trzeba poprawiać – to stały koszt. Testy automatyczne można uruchamiać o dowolnej porze, nie wymagają osobnych komputerów i są powszechnie stosowane w projektach komercyjnych."
+ },
+ {
+  "id": "L14-06",
+  "lekcja": 14,
+  "kryterium": "INF.04.8.3.13",
+  "pytanie": "Czym ciągłe dostarczanie (continuous delivery) różni się od ciągłej integracji?",
+  "odpowiedzi": [
+   "Niczym – to dwie nazwy tej samej praktyki.",
+   "Ciągłe dostarczanie wyklucza testy automatyczne.",
+   "Ciągłe dostarczanie dotyczy tylko dokumentacji.",
+   "Każda przetestowana wersja jest gotowa do wdrożenia."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "CI kończy się na zbudowaniu i przetestowaniu kodu, a CD dokłada automatyczne przygotowanie wersji gotowej do wydania (przy ciągłym wdrażaniu – także samo wdrożenie). CD opiera się na testach automatycznych i dotyczy aplikacji, a nie tylko dokumentacji."
+ },
+ {
+  "id": "L14-07",
+  "lekcja": 14,
+  "kryterium": "INF.04.8.3.13",
+  "pytanie": "W potoku CI test jednostkowy nie przeszedł. Co powinno się stać?",
+  "odpowiedzi": [
+   "Wersja zostanie automatycznie wdrożona na produkcję.",
+   "Przebieg zakończy się błędem, a autor dostanie informację.",
+   "Niezaliczony test zostanie automatycznie usunięty.",
+   "Serwer CI sam poprawi kod i ponowi kompilację."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Niezaliczony test zatrzymuje potok i oznacza zmianę jako błędną, żeby autor mógł szybko ją poprawić. Wdrażanie wersji z niezaliczonymi testami przeczy idei CI, a serwer nie usuwa testów i nie poprawia kodu."
+ },
+ {
+  "id": "L14-08",
+  "lekcja": 14,
+  "kryterium": "INF.04.8.3.13",
+  "pytanie": "Dlaczego testy przez interfejs użytkownika (np. Selenium) stanowią tylko niewielką część testów automatycznych?",
+  "odpowiedzi": [
+   "Bo nie da się ich zautomatyzować.",
+   "Bo nie wykrywają żadnych defektów.",
+   "Bo są wolne i kruche – drobna zmiana wyglądu strony może je zepsuć.",
+   "Bo działają tylko w przeglądarce Internet Explorer."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Testy UI uruchamiają przeglądarkę i szukają elementów na stronie, więc trwają długo i psują się przy zmianie układu. Dlatego zgodnie z piramidą testów większość sprawdzeń robi się testami jednostkowymi i integracyjnymi. Testy UI da się automatyzować, wykrywają defekty i działają w nowoczesnych przeglądarkach."
+ },
+ {
+  "id": "L14-09",
+  "lekcja": 14,
+  "kryterium": "INF.04.8.3.13",
+  "pytanie": "Co robi krok `- run: dotnet test` w pliku konfiguracji GitHub Actions?",
+  "odpowiedzi": [
+   "Publikuje aplikację na serwerze.",
+   "Tworzy nowy projekt testów.",
+   "Generuje dokumentację z komentarzy XML.",
+   "Uruchamia testy projektu na serwerze CI."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "run wykonuje podane polecenie w maszynie wirtualnej GitHub Actions, a dotnet test kompiluje i uruchamia testy. Publikację wykonuje dotnet publish, nowy projekt testów tworzy dotnet new xunit, a dokumentację generuje np. DocFX."
+ },
+ {
+  "id": "L14-10",
+  "lekcja": 14,
+  "kryterium": "INF.04.8.3.13",
+  "pytanie": "Jaki jest główny cel ciągłej integracji?",
+  "odpowiedzi": [
+   "Wykrywanie defektów jak najszybciej po wprowadzeniu zmiany.",
+   "Zastąpienie testerów programem.",
+   "Zmniejszenie liczby commitów w repozytorium.",
+   "Wyeliminowanie potrzeby pisania wymagań."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Im szybciej defekt zostanie wykryty, tym łatwiej i taniej go poprawić – autor pamięta zmianę, a zmian do przejrzenia jest niewiele. CI nie zastępuje testerów (np. testów eksploracyjnych), zachęca do częstych, a nie rzadkich commitów i nie zwalnia z pisania wymagań."
+ }
+]

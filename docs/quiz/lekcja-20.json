@@ -1,0 +1,142 @@
+[
+ {
+  "id": "L20-01",
+  "lekcja": 20,
+  "kryterium": "INF.04.8.3.6",
+  "pytanie": "Które narzędzie służy do zgłaszania i śledzenia defektów?",
+  "odpowiedzi": [
+   "Jira",
+   "JMeter",
+   "Figma",
+   "Doxygen"
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Jira (podobnie jak Bugzilla i GitHub Issues) przechowuje zgłoszenia, ich statusy, przypisane osoby i historię. JMeter służy do testów obciążeniowych, Figma do projektowania interfejsów, a Doxygen do generowania dokumentacji kodu."
+ },
+ {
+  "id": "L20-02",
+  "lekcja": 20,
+  "kryterium": "INF.04.8.3.12",
+  "pytanie": "Który element raportu o defekcie jest najważniejszy, aby programista mógł odtworzyć awarię?",
+  "odpowiedzi": [
+   "Imię, nazwisko i dział testera zgłaszającego.",
+   "Dokładne kroki, dane i środowisko.",
+   "Opinia testera o jakości kodu programisty.",
+   "Liczba godzin spędzonych na testowaniu modułu."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Bez precyzyjnych kroków, danych i informacji o środowisku programista nie odtworzy awarii, a więc nie znajdzie defektu ani nie sprawdzi poprawki. Autor zgłoszenia jest zapisywany automatycznie, opinia o kodzie nie należy do raportu, a czas testów nie pomaga w naprawie."
+ },
+ {
+  "id": "L20-03",
+  "lekcja": 20,
+  "kryterium": "INF.04.8.3.12",
+  "pytanie": "Na stronie głównej sklepu jest literówka w nazwie firmy. Funkcje działają poprawnie, ale za godzinę rusza kampania reklamowa. Jak ocenić wagę i priorytet?",
+  "odpowiedzi": [
+   "Waga wysoka, priorytet niski.",
+   "Waga wysoka, priorytet wysoki.",
+   "Waga niska, priorytet wysoki.",
+   "Waga niska, priorytet niski."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Literówka nie wpływa na działanie systemu, więc waga (skutek techniczny) jest niska. Ze względu na wizerunek i kampanię trzeba ją jednak poprawić natychmiast – priorytet (pilność naprawy) jest wysoki. Ten przykład pokazuje, że waga i priorytet to różne pojęcia."
+ },
+ {
+  "id": "L20-04",
+  "lekcja": 20,
+  "kryterium": "INF.04.8.3.12",
+  "pytanie": "Programista oznaczył defekt jako naprawiony. Tester wykonał retest i awaria nadal występuje. Jaki status powinno otrzymać zgłoszenie?",
+  "odpowiedzi": [
+   "Zamknięty (Closed).",
+   "Odrzucony (Rejected).",
+   "Duplikat (Duplicate).",
+   "Ponownie otwarty."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Nieudany retest oznacza, że defekt nie został usunięty, więc zgłoszenie wraca do naprawy ze statusem „Ponownie otwarty”. Status „Zamknięty” nadaje się po udanym reteście, „Odrzucony” – gdy to nie jest defekt, a „Duplikat” – gdy ten sam problem zgłoszono wcześniej."
+ },
+ {
+  "id": "L20-05",
+  "lekcja": 20,
+  "kryterium": "INF.04.8.3.12",
+  "pytanie": "Który tytuł zgłoszenia defektu jest najlepszy?",
+  "odpowiedzi": [
+   "„Nie działa!!! Pilne!!! Proszę naprawić”",
+   "„Błąd w programie przy fakturach”",
+   "„Faktura PDF: brak polskich znaków”",
+   "„Program jest beznadziejny i wolny”"
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Dobry tytuł mówi, gdzie i co nie działa, dzięki czemu łatwo znaleźć zgłoszenie i ocenić jego wagę. „Błąd przy fakturach” nie mówi, co dokładnie jest nie tak, a pozostałe tytuły zawierają emocje i oceny zamiast faktów."
+ },
+ {
+  "id": "L20-06",
+  "lekcja": 20,
+  "kryterium": "INF.04.8.3.6",
+  "pytanie": "Która cecha wyróżnia GitHub Issues wśród systemów zgłaszania błędów?",
+  "odpowiedzi": [
+   "Zgłoszenia są powiązane z repozytorium i commitami.",
+   "Działa wyłącznie offline, bez dostępu do Internetu.",
+   "Służy tylko do zgłaszania problemów z wydajnością.",
+   "Nie pozwala dodawać załączników ani komentarzy."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "W GitHub Issues można np. zamknąć zgłoszenie commitem z zapisem „Fixes #142” i widać, który kod je poprawił. To usługa internetowa, służy do śledzenia zgłoszeń (a nie do testów wydajności) i obsługuje komentarze oraz załączniki."
+ },
+ {
+  "id": "L20-07",
+  "lekcja": 20,
+  "kryterium": "INF.04.8.3.12",
+  "pytanie": "Tester znalazł na jednym ekranie trzy niezależne defekty. Jak powinien je zgłosić?",
+  "odpowiedzi": [
+   "W jednym zgłoszeniu, żeby nie tworzyć dużo pracy.",
+   "W trzech osobnych zgłoszeniach – po jednym dla każdego defektu.",
+   "Ustnie programiście, bez zapisywania.",
+   "Tylko najpoważniejszy, pozostałe pominąć."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Każdy defekt może mieć inną wagę, priorytet, osobę odpowiedzialną i termin naprawy, więc potrzebuje osobnego zgłoszenia i osobnego cyklu życia. Wspólne zgłoszenie utrudnia śledzenie, zgłoszenie ustne ginie, a pomijanie defektów zostawia je w produkcie."
+ },
+ {
+  "id": "L20-08",
+  "lekcja": 20,
+  "kryterium": "INF.04.8.3.12",
+  "pytanie": "Tester zgłosił jako defekt to, że kalkulator zaokrągla kwoty w górę. Specyfikacja wymaga właśnie zaokrąglania w górę. Jaki status otrzyma zgłoszenie?",
+  "odpowiedzi": [
+   "W naprawie.",
+   "Ponownie otwarty.",
+   "Naprawiony.",
+   "Odrzucony."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Program zachowuje się zgodnie ze specyfikacją, więc nie jest to defekt i zgłoszenie się odrzuca (zwykle z wyjaśnieniem). Status „W naprawie” i „Naprawiony” dotyczą prawdziwych defektów, a „Ponownie otwarty” – nieudanego retestu."
+ },
+ {
+  "id": "L20-09",
+  "lekcja": 20,
+  "kryterium": "INF.04.8.3.12",
+  "pytanie": "Czym różni się waga (severity) od priorytetu (priority) defektu?",
+  "odpowiedzi": [
+   "Waga opisuje wpływ defektu na działanie systemu, a priorytet – jak pilnie trzeba go naprawić.",
+   "Waga to liczba kroków w zgłoszeniu, a priorytet – liczba załączników.",
+   "To synonimy.",
+   "Wagę ustala klient, a priorytet – kompilator."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Waga mówi o skutku technicznym (np. awaria całego modułu – wysoka), a priorytet o kolejności naprawy wynikającej z potrzeb biznesowych. Zwykle wagę ocenia tester, a priorytet kierownik projektu lub właściciel produktu. Nie są to synonimy."
+ },
+ {
+  "id": "L20-10",
+  "lekcja": 20,
+  "kryterium": "INF.04.8.3.12",
+  "pytanie": "Przed utworzeniem nowego zgłoszenia tester powinien",
+  "odpowiedzi": [
+   "poprawić defekt samodzielnie w kodzie produkcyjnym.",
+   "usunąć dane testowe.",
+   "sprawdzić, czy ten sam defekt nie został już zgłoszony.",
+   "zamknąć wszystkie inne zgłoszenia."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Sprawdzenie istniejących zgłoszeń zapobiega duplikatom – zamiast nowego zgłoszenia można dopisać informacje do istniejącego. Poprawianie kodu nie jest zadaniem testera, dane testowe są potrzebne do odtworzenia, a zamykanie innych zgłoszeń nie ma związku z nowym defektem."
+ }
+]

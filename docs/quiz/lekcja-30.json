@@ -1,0 +1,142 @@
+[
+ {
+  "id": "L30-01",
+  "lekcja": 30,
+  "kryterium": "INF.04.11.4.1",
+  "pytanie": "Czym różni się zapewnienie jakości (QA) od kontroli jakości (QC)?",
+  "odpowiedzi": [
+   "QA dotyczy procesu i zapobiegania, QC – produktu i wykrywania.",
+   "QA to testy jednostkowe, a QC to testy akceptacyjne klienta.",
+   "QA wykonuje zawsze klient, a QC wyłącznie programista.",
+   "To synonimy – oba skróty oznaczają testowanie aplikacji."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Zapewnienie jakości ulepsza sposób pracy (standardy, szkolenia, CI), żeby defekty w ogóle nie powstawały. Kontrola jakości sprawdza wytworzony produkt (testy, przeglądy), żeby defekty wykryć. Podział nie dotyczy poziomów testów ani osób, a pojęcia nie są synonimami."
+ },
+ {
+  "id": "L30-02",
+  "lekcja": 30,
+  "kryterium": "INF.04.11.3.6",
+  "pytanie": "Zgodnie z konwencjami nazewnictwa C# nazwy metod i klas zapisuje się w stylu",
+  "odpowiedzi": [
+   "camelCase, np. `obliczBrutto`.",
+   "snake_case, np. `oblicz_brutto`.",
+   "PascalCase, np. `ObliczBrutto`.",
+   "UPPER_CASE, np. `OBLICZ_BRUTTO`."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "W C# klasy, metody i właściwości mają nazwy w PascalCase. camelCase stosuje się dla zmiennych lokalnych i parametrów, snake_case jest typowy dla Pythona, a UPPER_CASE dla stałych w niektórych innych językach."
+ },
+ {
+  "id": "L30-03",
+  "lekcja": 30,
+  "kryterium": "INF.04.11.4.1",
+  "pytanie": "Wspólna lista warunków, które musi spełnić każde zadanie zespołu, zanim zostanie uznane za skończone, to",
+  "odpowiedzi": [
+   "plan wycofania (rollback).",
+   "definicja ukończenia.",
+   "macierz śledzenia (traceability).",
+   "CHANGELOG projektu."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Definicja ukończenia (np. testy przechodzą, kod przejrzany, dokumentacja zaktualizowana) pozwala jednakowo oceniać efekty pracy wszystkich członków zespołu. Plan wycofania dotyczy wdrożenia, macierz śledzenia łączy wymagania z testami, a CHANGELOG opisuje zmiany w wersjach."
+ },
+ {
+  "id": "L30-04",
+  "lekcja": 30,
+  "kryterium": "INF.04.11.3.6",
+  "pytanie": "W którym pliku zapisuje się w repozytorium reguły formatowania i nazewnictwa kodu, sprawdzane automatycznie przez Visual Studio i `dotnet format`?",
+  "odpowiedzi": [
+   "`README.md`",
+   "`.gitignore`",
+   "`appsettings.json`",
+   "`.editorconfig`"
+  ],
+  "poprawna": 3,
+  "wyjasnienie": ".editorconfig zawiera reguły stylu (wcięcia, nazewnictwo), które edytor i narzędzia stosują u każdego członka zespołu. README opisuje projekt, .gitignore wyklucza pliki z repozytorium, a appsettings.json zawiera konfigurację aplikacji."
+ },
+ {
+  "id": "L30-05",
+  "lekcja": 30,
+  "kryterium": "INF.04.11.4.1",
+  "pytanie": "Który komentarz w przeglądzie kodu jest sformułowany najlepiej?",
+  "odpowiedzi": [
+   "„Ten kod jest okropny, kto to w ogóle pisał?”",
+   "„Źle. Popraw to, bo tak nie może zostać.”",
+   "„Linia 42: NullReferenceException bez adresu – może `?.`?”",
+   "„Przepisz wszystko od nowa, inaczej nie przejdzie.”"
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Dobra uwaga dotyczy kodu, a nie osoby, wskazuje konkretne miejsce i problem oraz proponuje rozwiązanie. Pozostałe komentarze są ogólnikowe albo obraźliwe i nie pomagają autorowi poprawić kodu."
+ },
+ {
+  "id": "L30-06",
+  "lekcja": 30,
+  "kryterium": "INF.04.11.4.1",
+  "pytanie": "Które działanie jest przykładem kontroli jakości (QC)?",
+  "odpowiedzi": [
+   "Ustalenie standardu kodowania dla zespołu.",
+   "Przeprowadzenie testów systemowych nowej wersji.",
+   "Zorganizowanie szkolenia z TDD.",
+   "Wybór szablonów dokumentów."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Testy sprawdzają wytworzony produkt i wykrywają w nim defekty – to kontrola jakości. Standard kodowania, szkolenia i szablony ulepszają proces wytwarzania, czyli należą do zapewnienia jakości."
+ },
+ {
+  "id": "L30-07",
+  "lekcja": 30,
+  "kryterium": "INF.04.11.3.6",
+  "pytanie": "Po co zespół ustala wspólne szablony dokumentów (plan testów, raport o defekcie, instrukcja)?",
+  "odpowiedzi": [
+   "Aby dokumenty były kompletne i jednolite.",
+   "Aby nie trzeba było testować aplikacji.",
+   "Aby dokumenty były jak najdłuższe i szczegółowe.",
+   "Aby tylko kierownik projektu mógł je czytać."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Szablon przypomina o obowiązkowych elementach i nadaje wszystkim dokumentom ten sam układ, więc łatwiej je pisać, czytać i sprawdzać. Szablony nie zastępują testów, nie służą wydłużaniu dokumentów ani ograniczaniu dostępu."
+ },
+ {
+  "id": "L30-08",
+  "lekcja": 30,
+  "kryterium": "INF.04.11.4.1",
+  "pytanie": "Regularne spotkanie zespołu, na którym omawia się, co w sposobie pracy poszło dobrze, a co trzeba poprawić, to",
+  "odpowiedzi": [
+   "test dymny.",
+   "inspekcja kodu.",
+   "wdrożenie.",
+   "retrospektywa."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Retrospektywa (np. na końcu sprintu w Scrumie) służy do ulepszania procesu pracy zespołu, więc jest elementem zapewnienia jakości. Test dymny sprawdza podstawowe funkcje wersji, inspekcja to formalny przegląd produktu, a wdrożenie – instalacja wersji na produkcji."
+ },
+ {
+  "id": "L30-09",
+  "lekcja": 30,
+  "kryterium": "INF.04.11.3.6",
+  "pytanie": "Która nazwa interfejsu jest zgodna z konwencjami C#?",
+  "odpowiedzi": [
+   "`kursyWalut`",
+   "`IKursyWalut`",
+   "`Kursy_Walut_Interface`",
+   "`KURSY_WALUT`"
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Nazwy interfejsów w C# zaczynają się od litery I i są zapisane w PascalCase, np. IKursyWalut. camelCase stosuje się dla zmiennych, a podkreślenia i wielkie litery w nazwach typów nie są zgodne z konwencją."
+ },
+ {
+  "id": "L30-10",
+  "lekcja": 30,
+  "kryterium": "INF.04.11.4.1",
+  "pytanie": "Na czym polega zasada „czterech oczu” w pracy zespołu programistów?",
+  "odpowiedzi": [
+   "Każdy programista pracuje na dwóch monitorach.",
+   "Kod pisze się w parach przez cały dzień pracy.",
+   "Każdą zmianę sprawdza ktoś poza autorem.",
+   "Każdy test uruchamia się czterokrotnie."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Zasada czterech oczu oznacza, że zmianę oglądają co najmniej dwie osoby – autor i recenzent (np. w pull requeście). To skuteczny sposób kontroli efektów pracy. Nie dotyczy liczby monitorów ani powtarzania testów, a programowanie w parach to inna praktyka."
+ }
+]

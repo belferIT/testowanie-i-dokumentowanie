@@ -1,0 +1,142 @@
+[
+ {
+  "id": "L29-01",
+  "lekcja": 29,
+  "kryterium": "INF.04.3.5.4",
+  "pytanie": "Aplikacja ma wersję 2.3.1. Wydano poprawkę błędu bez nowych funkcji. Jaki numer powinna mieć nowa wersja zgodnie z wersjonowaniem semantycznym?",
+  "odpowiedzi": [
+   "2.3.2",
+   "2.4.0",
+   "3.0.0",
+   "2.3.1.1"
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Poprawka błędu zwiększa część PATCH: 2.3.1 → 2.3.2. Nowa funkcja zgodna wstecz zwiększyłaby MINOR (2.4.0), a zmiana niezgodna wstecz – MAJOR (3.0.0). SemVer ma trzy części, więc czterocyfrowy zapis nie jest zgodny z tym schematem."
+ },
+ {
+  "id": "L29-02",
+  "lekcja": 29,
+  "kryterium": "INF.04.3.5.4",
+  "pytanie": "Aplikacja ma wersję 1.8.4. Dodano nową funkcję eksportu do PDF, a wszystkie dotychczasowe funkcje działają bez zmian. Jaki będzie numer nowej wersji?",
+  "odpowiedzi": [
+   "1.8.5",
+   "2.0.0",
+   "1.9.0",
+   "1.9.4"
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Nowa funkcja zgodna wstecz zwiększa MINOR i zeruje PATCH: 1.8.4 → 1.9.0. 1.8.5 oznaczałoby samą poprawkę, 2.0.0 – zmianę niezgodną wstecz, a w 1.9.4 nie wyzerowano części PATCH."
+ },
+ {
+  "id": "L29-03",
+  "lekcja": 29,
+  "kryterium": "INF.04.3.5.4",
+  "pytanie": "Do czego służy plik CHANGELOG.md w repozytorium?",
+  "odpowiedzi": [
+   "Do przechowywania haseł do serwera produkcyjnego.",
+   "Do konfiguracji kompilatora i ostrzeżeń.",
+   "Do zapisu wyników testów jednostkowych z CI.",
+   "Do opisu zmian w kolejnych wersjach programu."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "CHANGELOG to lista zmian według wersji, np. w sekcjach Added, Changed, Fixed – pozwala szybko sprawdzić, co się zmieniło. Haseł nie trzyma się w repozytorium, konfiguracja kompilatora jest w pliku projektu, a wyniki testów generuje framework lub CI."
+ },
+ {
+  "id": "L29-04",
+  "lekcja": 29,
+  "kryterium": "INF.04.3.5.4",
+  "pytanie": "Którym poleceniem Git oznaczysz bieżący commit jako wersję v2.0.0?",
+  "odpowiedzi": [
+   "`git branch v2.0.0`",
+   "`git tag v2.0.0`",
+   "`git commit v2.0.0`",
+   "`git merge v2.0.0`"
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Znacznik (tag) przypina nazwę – zwykle numer wersji – do konkretnego commitu. git branch tworzy gałąź, git commit zapisuje zmiany (wymaga opisu w -m, a nie nazwy wersji), a git merge scala gałęzie."
+ },
+ {
+  "id": "L29-05",
+  "lekcja": 29,
+  "kryterium": "INF.04.3.5.4",
+  "pytanie": "Która sekcja jest typowa dla pliku README.md projektu?",
+  "odpowiedzi": [
+   "Instalacja, uruchomienie i uruchamianie testów.",
+   "Pełna treść wszystkich klas projektu.",
+   "Hasła do bazy danych produkcyjnej.",
+   "Dziennik obecności członków zespołu."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "README ma pozwolić nowej osobie szybko zrozumieć projekt i go uruchomić – stąd opis, wymagania, instalacja, uruchomienie i testy. Kod klas jest w plikach źródłowych, haseł nie umieszcza się w repozytorium, a obecność zespołu nie dotyczy projektu."
+ },
+ {
+  "id": "L29-06",
+  "lekcja": 29,
+  "kryterium": "INF.04.3.5.4",
+  "pytanie": "Co trzeba wpisać do pliku `.gitignore` w projekcie C#?",
+  "odpowiedzi": [
+   "Wszystkie pliki źródłowe z rozszerzeniem `.cs`.",
+   "Plik `README.md` z opisem projektu.",
+   "Foldery wyników kompilacji: `bin/`, `obj/`.",
+   "Plik projektu `.csproj` z listą pakietów."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": ".gitignore wyklucza pliki, które powstają automatycznie lub nie powinny trafić do repozytorium, np. wyniki kompilacji. Pliki źródłowe, README i plik projektu są niezbędne do zbudowania i zrozumienia projektu, więc muszą być w repozytorium."
+ },
+ {
+  "id": "L29-07",
+  "lekcja": 29,
+  "kryterium": "INF.04.3.5.4",
+  "pytanie": "Do czego służy pull request w GitHubie?",
+  "odpowiedzi": [
+   "Do pobrania repozytorium na nowy komputer.",
+   "Do trwałego usunięcia historii commitów.",
+   "Do zgłoszenia problemu z wydajnością serwera.",
+   "Do zaproponowania włączenia zmian z gałęzi."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Pull request to miejsce, w którym inni przeglądają zmiany, komentują je, a CI uruchamia testy – dopiero potem gałąź jest scalana. Repozytorium pobiera się poleceniem git clone, a pull request nie usuwa historii ani nie mierzy wydajności."
+ },
+ {
+  "id": "L29-08",
+  "lekcja": 29,
+  "kryterium": "INF.04.3.5.4",
+  "pytanie": "Defekt pojawił się w którejś z ostatnich 200 wersji. Które polecenie Git pomaga znaleźć commit, który go wprowadził, metodą połowienia historii?",
+  "odpowiedzi": [
+   "`git bisect`",
+   "`git clone`",
+   "`git init`",
+   "`git stash`"
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "git bisect wybiera commit w połowie badanego zakresu, a Ty oznaczasz go jako dobry lub zły. Zakres maleje o połowę przy każdym kroku, więc 200 wersji sprawdzisz w około 8 krokach. git clone pobiera repozytorium, git init tworzy nowe, a git stash odkłada niezapisane zmiany."
+ },
+ {
+  "id": "L29-09",
+  "lekcja": 29,
+  "kryterium": "INF.04.3.5.4",
+  "pytanie": "Który opis commita jest najlepszy?",
+  "odpowiedzi": [
+   "„zmiany w kodzie, różne poprawki”",
+   "„Walidacja kodu pocztowego (#58)”",
+   "„asdf – commit testowy, do usunięcia”",
+   "„poprawki poprawek z wczoraj”"
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Dobry opis commita mówi, co zmieniono, i łączy zmianę ze zgłoszeniem, co ułatwia przeglądanie historii i szukanie przyczyn defektów. Pozostałe opisy nic nie mówią o zawartości zmiany."
+ },
+ {
+  "id": "L29-10",
+  "lekcja": 29,
+  "kryterium": "INF.04.3.5.4",
+  "pytanie": "Biblioteka ma wersję 3.2.5. Usunięto z niej metodę, z której korzystały inne programy, więc stary kod przestanie się kompilować. Jaki numer powinna mieć nowa wersja?",
+  "odpowiedzi": [
+   "3.2.6",
+   "3.3.0",
+   "4.0.0",
+   "3.2.5-beta"
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Zmiana łamiąca zgodność wstecz wymaga zwiększenia MAJOR i wyzerowania pozostałych części: 3.2.5 → 4.0.0. Zwiększenie PATCH lub MINOR sugerowałoby, że stary kod nadal zadziała. Oznaczenie -beta dotyczy wersji przedpremierowych i oznacza wersję wcześniejszą niż 3.2.5."
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "id": "L21-01",
+  "lekcja": 21,
+  "kryterium": "INF.04.8.3.15",
+  "pytanie": "Jaki jest główny cel testów akceptacyjnych?",
+  "odpowiedzi": [
+   "Znalezienie jak największej liczby defektów w pojedynczych metodach.",
+   "Sprawdzenie, czy system spełnia potrzeby klienta i może zostać odebrany.",
+   "Zmierzenie pokrycia kodu.",
+   "Sprawdzenie poprawności kompilacji."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Testy akceptacyjne to walidacja: klient sprawdza, czy system nadaje się do użycia, i na tej podstawie decyduje o odbiorze. Defekty w metodach powinny wykryć wcześniej testy jednostkowe, pokrycie dotyczy testów automatycznych, a kompilację sprawdza kompilator."
+ },
+ {
+  "id": "L21-02",
+  "lekcja": 21,
+  "kryterium": "INF.04.8.3.15",
+  "pytanie": "Zapis „Jako klient sklepu chcę zapisać koszyk na później, aby dokończyć zakupy na telefonie” to",
+  "odpowiedzi": [
+   "przypadek testowy (test case).",
+   "raport o defekcie (bug report).",
+   "historyjka użytkownika.",
+   "plan testów (test plan)."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Historyjka użytkownika ma budowę „Jako [kto] chcę [co] aby [po co]” i opisuje wymaganie z perspektywy użytkownika. Przypadek testowy zawiera kroki i oczekiwany wynik, raport o defekcie opisuje awarię, a plan testów – organizację testowania."
+ },
+ {
+  "id": "L21-03",
+  "lekcja": 21,
+  "kryterium": "INF.04.8.3.15",
+  "pytanie": "W scenariuszu BDD słowo kluczowe `Then` (Wtedy) opisuje",
+  "odpowiedzi": [
+   "oczekiwany rezultat.",
+   "stan początkowy.",
+   "akcję użytkownika.",
+   "nazwę testera."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Given opisuje stan początkowy, When – akcję użytkownika, a Then – oczekiwany rezultat, czyli to, co należy sprawdzić. Nazwa testera nie jest częścią scenariusza Gherkin."
+ },
+ {
+  "id": "L21-04",
+  "lekcja": 21,
+  "kryterium": "INF.04.8.3.15",
+  "pytanie": "Na jakiej podstawie projektuje się testy akceptacyjne?",
+  "odpowiedzi": [
+   "Na podstawie kodu źródłowego aplikacji.",
+   "Na podstawie wyników testów jednostkowych.",
+   "Na podstawie liczby linii kodu w projekcie.",
+   "Na podstawie kryteriów akceptacji klienta."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Testy akceptacyjne sprawdzają zgodność z oczekiwaniami klienta, więc ich podstawą są wymagania biznesowe, historyjki i kryteria akceptacji. Kod źródłowy i testy jednostkowe są podstawą niższych poziomów testów, a liczba linii nie mówi nic o potrzebach klienta."
+ },
+ {
+  "id": "L21-05",
+  "lekcja": 21,
+  "kryterium": "INF.04.8.3.15",
+  "pytanie": "Biuro rachunkowe sprawdza przed odbiorem, czy program kadrowy nalicza składki zgodnie z aktualnymi przepisami. Jest to test akceptacyjny",
+  "odpowiedzi": [
+   "operacyjny.",
+   "alfa.",
+   "regulacyjny.",
+   "obciążeniowy."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Testy akceptacyjne regulacyjne sprawdzają zgodność z prawem i normami. Testy operacyjne dotyczą eksploatacji (kopie, odtwarzanie), alfa – odbioru u producenta, a test obciążeniowy nie jest odmianą testów akceptacyjnych, tylko testem niefunkcjonalnym."
+ },
+ {
+  "id": "L21-06",
+  "lekcja": 21,
+  "kryterium": "INF.04.8.3.15",
+  "pytanie": "Które kryterium akceptacji jest zapisane najlepiej?",
+  "odpowiedzi": [
+   "Eksport ma działać dobrze i bez problemów.",
+   "Plik CSV ma kolumny „nazwisko;imię;ocena”.",
+   "Eksport powinien się podobać wszystkim nauczycielom.",
+   "Funkcja eksportu powinna być nowoczesna i szybka."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Dobre kryterium akceptacji jest konkretne i sprawdzalne – można jednoznacznie stwierdzić, czy zostało spełnione. „Działa dobrze”, „podoba się” i „nowoczesna” to oceny subiektywne, których nie da się obiektywnie przetestować."
+ },
+ {
+  "id": "L21-07",
+  "lekcja": 21,
+  "kryterium": "INF.04.8.3.15",
+  "pytanie": "Które narzędzie pozwala uruchamiać scenariusze Given–When–Then jako testy automatyczne w C#?",
+  "odpowiedzi": [
+   "Reqnroll",
+   "Bugzilla",
+   "Doxygen",
+   "JMeter"
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Reqnroll łączy kroki scenariuszy Gherkin z metodami w C# i uruchamia je jako testy. Bugzilla służy do zgłaszania defektów, Doxygen do generowania dokumentacji, a JMeter do testów obciążeniowych."
+ },
+ {
+  "id": "L21-08",
+  "lekcja": 21,
+  "kryterium": "INF.04.8.3.15",
+  "pytanie": "Czym zwykle kończy się udany proces testów akceptacyjnych?",
+  "odpowiedzi": [
+   "Usunięciem środowiska testowego bez dokumentacji.",
+   "Rozpoczęciem pisania wymagań.",
+   "Napisaniem testów jednostkowych.",
+   "Podpisaniem przez klienta protokołu odbioru."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Protokół odbioru formalnie potwierdza, że klient przyjmuje system (czasem z listą uwag do poprawienia). Wymagania i testy jednostkowe powstają dużo wcześniej, a zakończenie testów nie polega na usunięciu środowiska bez śladu."
+ },
+ {
+  "id": "L21-09",
+  "lekcja": 21,
+  "kryterium": "INF.04.8.3.15",
+  "pytanie": "Aplikacja przeszła wszystkie testy systemowe zgodnie ze specyfikacją, ale podczas UAT użytkownicy stwierdzili, że proces zamawiania jest dla nich za długi i nie pasuje do ich pracy. Co z tego wynika?",
+  "odpowiedzi": [
+   "Testy systemowe były zbędne.",
+   "Weryfikacja się udała, ale walidacja wykazała, że produkt nie spełnia rzeczywistych potrzeb.",
+   "Użytkownicy źle wykonali testy.",
+   "Aplikację należy wdrożyć bez zmian, bo jest zgodna ze specyfikacją."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Zgodność ze specyfikacją potwierdza weryfikacja (testy systemowe), a zgodność z rzeczywistymi potrzebami – walidacja (testy akceptacyjne). Tu specyfikacja nie oddała potrzeb użytkowników, więc trzeba ją poprawić. Testy systemowe nie były zbędne, a wdrożenie systemu, którego użytkownicy nie chcą, nie ma sensu."
+ },
+ {
+  "id": "L21-10",
+  "lekcja": 21,
+  "kryterium": "INF.04.8.3.15",
+  "pytanie": "Kto przede wszystkim ustala z zespołem kryteria akceptacji historyjki użytkownika?",
+  "odpowiedzi": [
+   "Kompilator.",
+   "Wyłącznie tester, bez udziału innych osób.",
+   "Klient lub właściciel produktu.",
+   "Administrator sieci."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Kryteria akceptacji opisują, kiedy klient uzna funkcję za gotową, więc ustala je klient lub reprezentujący go właściciel produktu, razem z zespołem. Tester pomaga je doprecyzować, ale nie decyduje sam. Kompilator i administrator sieci nie mają tu roli."
+ }
+]

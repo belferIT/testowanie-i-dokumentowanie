@@ -1,0 +1,151 @@
+site_name: Testowanie i dokumentowanie aplikacji
+site_description: Materiały teoretyczne do przedmiotu „Testowanie i dokumentowanie aplikacji” – technik programista 351406, kwalifikacja INF.04.
+site_author: Marcin Wojciechowski
+site_url: https://belferit.github.io/testowanie-i-dokumentowanie/
+repo_url: https://github.com/belferit/testowanie-i-dokumentowanie
+repo_name: belferit/testowanie-i-dokumentowanie
+edit_uri: edit/main/docs/
+copyright: Materiały edukacyjne do przedmiotu zawodowego w technikum. Treści i pytania autorskie.
+
+# Adresy w postaci lekcje/lekcja-01.html – ścieżki względne do plików quizu
+# (np. ../quiz/lekcja-01.json) są wtedy proste i działają także lokalnie.
+use_directory_urls: false
+
+theme:
+  name: material
+  language: pl
+  icon:
+    repo: fontawesome/brands/github
+    edit: material/pencil
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Włącz tryb ciemny
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: light blue
+      toggle:
+        icon: material/weather-sunny
+        name: Włącz tryb jasny
+  features:
+    - navigation.sections
+    - navigation.footer
+    - navigation.indexes
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+    - content.action.edit
+
+plugins:
+  # Interfejs wyszukiwarki jest po polsku (theme.language: pl). Silnik lunr nie ma
+  # polskiego stemmera, więc lang: pl nie jest obsługiwane – zostaje domyślny tokenizer,
+  # który poprawnie dzieli tekst z polskimi znakami.
+  - search:
+      separator: '[\s\-,:!=\[\]()"/„”–]+|\.(?!\d)'
+
+extra_css:
+  - css/extra.css
+
+extra_javascript:
+  - js/quiz.js
+
+markdown_extensions:
+  - toc:
+      permalink: "#"
+      permalink_title: Odnośnik do tej sekcji
+  - tables
+  - attr_list
+  - md_in_html
+  - def_list
+  - footnotes
+  - abbr
+  - admonition
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.mark
+  - pymdownx.keys
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+validation:
+  omitted_files: warn
+  absolute_links: warn
+  unrecognized_links: warn
+  anchors: warn
+
+nav:
+  - Strona główna: index.md
+  - Mapa kursu: mapa-kursu.md
+  - Zgodność z podstawą: zgodnosc-z-podstawa.md
+  - "Dział I – Podstawy i techniki testowania":
+      - "1. Jakość oprogramowania; błąd, defekt, awaria": lekcje/lekcja-01.md
+      - "2. Testowanie w cyklu życia, model V": lekcje/lekcja-02.md
+      - "3. Metodyki testowania": lekcje/lekcja-03.md
+      - "4. Poziomy testów": lekcje/lekcja-04.md
+      - "5. Testy funkcjonalne i niefunkcjonalne": lekcje/lekcja-05.md
+      - "6. Klasy równoważności, wartości brzegowe": lekcje/lekcja-06.md
+      - "7. Plan testów i scenariusze testowe": lekcje/lekcja-07.md
+      - "8. Środowiska i narzędzia testowe": lekcje/lekcja-08.md
+      - "9. Debugowanie": lekcje/lekcja-09.md
+      - "10. Typowe błędy w kodzie": lekcje/lekcja-10.md
+      - "11. Testy jednostkowe i asercje (xUnit)": lekcje/lekcja-11.md
+      - "12. TDD i pokrycie kodu": lekcje/lekcja-12.md
+      - "13. Testy integracyjne, atrapy": lekcje/lekcja-13.md
+      - "14. Automatyzacja testów i CI": lekcje/lekcja-14.md
+      - "15. Sprawdzian 1": lekcje/lekcja-15.md
+  - "Dział II – Testy niefunkcjonalne i jakość":
+      - "16. Testy interfejsu i prototypu": lekcje/lekcja-16.md
+      - "17. Testy użyteczności": lekcje/lekcja-17.md
+      - "18. Testy wydajnościowe i obciążeniowe": lekcje/lekcja-18.md
+      - "19. Testy zgodności i bezpieczeństwa": lekcje/lekcja-19.md
+      - "20. Zgłaszanie i raportowanie błędów": lekcje/lekcja-20.md
+      - "21. Testy akceptacyjne": lekcje/lekcja-21.md
+      - "22. Optymalizacja i refaktoryzacja": lekcje/lekcja-22.md
+      - "23. Sprawdzian 2": lekcje/lekcja-23.md
+  - "Dział III – Dokumentowanie aplikacji":
+      - "24. Komentarze w kodzie": lekcje/lekcja-24.md
+      - "25. Dokumentacja kodu i jej generowanie": lekcje/lekcja-25.md
+      - "26. Dokumentacja z wykonanych testów": lekcje/lekcja-26.md
+      - "27. Pomoc programu i instrukcja użytkownika": lekcje/lekcja-27.md
+      - "28. Dokumentacja wdrożenia": lekcje/lekcja-28.md
+      - "29. Git w testowaniu i dokumentowaniu": lekcje/lekcja-29.md
+      - "30. Praca zespołowa i kontrola jakości": lekcje/lekcja-30.md
+      - "31. Sprawdzian 3": lekcje/lekcja-31.md
+      - "32. Powtórka – test próbny": lekcje/lekcja-32.md
+  - Materiały:
+      - Słownik pojęć: slownik.md
+      - Bank pytań: bank-pytan.md
+      - Egzamin próbny INF.04: egzamin-probny.md
+      - Szablony do pobrania:
+          - szablony/index.md
+          - Przypadek testowy: szablony/przypadek-testowy.md
+          - Scenariusz testowy: szablony/scenariusz-testowy.md
+          - Raport z błędu: szablony/raport-z-bledu.md
+          - Plan testów: szablony/plan-testow.md
+          - README: szablony/szablon-readme.md
+          - Instrukcja użytkownika: szablony/instrukcja-uzytkownika.md
+          - Dokumentacja wdrożenia: szablony/dokumentacja-wdrozenia.md

@@ -1,0 +1,142 @@
+[
+ {
+  "id": "L16-01",
+  "lekcja": 16,
+  "kryterium": "INF.04.8.3.8",
+  "pytanie": "Szkic układu ekranu złożony z prostokątów i etykiet, bez kolorów i grafiki, to",
+  "odpowiedzi": [
+   "prototyp wysokiej wierności.",
+   "szkic ekranu (wireframe).",
+   "diagram klas UML.",
+   "raport z testów użyteczności."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Wireframe pokazuje tylko rozmieszczenie elementów i służy do szybkiego sprawdzenia układu. Prototyp wysokiej wierności wygląda prawie jak gotowa aplikacja. Diagram klas opisuje strukturę kodu, a raport z testów podsumowuje wyniki testowania."
+ },
+ {
+  "id": "L16-02",
+  "lekcja": 16,
+  "kryterium": "INF.04.8.3.8",
+  "pytanie": "Jaka jest główna korzyść z testowania prototypu interfejsu z użytkownikami?",
+  "odpowiedzi": [
+   "Wykrycie problemów, zanim powstanie kod.",
+   "Pomiar wydajności serwera bazy danych.",
+   "Sprawdzenie pokrycia kodu testami jednostkowymi.",
+   "Wykrycie wycieków pamięci w aplikacji."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Prototyp można zmienić w kilka minut, a gotowy kod – w dni. Dlatego testy prototypu to najtańszy sposób na znalezienie niezrozumiałych ekranów i brakujących funkcji. Prototyp nie ma serwera ani kodu, więc nie da się na nim mierzyć wydajności, pokrycia czy wycieków pamięci."
+ },
+ {
+  "id": "L16-03",
+  "lekcja": 16,
+  "kryterium": "INF.04.8.3.8",
+  "pytanie": "Które narzędzie służy do tworzenia klikalnych prototypów interfejsu?",
+  "odpowiedzi": [
+   "JMeter",
+   "xUnit",
+   "Figma",
+   "Git"
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "W Figmie (podobnie jak w Adobe XD czy Penpot) projektuje się ekrany i łączy je w klikalny prototyp. JMeter testuje obciążenie, xUnit to framework testów jednostkowych, a Git – system kontroli wersji."
+ },
+ {
+  "id": "L16-04",
+  "lekcja": 16,
+  "kryterium": "INF.04.8.3.7",
+  "pytanie": "Tester wysyła żądanie `GET /api/produkty/99999` o produkt, który nie istnieje. Jakiego kodu statusu HTTP powinien oczekiwać?",
+  "odpowiedzi": [
+   "200 OK",
+   "500 Internal Server Error",
+   "201 Created",
+   "404 Not Found"
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "404 oznacza, że żądany zasób nie istnieje – to poprawna reakcja API. 200 oznaczałby sukces (zwrócenie produktu), 201 – utworzenie nowego zasobu, a 500 to błąd serwera, który zawsze świadczy o defekcie."
+ },
+ {
+  "id": "L16-05",
+  "lekcja": 16,
+  "kryterium": "INF.04.8.3.7",
+  "pytanie": "Który element NIE jest typowym obszarem testów graficznego interfejsu użytkownika?",
+  "odpowiedzi": [
+   "Komunikaty walidacji przy polach formularza.",
+   "Kolejność przechodzenia między polami klawiszem Tab.",
+   "Wydajność zapytań SQL na serwerze przy 10 000 rekordów.",
+   "Wygląd ekranu na różnych rozdzielczościach."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Wydajność zapytań na serwerze to test wydajnościowy warstwy danych, a nie interfejsu. Komunikaty walidacji, nawigacja klawiaturą i responsywny układ to klasyczne elementy listy kontrolnej testów GUI."
+ },
+ {
+  "id": "L16-06",
+  "lekcja": 16,
+  "kryterium": "INF.04.8.3.7",
+  "pytanie": "Do ręcznego wysyłania żądań i sprawdzania odpowiedzi interfejsu API służy",
+  "odpowiedzi": [
+   "Postman.",
+   "Figma.",
+   "Doxygen.",
+   "Visual Studio Installer."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Postman (podobnie jak Insomnia) pozwala zbudować żądanie HTTP, wysłać je i obejrzeć kod statusu oraz treść odpowiedzi, a także zapisać testy w kolekcji. Figma służy do projektowania interfejsu, Doxygen do dokumentacji, a instalator Visual Studio – do instalowania środowiska."
+ },
+ {
+  "id": "L16-07",
+  "lekcja": 16,
+  "kryterium": "INF.04.8.3.7",
+  "pytanie": "Po wpisaniu litery w polu „wiek” aplikacja pokazuje użytkownikowi komunikat: `System.FormatException: Input string was not in a correct format`. Jak ocenić to zachowanie?",
+  "odpowiedzi": [
+   "Poprawne – komunikat dokładnie opisuje problem.",
+   "Poprawne, o ile aplikacja jest napisana w C#.",
+   "To defekt tylko wtedy, gdy zgłosi go klient.",
+   "Defekt – komunikat jest niezrozumiały i techniczny."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Treść wyjątku jest niezrozumiała dla zwykłego użytkownika, napisana po angielsku i ujawnia szczegóły budowy aplikacji. Komunikat powinien w prostych słowach powiedzieć, co poprawić. Technologia nie ma tu znaczenia, a defekt istnieje niezależnie od tego, czy ktoś go zgłosi."
+ },
+ {
+  "id": "L16-08",
+  "lekcja": 16,
+  "kryterium": "INF.04.8.3.7",
+  "pytanie": "Biblioteka Playwright w teście automatycznym",
+  "odpowiedzi": [
+   "mierzy pokrycie kodu testami jednostkowymi.",
+   "steruje przeglądarką: wypełnia pola i klika.",
+   "generuje dokumentację API z komentarzy XML.",
+   "zastępuje bazę danych w testach jednostkowych."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Playwright automatyzuje przeglądarkę (Chromium, Firefox, WebKit), więc nadaje się do automatycznych testów GUI aplikacji internetowych. Pokrycie mierzy coverlet, dokumentację API generują inne narzędzia, a bazę w testach jednostkowych zastępuje się atrapą."
+ },
+ {
+  "id": "L16-09",
+  "lekcja": 16,
+  "kryterium": "INF.04.8.3.8",
+  "pytanie": "Podczas testu prototypu użytkownik dostaje zadanie „Zarezerwuj stolik na sobotę na 19:00”, a obserwator notuje, gdzie się waha. Jaki jest główny cel takiej sesji?",
+  "odpowiedzi": [
+   "Sprawdzenie szybkości działania serwera rezerwacji.",
+   "Nauczenie użytkownika obsługi nowego programu.",
+   "Znalezienie miejsc, które mylą użytkownika.",
+   "Zmierzenie, ile linii kodu ma aplikacja."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Test prototypu z zadaniem pokazuje, czy interfejs jest zrozumiały bez pomocy – miejsca wahania wskazują elementy do poprawy. Prototyp nie ma serwera ani kodu, a sesja nie jest szkoleniem: obserwator nie podpowiada, tylko notuje."
+ },
+ {
+  "id": "L16-10",
+  "lekcja": 16,
+  "kryterium": "INF.04.8.3.7",
+  "pytanie": "Formularz wysyła dane do API bez wymaganego pola „email”. Która odpowiedź serwera jest poprawna?",
+  "odpowiedzi": [
+   "400 Bad Request z informacją o brakującym polu.",
+   "200 OK i zapisanie rekordu bez adresu e-mail.",
+   "500 Internal Server Error.",
+   "301 Moved Permanently."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "400 informuje klienta, że wysłał niepoprawne dane, a treść odpowiedzi wskazuje, co poprawić. Zapisanie rekordu bez wymaganego pola to defekt walidacji, kod 500 oznacza nieobsłużony błąd serwera (też defekt), a 301 dotyczy przekierowań."
+ }
+]

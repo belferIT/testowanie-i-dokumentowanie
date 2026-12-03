@@ -1,0 +1,142 @@
+[
+ {
+  "id": "L25-01",
+  "lekcja": 25,
+  "kryterium": "INF.04.8.2.2",
+  "pytanie": "Który znacznik komentarza XML w C# opisuje wartość zwracaną przez metodę?",
+  "odpowiedzi": [
+   "`<summary>`",
+   "`<param>`",
+   "`<returns>`",
+   "`<remarks>`"
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "<returns> opisuje, co metoda zwraca. <summary> to krótki opis całej metody, <param> opisuje pojedynczy parametr, a <remarks> zawiera dodatkowe uwagi."
+ },
+ {
+  "id": "L25-02",
+  "lekcja": 25,
+  "kryterium": "INF.04.8.2.2",
+  "pytanie": "Którego znacznika użyjesz w komentarzu XML, aby opisać wyjątek zgłaszany przez metodę?",
+  "odpowiedzi": [
+   "`<exception cref=\"...\">`",
+   "`<throws type=\"...\">`",
+   "`@exception ...`",
+   "`<error cref=\"...\">`"
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "W C# wyjątek opisuje znacznik <exception> z atrybutem cref wskazującym typ wyjątku. @throws i @exception to znaczniki Javadoc w Javie, a znaczniki <throws> i <error> nie istnieją w dokumentacji XML C#."
+ },
+ {
+  "id": "L25-03",
+  "lekcja": 25,
+  "kryterium": "INF.04.8.2.2",
+  "pytanie": "Którego narzędzia używa się do generowania dokumentacji HTML z komentarzy w kodzie Javy?",
+  "odpowiedzi": [
+   "JMeter",
+   "Javadoc",
+   "JUnit",
+   "Jira"
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Javadoc odczytuje komentarze /** */ ze znacznikami @param, @return i @throws i tworzy z nich strony HTML. JMeter służy do testów obciążeniowych, JUnit do testów jednostkowych, a Jira do zgłaszania defektów i zarządzania zadaniami."
+ },
+ {
+  "id": "L25-04",
+  "lekcja": 25,
+  "kryterium": "INF.04.8.2.2",
+  "pytanie": "Jak w projekcie C# włączyć generowanie pliku XML z dokumentacją podczas kompilacji?",
+  "odpowiedzi": [
+   "Dodać do projektu plik `README.md`.",
+   "Uruchomić polecenie `dotnet test`.",
+   "Zainstalować pakiet JUnit z NuGet.",
+   "Ustawić `GenerateDocumentationFile` w `.csproj`."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Właściwość GenerateDocumentationFile każe kompilatorowi zapisać komentarze /// do pliku XML obok biblioteki – korzystają z niego IntelliSense i generatory dokumentacji. README nie wpływa na kompilację, dotnet test uruchamia testy, a JUnit jest dla Javy."
+ },
+ {
+  "id": "L25-05",
+  "lekcja": 25,
+  "kryterium": "INF.04.8.2.2",
+  "pytanie": "Które narzędzie generuje dokumentację z kodu w wielu językach, m.in. C++, C#, Javie i Pythonie?",
+  "odpowiedzi": [
+   "Doxygen",
+   "Postman",
+   "coverlet",
+   "Figma"
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Doxygen obsługuje wiele języków i tworzy dokumentację w HTML, LaTeX/PDF i innych formatach. Postman służy do testowania API, coverlet do pomiaru pokrycia kodu w .NET, a Figma do projektowania interfejsów."
+ },
+ {
+  "id": "L25-06",
+  "lekcja": 25,
+  "kryterium": "INF.04.8.2.2",
+  "pytanie": "Co powinien zawierać znacznik `<summary>` metody?",
+  "odpowiedzi": [
+   "Pełny kod źródłowy metody.",
+   "Krótki opis, co metoda robi.",
+   "Listę wszystkich zmiennych lokalnych.",
+   "Imię i nazwisko autora oraz datę."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "<summary> to zwięzły opis zadania metody, widoczny w IntelliSense. Kodu nie powtarza się w dokumentacji, zmienne lokalne to szczegół implementacji, a autora i datę zmian zapisuje system kontroli wersji."
+ },
+ {
+  "id": "L25-07",
+  "lekcja": 25,
+  "kryterium": "INF.04.8.2.2",
+  "pytanie": "Która para „język – sposób dokumentowania kodu” jest poprawna?",
+  "odpowiedzi": [
+   "Python – znaczniki `<summary>`",
+   "C# – znaczniki `@param` w Javadoc",
+   "Java – docstring",
+   "Python – docstring"
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "W Pythonie kod dokumentuje się docstringami. W C# używa się komentarzy XML (<summary>, <param>), a w Javie – komentarzy Javadoc (@param, @return). Docstring to pojęcie z Pythona."
+ },
+ {
+  "id": "L25-08",
+  "lekcja": 25,
+  "kryterium": "INF.04.8.2.2",
+  "pytanie": "Gdzie programista korzystający z biblioteki zobaczy opisy z komentarzy `///` podczas pisania kodu w Visual Studio?",
+  "odpowiedzi": [
+   "W podpowiedziach IntelliSense.",
+   "W oknie Lista błędów.",
+   "W Eksploratorze testów.",
+   "Nigdzie – komentarze widać tylko w pliku źródłowym."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "IntelliSense wyświetla treść <summary>, <param> i <returns> przy wpisywaniu nazwy metody, także z biblioteki dołączonej z plikiem XML. Lista błędów pokazuje błędy kompilacji, a Eksplorator testów – testy."
+ },
+ {
+  "id": "L25-09",
+  "lekcja": 25,
+  "kryterium": "INF.04.8.2.2",
+  "pytanie": "Kompilator zgłasza ostrzeżenie CS1591 po włączeniu generowania dokumentacji. Co ono oznacza?",
+  "odpowiedzi": [
+   "W kodzie jest błąd składniowy, np. brak średnika.",
+   "Któryś test jednostkowy w projekcie nie przeszedł.",
+   "Publiczny element nie ma komentarza `///`.",
+   "Plik README.md w repozytorium jest pusty."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "CS1591 informuje o publicznym elemencie bez komentarza ///, co pomaga uzupełnić dokumentację API. Błąd składniowy to błąd kompilacji, a nie ostrzeżenie o dokumentacji. Kompilator nie sprawdza wyników testów ani pliku README."
+ },
+ {
+  "id": "L25-10",
+  "lekcja": 25,
+  "kryterium": "INF.04.8.2.2",
+  "pytanie": "Dla kogo przede wszystkim przeznaczona jest dokumentacja kodu (dokumentacja API)?",
+  "odpowiedzi": [
+   "Dla klientów kupujących program w sklepie.",
+   "Dla programistów korzystających z kodu.",
+   "Dla działu marketingu przygotowującego reklamy.",
+   "Dla urzędu skarbowego przy rozliczeniu VAT."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Dokumentacja kodu opisuje klasy, metody, parametry i wyjątki, więc jej odbiorcą są programiści. Dla użytkowników końcowych przeznaczona jest instrukcja użytkownika i pomoc programu. Marketing i urzędy nie korzystają z dokumentacji API."
+ }
+]

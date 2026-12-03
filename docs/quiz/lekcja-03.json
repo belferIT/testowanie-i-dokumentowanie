@@ -1,0 +1,142 @@
+[
+ {
+  "id": "L03-01",
+  "lekcja": 3,
+  "kryterium": "INF.04.8.3.1",
+  "pytanie": "Testowanie metodą czarnej skrzynki polega na",
+  "odpowiedzi": [
+   "analizie kodu źródłowego przez zespół, bez jego uruchamiania.",
+   "projektowaniu testów na podstawie specyfikacji, bez wglądu w kod.",
+   "mierzeniu, jaki procent instrukcji kodu wykonały testy.",
+   "wykonywaniu programu krok po kroku w debuggerze i obserwacji zmiennych."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "W technikach czarnej skrzynki tester traktuje program jak zamknięte pudełko: zna wejścia i oczekiwane wyjścia ze specyfikacji, ale nie patrzy w kod. Analiza kodu bez uruchamiania to testowanie statyczne, pomiar wykonanych instrukcji to technika białej skrzynki, a praca krokowa to debugowanie."
+ },
+ {
+  "id": "L03-02",
+  "lekcja": 3,
+  "kryterium": "INF.04.8.3.1",
+  "pytanie": "Która z wymienionych technik należy do technik białej skrzynki?",
+  "odpowiedzi": [
+   "Podział na klasy równoważności.",
+   "Analiza wartości brzegowych.",
+   "Tablica decyzyjna.",
+   "Testowanie pokrycia gałęzi."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Pokrycie gałęzi wymaga znajomości struktury kodu (instrukcji if, pętli), więc jest techniką białej skrzynki. Klasy równoważności, wartości brzegowe i tablice decyzyjne opierają się wyłącznie na specyfikacji – to techniki czarnej skrzynki."
+ },
+ {
+  "id": "L03-03",
+  "lekcja": 3,
+  "kryterium": "INF.04.8.3.1",
+  "pytanie": "Przykładem testowania statycznego jest",
+  "odpowiedzi": [
+   "przegląd kodu źródłowego przez innego programistę.",
+   "uruchomienie testów jednostkowych w xUnit.",
+   "test obciążeniowy serwera.",
+   "zatrzymanie programu w pułapce debuggera."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Testowanie statyczne nie wymaga uruchamiania programu – przegląd polega na czytaniu kodu. Testy jednostkowe i obciążeniowe uruchamiają program (testowanie dynamiczne), a debugger służy do szukania przyczyny awarii w działającym programie."
+ },
+ {
+  "id": "L03-04",
+  "lekcja": 3,
+  "kryterium": "INF.04.8.3.1",
+  "pytanie": "Metodę przetestowano tylko jednym wywołaniem `Ocena(60)`. Jakie pokrycie instrukcji i pokrycie gałęzi uzyskano?\n```csharp\npublic static string Ocena(int punkty)\n{\n    string wynik = \"niezaliczone\";\n    if (punkty >= 50)\n    {\n        wynik = \"zaliczone\";\n    }\n    return wynik;\n}\n```",
+  "odpowiedzi": [
+   "Instrukcji 100%, gałęzi 100%.",
+   "Instrukcji 50%, gałęzi 50%.",
+   "Instrukcji 100%, gałęzi 50%.",
+   "Instrukcji 50%, gałęzi 100%."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "Dla wartości 60 warunek jest prawdziwy, więc wykonują się wszystkie instrukcje (100% instrukcji). Decyzja if ma jednak dwie gałęzie, a test przeszedł tylko przez gałąź true – stąd 50% gałęzi. Pokrycie gałęzi nigdy nie może być pełne przy niepełnym pokryciu instrukcji, więc ostatni wariant jest niemożliwy."
+ },
+ {
+  "id": "L03-05",
+  "lekcja": 3,
+  "kryterium": "INF.04.8.3.1",
+  "pytanie": "Ile co najmniej przypadków testowych potrzeba, aby uzyskać 100% pokrycia gałęzi dla metody, która zawiera jedną instrukcję `if` bez `else`?",
+  "odpowiedzi": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Jedna decyzja ma dwa wyniki: true i false. Każdy test przechodzi tylko jedną gałęzią, więc potrzebne są co najmniej dwa testy (np. 60 i 30 punktów). Jeden test daje 50%, a trzy lub cztery to więcej, niż wymaga minimum."
+ },
+ {
+  "id": "L03-06",
+  "lekcja": 3,
+  "kryterium": "INF.04.8.3.1",
+  "pytanie": "Najbardziej formalnym rodzajem przeglądu, z moderatorem, przypisanymi rolami, listami kontrolnymi i zbieraniem metryk, jest",
+  "odpowiedzi": [
+   "przegląd nieformalny.",
+   "przejrzenie (walkthrough).",
+   "przegląd techniczny.",
+   "inspekcja."
+  ],
+  "poprawna": 3,
+  "wyjasnienie": "Inspekcja ma ściśle określony proces, prowadzi ją wyszkolony moderator, a wyniki są mierzone. Przegląd nieformalny nie ma procesu, przejrzenie prowadzi zwykle sam autor, a przegląd techniczny jest mniej sformalizowany niż inspekcja."
+ },
+ {
+  "id": "L03-07",
+  "lekcja": 3,
+  "kryterium": "INF.04.8.3.1",
+  "pytanie": "Narzędzie, które bez uruchamiania programu wykrywa w kodzie np. nieużywane zmienne, nieosiągalny kod i naruszenia zasad stylu, to",
+  "odpowiedzi": [
+   "profiler (np. Narzędzia diagnostyczne VS).",
+   "analizator statyczny (np. SonarQube).",
+   "debugger z pułapkami warunkowymi.",
+   "generator dokumentacji (np. DocFX)."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Analizator statyczny (linter, SonarQube, analizatory Roslyn) bada kod źródłowy bez jego wykonania. Profiler i debugger działają na uruchomionym programie (mierzą wydajność lub pozwalają śledzić wykonanie), a generator dokumentacji tworzy opis kodu z komentarzy."
+ },
+ {
+  "id": "L03-08",
+  "lekcja": 3,
+  "kryterium": "INF.04.8.3.1",
+  "pytanie": "Tester wypełnia formularz rejestracji w aplikacji, a następnie zapytaniem SQL sprawdza, czy dane zapisały się w odpowiednich kolumnach tabeli. Zna strukturę bazy, ale nie analizuje kodu aplikacji. Jest to przykład testowania",
+  "odpowiedzi": [
+   "szarej skrzynki.",
+   "białej skrzynki.",
+   "statycznego.",
+   "jednostkowego."
+  ],
+  "poprawna": 0,
+  "wyjasnienie": "Testowanie szarej skrzynki łączy testy przez interfejs z częściową wiedzą o budowie systemu – tu o strukturze bazy. Biała skrzynka wymagałaby analizy kodu, testowanie statyczne nie uruchamia aplikacji, a test jednostkowy sprawdza pojedynczą metodę lub klasę."
+ },
+ {
+  "id": "L03-09",
+  "lekcja": 3,
+  "kryterium": "INF.04.8.3.1",
+  "pytanie": "Testowanie eksploracyjne to",
+  "odpowiedzi": [
+   "wykonywanie wyłącznie testów zapisanych wcześniej krok po kroku w scenariuszach.",
+   "automatyczne uruchamianie testów po każdym zatwierdzeniu zmian w repozytorium.",
+   "technika oparta na doświadczeniu, w której tester równocześnie poznaje aplikację, projektuje i wykonuje testy.",
+   "badanie kodu źródłowego w poszukiwaniu nieużywanych zmiennych."
+  ],
+  "poprawna": 2,
+  "wyjasnienie": "W testowaniu eksploracyjnym nie ma szczegółowego scenariusza – tester uczy się aplikacji i na bieżąco decyduje, co sprawdzić dalej, notując wyniki. Testy wykonywane krok po kroku według scenariusza to testy skryptowe, automatyczne uruchamianie po zmianach to ciągła integracja, a szukanie nieużywanych zmiennych to analiza statyczna."
+ },
+ {
+  "id": "L03-10",
+  "lekcja": 3,
+  "kryterium": "INF.04.8.3.1",
+  "pytanie": "Jaka jest ważna zaleta testowania statycznego?",
+  "odpowiedzi": [
+   "Wykrywa problemy z czasem odpowiedzi przy dużym obciążeniu.",
+   "Pozwala znaleźć defekty w wymaganiach i dokumentacji, zanim powstanie kod.",
+   "Całkowicie zastępuje testowanie dynamiczne.",
+   "Wymaga działającej, wdrożonej aplikacji."
+  ],
+  "poprawna": 1,
+  "wyjasnienie": "Testowanie statyczne można stosować do dokumentów, więc defekty w wymaganiach wychodzą na jaw najwcześniej i najtaniej. Problemy pod obciążeniem wykrywają testy dynamiczne (wydajnościowe). Testowanie statyczne nie zastępuje dynamicznego i nie wymaga działającej aplikacji."
+ }
+]
