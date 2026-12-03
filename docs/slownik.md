@@ -7,6 +7,13 @@ hide:
 
 Słownik zawiera **128 haseł**. Terminologia jest zgodna z sylabusem ISTQB (w polskim tłumaczeniu), z angielskim odpowiednikiem w nawiasie. Przy każdym haśle są odnośniki do lekcji, w których pojęcie się pojawia.
 
+!!! tip "Fiszki Anki"
+    Wszystkie hasła słownika są też dostępne jako talia fiszek do programu [Anki](https://apps.ankiweb.net/) (komputer, AnkiDroid, AnkiMobile). Każde hasło daje dwie karty: *pojęcie → definicja* oraz *definicja → pojęcie*; karty mają etykiety z numerami lekcji.
+
+    [:material-download: Pobierz talię (.apkg)](pliki/slownik-anki.apkg){ .md-button }
+
+    Plik otwórz w Anki (*Plik → Importuj*). Ponowny import nowszej wersji aktualizuje karty i zachowuje postępy nauki.
+
 **Litery:** [A](#litera-a) · [B](#litera-b) · [C](#litera-c) · [D](#litera-d) · [F](#litera-f) · [G](#litera-g) · [H](#litera-h) · [I](#litera-i) · [J](#litera-j) · [K](#litera-k) · [M](#litera-m) · [O](#litera-o) · [P](#litera-p) · [R](#litera-r) · [S](#litera-s) · [Ś](#litera-s1) · [T](#litera-t) · [U](#litera-u) · [W](#litera-w) · [X](#litera-x) · [Z](#litera-z)
 
 ## A {#litera-a}

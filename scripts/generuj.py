@@ -297,15 +297,21 @@ def klucz_pl(tekst: str) -> list[int]:
     return [ALFABET.index(c) if c in ALFABET else 100 + ord(c) for c in tekst.lower()]
 
 
-def generuj_slownik() -> tuple[str, int]:
-    """Słownik z scripts/slownik.json; lekcje przy haśle wyznaczane z odnośników w lekcjach."""
-    hasla = json.loads((ROOT / "scripts" / "slownik.json").read_text(encoding="utf-8"))
+def uzycia_hasel() -> dict[str, set[int]]:
+    """Numery lekcji, które linkują do danego hasła słownika (id hasła -> zbiór numerów)."""
     uzycia: dict[str, set[int]] = {}
     for nr, *_ in ROZKLAD:
         p = plik_lekcji(nr)
         if p.exists():
             for kot in re.findall(r"slownik\.md#([a-z0-9-]+)", p.read_text(encoding="utf-8")):
                 uzycia.setdefault(kot, set()).add(nr)
+    return uzycia
+
+
+def generuj_slownik() -> tuple[str, int]:
+    """Słownik z scripts/slownik.json; lekcje przy haśle wyznaczane z odnośników w lekcjach."""
+    hasla = json.loads((ROOT / "scripts" / "slownik.json").read_text(encoding="utf-8"))
+    uzycia = uzycia_hasel()
     hasla.sort(key=lambda h: klucz_pl(h["haslo"]))
     litery = []
     for h in hasla:
@@ -322,6 +328,15 @@ def generuj_slownik() -> tuple[str, int]:
         "",
         f"Słownik zawiera **{len(hasla)} haseł**. Terminologia jest zgodna z sylabusem ISTQB (w polskim tłumaczeniu), "
         "z angielskim odpowiednikiem w nawiasie. Przy każdym haśle są odnośniki do lekcji, w których pojęcie się pojawia.",
+        "",
+        '!!! tip "Fiszki Anki"',
+        "    Wszystkie hasła słownika są też dostępne jako talia fiszek do programu [Anki](https://apps.ankiweb.net/) "
+        "(komputer, AnkiDroid, AnkiMobile). Każde hasło daje dwie karty: *pojęcie → definicja* oraz *definicja → pojęcie*; "
+        "karty mają etykiety z numerami lekcji.",
+        "",
+        "    [:material-download: Pobierz talię (.apkg)](pliki/slownik-anki.apkg){ .md-button }",
+        "",
+        "    Plik otwórz w Anki (*Plik → Importuj*). Ponowny import nowszej wersji aktualizuje karty i zachowuje postępy nauki.",
         "",
         "**Litery:** " + " · ".join(f"[{l}](#litera-{klucz_kotwicy(l)})" for l in litery),
         "",

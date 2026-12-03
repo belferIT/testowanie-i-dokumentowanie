@@ -41,6 +41,7 @@ Jednorazowo w repozytorium: **Settings → Pages → Build and deployment → So
 | `docs/slownik.md` | słownik – **generowany** z `scripts/slownik.json` (lekcje przy hasłach dobierane automatycznie) |
 | `docs/bank-pytan.md`, `docs/egzamin-probny.md` | bank pytań i egzamin próbny |
 | `docs/szablony/` | szablony dokumentów; PDF i ZIP w `pliki/` buduje `scripts/szablony.py` (wymaga `reportlab`) |
+| `docs/pliki/slownik-anki.apkg` | talia fiszek Anki ze słownika (2 karty na hasło, etykiety `lekcja-NN`) – buduje `scripts/anki.py` (wymaga `genanki`); po zmianie słownika uruchom `python scripts/anki.py` |
 | `scripts/generuj.py` | rozkład materiału, kryteria podstawy programowej, generowanie stron, walidacja |
 
 ## Format pytania
