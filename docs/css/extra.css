@@ -7,8 +7,13 @@
   --quiz-zle-tekst: #8e1b1b;
   --quiz-zle-ramka: #c62828;
   --quiz-wybor: #3f51b5;
-  --quiz-karta: var(--md-default-bg-color);
   --quiz-ramka: rgba(0, 0, 0, 0.18);
+}
+
+/* Kolor karty liczony na <body>, gdzie Material ustawia barwy motywu –
+   w :root zmienna zawsze dawałaby białe tło jasnego motywu. */
+[data-md-color-scheme] {
+  --quiz-karta: var(--md-default-bg-color);
 }
 
 [data-md-color-scheme="slate"] {
